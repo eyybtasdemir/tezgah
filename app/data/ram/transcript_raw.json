@@ -1,0 +1,3042 @@
+{
+ "metadata": {
+  "channels": 1,
+  "created": "2026-12-20T01:07:10.864Z",
+  "duration": 202.36194,
+  "model_info": {
+   "058450e4-8111-486c-9a37-2fa6fd7b145a": {
+    "arch": "nova-3",
+    "name": "general-nova-3",
+    "version": "2026-12-10.24791"
+   },
+   "4663b642-2a35-4f64-aead-49bd93f91ec0": {
+    "name": "entity-detector",
+    "version": "2026-10-16.69379"
+   }
+  },
+  "models": [
+   "058450e4-8111-486c-9a37-2fa6fd7b145a",
+   "4663b642-2a35-4f64-aead-49bd93f91ec0"
+  ],
+  "request_id": "01a290fd-01b1-756d-b9d9-be6fab111cfc",
+  "sha256": "e4b3f11f10163cd208585fa58cafb47dc481547cd602156406880c5dad530864",
+  "transaction_key": "deprecated"
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "confidence": 1,
+      "paragraphs": {
+       "paragraphs": [
+        {
+         "end": 12.24,
+         "num_words": 41,
+         "sentences": [
+          {
+           "end": 0.79999995,
+           "start": 0,
+           "text": "Hey, YouTube."
+          },
+          {
+           "end": 2,
+           "start": 0.79999995,
+           "text": "Welcome back to the channel."
+          },
+          {
+           "end": 6.56,
+           "start": 2,
+           "text": "For today's video, I'm gonna show you how to upgrade the RAM inside your ThinkPad t four eighty."
+          },
+          {
+           "end": 8.639999,
+           "start": 6.56,
+           "text": "Without further ado, let's get to it."
+          },
+          {
+           "end": 12.24,
+           "start": 9.2,
+           "text": "As always, we start by removing the external battery."
+          }
+         ],
+         "start": 0
+        },
+        {
+         "end": 56.554996,
+         "num_words": 65,
+         "sentences": [
+          {
+           "end": 24.365,
+           "start": 17.965,
+           "text": "Next up, we get into our BIOS settings and disable the internal battery."
+          },
+          {
+           "end": 35.14,
+           "start": 30.74,
+           "text": "Test it a few times to make sure power is disconnected, and we're good to go."
+          },
+          {
+           "end": 39.22,
+           "start": 36.1,
+           "text": "There are six screws holding the lower cover on."
+          },
+          {
+           "end": 42.34,
+           "start": 41.14,
+           "text": "Let's unscrew them."
+          },
+          {
+           "end": 56.554996,
+           "start": 50.714996,
+           "text": "The screws on the lower cover are supposed to be held on by plastic clips, but one of them was already worn out here."
+          }
+         ],
+         "start": 17.965
+        },
+        {
+         "end": 93.74,
+         "num_words": 71,
+         "sentences": [
+          {
+           "end": 57.754997,
+           "start": 56.795,
+           "text": "Watch out for that."
+          },
+          {
+           "end": 64.57,
+           "start": 58.809998,
+           "text": "Next up, we undo the clips from one of the rear corners and work our way to the front, then do it on the other side."
+          },
+          {
+           "end": 78.335,
+           "start": 74.575,
+           "text": "Front is unseated, then we turn our attention to the rear edge."
+          },
+          {
+           "end": 85.134995,
+           "start": 82.174995,
+           "text": "After that, we slide this a little downwards and take it off."
+          },
+          {
+           "end": 93.74,
+           "start": 86.06,
+           "text": "To remove the memory sticks, you just pull on these two ears here and slide them out."
+          }
+         ],
+         "start": 56.795
+        },
+        {
+         "end": 126.765,
+         "num_words": 52,
+         "sentences": [
+          {
+           "end": 102.235,
+           "start": 98.475006,
+           "text": "So we're gonna be installing 64 gigs of RAM in total."
+          },
+          {
+           "end": 107.275,
+           "start": 102.555,
+           "text": "I particularly like this brand because they use SK Hynix modules in every one of them."
+          },
+          {
+           "end": 111.82,
+           "start": 110.3,
+           "text": "Install the ram."
+          },
+          {
+           "end": 116.38,
+           "start": 112.14,
+           "text": "Just slide it in like so and press down until you hear it click."
+          },
+          {
+           "end": 126.765,
+           "start": 122.54,
+           "text": "Now that everything's done, reinstall the lower cover."
+          }
+         ],
+         "start": 98.475006
+        },
+        {
+         "end": 161.455,
+         "num_words": 56,
+         "sentences": [
+          {
+           "end": 130.205,
+           "start": 127.005,
+           "text": "Press down on the perimeter to lock the clips in place."
+          },
+          {
+           "end": 135.965,
+           "start": 131.72499,
+           "text": "Just like the t five eighty, the rear ridge always needs a little more attention."
+          },
+          {
+           "end": 144.24,
+           "start": 138.08,
+           "text": "Do a perimeter check to make sure everything's correctly seated, and tighten the screw."
+          },
+          {
+           "end": 154.815,
+           "start": 151.935,
+           "text": "Don't forget to reinstall the external battery."
+          },
+          {
+           "end": 161.455,
+           "start": 157.855,
+           "text": "Reactivate the internal battery by connecting a power supply."
+          }
+         ],
+         "start": 127.005
+        },
+        {
+         "end": 179.27,
+         "num_words": 40,
+         "sentences": [
+          {
+           "end": 166.255,
+           "start": 163.295,
+           "text": "This one blinks, which means we're good to go."
+          },
+          {
+           "end": 167.43001,
+           "start": 166.55,
+           "text": "Boot it up."
+          },
+          {
+           "end": 170.39001,
+           "start": 167.43001,
+           "text": "Go to the performance tab in task manager."
+          },
+          {
+           "end": 175.99,
+           "start": 171.75,
+           "text": "And once you see your new RAM correctly red, you're good to go."
+          },
+          {
+           "end": 179.27,
+           "start": 177.27,
+           "text": "I hope you found this video useful."
+          }
+         ],
+         "start": 163.295
+        },
+        {
+         "end": 201.48688,
+         "num_words": 71,
+         "sentences": [
+          {
+           "end": 186.255,
+           "start": 179.77501,
+           "text": "If you want to see more of these DIY guides, please feel free to hit like on this video and subscribe to my channel."
+          },
+          {
+           "end": 190.815,
+           "start": 186.49501,
+           "text": "I promise not to spam your feed with clickbaity thumbnails and the like."
+          },
+          {
+           "end": 195.08688,
+           "start": 191.16689,
+           "text": "There should be some more DIY videos popping up right about now."
+          },
+          {
+           "end": 198.60689,
+           "start": 195.08688,
+           "text": "If you're interested in any of them, feel free to click away."
+          },
+          {
+           "end": 201.48688,
+           "start": 198.84688,
+           "text": "Thank you for watching, and I'll see you next time."
+          }
+         ],
+         "start": 179.77501
+        }
+       ],
+       "transcript": "\nHey, YouTube. Welcome back to the channel. For today's video, I'm gonna show you how to upgrade the RAM inside your ThinkPad t four eighty. Without further ado, let's get to it. As always, we start by removing the external battery.\n\nNext up, we get into our BIOS settings and disable the internal battery. Test it a few times to make sure power is disconnected, and we're good to go. There are six screws holding the lower cover on. Let's unscrew them. The screws on the lower cover are supposed to be held on by plastic clips, but one of them was already worn out here.\n\nWatch out for that. Next up, we undo the clips from one of the rear corners and work our way to the front, then do it on the other side. Front is unseated, then we turn our attention to the rear edge. After that, we slide this a little downwards and take it off. To remove the memory sticks, you just pull on these two ears here and slide them out.\n\nSo we're gonna be installing 64 gigs of RAM in total. I particularly like this brand because they use SK Hynix modules in every one of them. Install the ram. Just slide it in like so and press down until you hear it click. Now that everything's done, reinstall the lower cover.\n\nPress down on the perimeter to lock the clips in place. Just like the t five eighty, the rear ridge always needs a little more attention. Do a perimeter check to make sure everything's correctly seated, and tighten the screw. Don't forget to reinstall the external battery. Reactivate the internal battery by connecting a power supply.\n\nThis one blinks, which means we're good to go. Boot it up. Go to the performance tab in task manager. And once you see your new RAM correctly red, you're good to go. I hope you found this video useful.\n\nIf you want to see more of these DIY guides, please feel free to hit like on this video and subscribe to my channel. I promise not to spam your feed with clickbaity thumbnails and the like. There should be some more DIY videos popping up right about now. If you're interested in any of them, feel free to click away. Thank you for watching, and I'll see you next time."
+      },
+      "transcript": "Hey, YouTube. Welcome back to the channel. For today's video, I'm gonna show you how to upgrade the RAM inside your ThinkPad t four eighty. Without further ado, let's get to it. As always, we start by removing the external battery. Next up, we get into our BIOS settings and disable the internal battery. Test it a few times to make sure power is disconnected, and we're good to go. There are six screws holding the lower cover on. Let's unscrew them. The screws on the lower cover are supposed to be held on by plastic clips, but one of them was already worn out here. Watch out for that. Next up, we undo the clips from one of the rear corners and work our way to the front, then do it on the other side. Front is unseated, then we turn our attention to the rear edge. After that, we slide this a little downwards and take it off. To remove the memory sticks, you just pull on these two ears here and slide them out. So we're gonna be installing 64 gigs of RAM in total. I particularly like this brand because they use SK Hynix modules in every one of them. Install the ram. Just slide it in like so and press down until you hear it click. Now that everything's done, reinstall the lower cover. Press down on the perimeter to lock the clips in place. Just like the t five eighty, the rear ridge always needs a little more attention. Do a perimeter check to make sure everything's correctly seated, and tighten the screw. Don't forget to reinstall the external battery. Reactivate the internal battery by connecting a power supply. This one blinks, which means we're good to go. Boot it up. Go to the performance tab in task manager. And once you see your new RAM correctly red, you're good to go. I hope you found this video useful. If you want to see more of these DIY guides, please feel free to hit like on this video and subscribe to my channel. I promise not to spam your feed with clickbaity thumbnails and the like. There should be some more DIY videos popping up right about now. If you're interested in any of them, feel free to click away. Thank you for watching, and I'll see you next time.",
+      "words": [
+       {
+        "confidence": 0.8029785,
+        "end": 0.39999998,
+        "punctuated_word": "Hey,",
+        "start": 0,
+        "word": "hey"
+       },
+       {
+        "confidence": 0.9951172,
+        "end": 0.79999995,
+        "punctuated_word": "YouTube.",
+        "start": 0.39999998,
+        "word": "youtube"
+       },
+       {
+        "confidence": 1,
+        "end": 1.04,
+        "punctuated_word": "Welcome",
+        "start": 0.79999995,
+        "word": "welcome"
+       },
+       {
+        "confidence": 1,
+        "end": 1.1999999,
+        "punctuated_word": "back",
+        "start": 1.04,
+        "word": "back"
+       },
+       {
+        "confidence": 1,
+        "end": 1.36,
+        "punctuated_word": "to",
+        "start": 1.1999999,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 1.52,
+        "punctuated_word": "the",
+        "start": 1.36,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 2,
+        "punctuated_word": "channel.",
+        "start": 1.52,
+        "word": "channel"
+       },
+       {
+        "confidence": 1,
+        "end": 2.1599998,
+        "punctuated_word": "For",
+        "start": 2,
+        "word": "for"
+       },
+       {
+        "confidence": 1,
+        "end": 2.56,
+        "punctuated_word": "today's",
+        "start": 2.1599998,
+        "word": "today's"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 2.8799999,
+        "punctuated_word": "video,",
+        "start": 2.56,
+        "word": "video"
+       },
+       {
+        "confidence": 1,
+        "end": 3.04,
+        "punctuated_word": "I'm",
+        "start": 2.8799999,
+        "word": "i'm"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 3.1999998,
+        "punctuated_word": "gonna",
+        "start": 3.04,
+        "word": "gonna"
+       },
+       {
+        "confidence": 1,
+        "end": 3.36,
+        "punctuated_word": "show",
+        "start": 3.1999998,
+        "word": "show"
+       },
+       {
+        "confidence": 1,
+        "end": 3.4399998,
+        "punctuated_word": "you",
+        "start": 3.36,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 3.6,
+        "punctuated_word": "how",
+        "start": 3.4399998,
+        "word": "how"
+       },
+       {
+        "confidence": 1,
+        "end": 3.76,
+        "punctuated_word": "to",
+        "start": 3.6,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 4,
+        "punctuated_word": "upgrade",
+        "start": 3.76,
+        "word": "upgrade"
+       },
+       {
+        "confidence": 1,
+        "end": 4.24,
+        "punctuated_word": "the",
+        "start": 4,
+        "word": "the"
+       },
+       {
+        "confidence": 0.9560547,
+        "end": 4.48,
+        "punctuated_word": "RAM",
+        "start": 4.24,
+        "word": "ram"
+       },
+       {
+        "confidence": 1,
+        "end": 4.7999997,
+        "punctuated_word": "inside",
+        "start": 4.48,
+        "word": "inside"
+       },
+       {
+        "confidence": 1,
+        "end": 5.04,
+        "punctuated_word": "your",
+        "start": 4.7999997,
+        "word": "your"
+       },
+       {
+        "confidence": 0.9737956,
+        "end": 5.52,
+        "punctuated_word": "ThinkPad",
+        "start": 5.04,
+        "word": "thinkpad"
+       },
+       {
+        "confidence": 0.7783203,
+        "end": 5.7599998,
+        "punctuated_word": "t",
+        "start": 5.52,
+        "word": "t"
+       },
+       {
+        "confidence": 0.9970703,
+        "end": 6,
+        "punctuated_word": "four",
+        "start": 5.7599998,
+        "word": "four"
+       },
+       {
+        "confidence": 1,
+        "end": 6.56,
+        "punctuated_word": "eighty.",
+        "start": 6,
+        "word": "eighty"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 6.8799996,
+        "punctuated_word": "Without",
+        "start": 6.56,
+        "word": "without"
+       },
+       {
+        "confidence": 1,
+        "end": 7.12,
+        "punctuated_word": "further",
+        "start": 6.8799996,
+        "word": "further"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 7.6,
+        "punctuated_word": "ado,",
+        "start": 7.12,
+        "word": "ado"
+       },
+       {
+        "confidence": 1,
+        "end": 7.8399997,
+        "punctuated_word": "let's",
+        "start": 7.6,
+        "word": "let's"
+       },
+       {
+        "confidence": 1,
+        "end": 8,
+        "punctuated_word": "get",
+        "start": 7.8399997,
+        "word": "get"
+       },
+       {
+        "confidence": 1,
+        "end": 8.16,
+        "punctuated_word": "to",
+        "start": 8,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 8.639999,
+        "punctuated_word": "it.",
+        "start": 8.16,
+        "word": "it"
+       },
+       {
+        "confidence": 1,
+        "end": 9.44,
+        "punctuated_word": "As",
+        "start": 9.2,
+        "word": "as"
+       },
+       {
+        "confidence": 1,
+        "end": 10.08,
+        "punctuated_word": "always,",
+        "start": 9.44,
+        "word": "always"
+       },
+       {
+        "confidence": 1,
+        "end": 10.24,
+        "punctuated_word": "we",
+        "start": 10.08,
+        "word": "we"
+       },
+       {
+        "confidence": 1,
+        "end": 10.559999,
+        "punctuated_word": "start",
+        "start": 10.24,
+        "word": "start"
+       },
+       {
+        "confidence": 1,
+        "end": 10.8,
+        "punctuated_word": "by",
+        "start": 10.559999,
+        "word": "by"
+       },
+       {
+        "confidence": 1,
+        "end": 11.12,
+        "punctuated_word": "removing",
+        "start": 10.8,
+        "word": "removing"
+       },
+       {
+        "confidence": 1,
+        "end": 11.44,
+        "punctuated_word": "the",
+        "start": 11.12,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 11.84,
+        "punctuated_word": "external",
+        "start": 11.44,
+        "word": "external"
+       },
+       {
+        "confidence": 1,
+        "end": 12.24,
+        "punctuated_word": "battery.",
+        "start": 11.84,
+        "word": "battery"
+       },
+       {
+        "confidence": 0.61816406,
+        "end": 18.285,
+        "punctuated_word": "Next",
+        "start": 17.965,
+        "word": "next"
+       },
+       {
+        "confidence": 1,
+        "end": 18.605,
+        "punctuated_word": "up,",
+        "start": 18.285,
+        "word": "up"
+       },
+       {
+        "confidence": 1,
+        "end": 18.765,
+        "punctuated_word": "we",
+        "start": 18.605,
+        "word": "we"
+       },
+       {
+        "confidence": 0.83203125,
+        "end": 18.925,
+        "punctuated_word": "get",
+        "start": 18.765,
+        "word": "get"
+       },
+       {
+        "confidence": 0.9892578,
+        "end": 19.165,
+        "punctuated_word": "into",
+        "start": 18.925,
+        "word": "into"
+       },
+       {
+        "confidence": 1,
+        "end": 19.325,
+        "punctuated_word": "our",
+        "start": 19.165,
+        "word": "our"
+       },
+       {
+        "confidence": 0.9238281,
+        "end": 19.805,
+        "punctuated_word": "BIOS",
+        "start": 19.325,
+        "word": "bios"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 20.605,
+        "punctuated_word": "settings",
+        "start": 19.805,
+        "word": "settings"
+       },
+       {
+        "confidence": 0.96875,
+        "end": 22.685,
+        "punctuated_word": "and",
+        "start": 22.285,
+        "word": "and"
+       },
+       {
+        "confidence": 0.9951172,
+        "end": 23.165,
+        "punctuated_word": "disable",
+        "start": 22.685,
+        "word": "disable"
+       },
+       {
+        "confidence": 1,
+        "end": 23.405,
+        "punctuated_word": "the",
+        "start": 23.165,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 23.805,
+        "punctuated_word": "internal",
+        "start": 23.405,
+        "word": "internal"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 24.365,
+        "punctuated_word": "battery.",
+        "start": 23.805,
+        "word": "battery"
+       },
+       {
+        "confidence": 0.87060547,
+        "end": 31.06,
+        "punctuated_word": "Test",
+        "start": 30.74,
+        "word": "test"
+       },
+       {
+        "confidence": 1,
+        "end": 31.22,
+        "punctuated_word": "it",
+        "start": 31.06,
+        "word": "it"
+       },
+       {
+        "confidence": 1,
+        "end": 31.38,
+        "punctuated_word": "a",
+        "start": 31.22,
+        "word": "a"
+       },
+       {
+        "confidence": 1,
+        "end": 31.54,
+        "punctuated_word": "few",
+        "start": 31.38,
+        "word": "few"
+       },
+       {
+        "confidence": 1,
+        "end": 31.78,
+        "punctuated_word": "times",
+        "start": 31.54,
+        "word": "times"
+       },
+       {
+        "confidence": 1,
+        "end": 32.1,
+        "punctuated_word": "to",
+        "start": 31.78,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 32.26,
+        "punctuated_word": "make",
+        "start": 32.1,
+        "word": "make"
+       },
+       {
+        "confidence": 1,
+        "end": 32.42,
+        "punctuated_word": "sure",
+        "start": 32.26,
+        "word": "sure"
+       },
+       {
+        "confidence": 1,
+        "end": 32.82,
+        "punctuated_word": "power",
+        "start": 32.42,
+        "word": "power"
+       },
+       {
+        "confidence": 1,
+        "end": 32.98,
+        "punctuated_word": "is",
+        "start": 32.82,
+        "word": "is"
+       },
+       {
+        "confidence": 0.9628906,
+        "end": 33.86,
+        "punctuated_word": "disconnected,",
+        "start": 32.98,
+        "word": "disconnected"
+       },
+       {
+        "confidence": 1,
+        "end": 34.02,
+        "punctuated_word": "and",
+        "start": 33.86,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 34.26,
+        "punctuated_word": "we're",
+        "start": 34.02,
+        "word": "we're"
+       },
+       {
+        "confidence": 1,
+        "end": 34.42,
+        "punctuated_word": "good",
+        "start": 34.26,
+        "word": "good"
+       },
+       {
+        "confidence": 1,
+        "end": 34.58,
+        "punctuated_word": "to",
+        "start": 34.42,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 35.14,
+        "punctuated_word": "go.",
+        "start": 34.58,
+        "word": "go"
+       },
+       {
+        "confidence": 1,
+        "end": 36.58,
+        "punctuated_word": "There",
+        "start": 36.1,
+        "word": "there"
+       },
+       {
+        "confidence": 1,
+        "end": 36.739998,
+        "punctuated_word": "are",
+        "start": 36.58,
+        "word": "are"
+       },
+       {
+        "confidence": 1,
+        "end": 37.059998,
+        "punctuated_word": "six",
+        "start": 36.739998,
+        "word": "six"
+       },
+       {
+        "confidence": 1,
+        "end": 37.38,
+        "punctuated_word": "screws",
+        "start": 37.059998,
+        "word": "screws"
+       },
+       {
+        "confidence": 1,
+        "end": 37.78,
+        "punctuated_word": "holding",
+        "start": 37.38,
+        "word": "holding"
+       },
+       {
+        "confidence": 1,
+        "end": 37.94,
+        "punctuated_word": "the",
+        "start": 37.78,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 38.260002,
+        "punctuated_word": "lower",
+        "start": 37.94,
+        "word": "lower"
+       },
+       {
+        "confidence": 1,
+        "end": 38.66,
+        "punctuated_word": "cover",
+        "start": 38.260002,
+        "word": "cover"
+       },
+       {
+        "confidence": 0.9970703,
+        "end": 39.22,
+        "punctuated_word": "on.",
+        "start": 38.66,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 41.54,
+        "punctuated_word": "Let's",
+        "start": 41.14,
+        "word": "let's"
+       },
+       {
+        "confidence": 1,
+        "end": 42.02,
+        "punctuated_word": "unscrew",
+        "start": 41.54,
+        "word": "unscrew"
+       },
+       {
+        "confidence": 1,
+        "end": 42.34,
+        "punctuated_word": "them.",
+        "start": 42.02,
+        "word": "them"
+       },
+       {
+        "confidence": 1,
+        "end": 51.035,
+        "punctuated_word": "The",
+        "start": 50.714996,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 51.355,
+        "punctuated_word": "screws",
+        "start": 51.035,
+        "word": "screws"
+       },
+       {
+        "confidence": 1,
+        "end": 51.515,
+        "punctuated_word": "on",
+        "start": 51.355,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 51.594997,
+        "punctuated_word": "the",
+        "start": 51.515,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 51.835,
+        "punctuated_word": "lower",
+        "start": 51.594997,
+        "word": "lower"
+       },
+       {
+        "confidence": 1,
+        "end": 52.155,
+        "punctuated_word": "cover",
+        "start": 51.835,
+        "word": "cover"
+       },
+       {
+        "confidence": 1,
+        "end": 52.394997,
+        "punctuated_word": "are",
+        "start": 52.155,
+        "word": "are"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 52.635,
+        "punctuated_word": "supposed",
+        "start": 52.394997,
+        "word": "supposed"
+       },
+       {
+        "confidence": 1,
+        "end": 52.795,
+        "punctuated_word": "to",
+        "start": 52.635,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 52.875,
+        "punctuated_word": "be",
+        "start": 52.795,
+        "word": "be"
+       },
+       {
+        "confidence": 1,
+        "end": 53.114998,
+        "punctuated_word": "held",
+        "start": 52.875,
+        "word": "held"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 53.274998,
+        "punctuated_word": "on",
+        "start": 53.114998,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 53.515,
+        "punctuated_word": "by",
+        "start": 53.274998,
+        "word": "by"
+       },
+       {
+        "confidence": 1,
+        "end": 53.914997,
+        "punctuated_word": "plastic",
+        "start": 53.515,
+        "word": "plastic"
+       },
+       {
+        "confidence": 0.9941406,
+        "end": 54.394997,
+        "punctuated_word": "clips,",
+        "start": 53.914997,
+        "word": "clips"
+       },
+       {
+        "confidence": 1,
+        "end": 54.555,
+        "punctuated_word": "but",
+        "start": 54.394997,
+        "word": "but"
+       },
+       {
+        "confidence": 1,
+        "end": 54.714996,
+        "punctuated_word": "one",
+        "start": 54.555,
+        "word": "one"
+       },
+       {
+        "confidence": 1,
+        "end": 54.875,
+        "punctuated_word": "of",
+        "start": 54.714996,
+        "word": "of"
+       },
+       {
+        "confidence": 1,
+        "end": 54.954998,
+        "punctuated_word": "them",
+        "start": 54.875,
+        "word": "them"
+       },
+       {
+        "confidence": 1,
+        "end": 55.195,
+        "punctuated_word": "was",
+        "start": 54.954998,
+        "word": "was"
+       },
+       {
+        "confidence": 1,
+        "end": 55.434998,
+        "punctuated_word": "already",
+        "start": 55.195,
+        "word": "already"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 55.754997,
+        "punctuated_word": "worn",
+        "start": 55.434998,
+        "word": "worn"
+       },
+       {
+        "confidence": 1,
+        "end": 55.995,
+        "punctuated_word": "out",
+        "start": 55.754997,
+        "word": "out"
+       },
+       {
+        "confidence": 1,
+        "end": 56.554996,
+        "punctuated_word": "here.",
+        "start": 55.995,
+        "word": "here"
+       },
+       {
+        "confidence": 1,
+        "end": 57.114998,
+        "punctuated_word": "Watch",
+        "start": 56.795,
+        "word": "watch"
+       },
+       {
+        "confidence": 1,
+        "end": 57.355,
+        "punctuated_word": "out",
+        "start": 57.114998,
+        "word": "out"
+       },
+       {
+        "confidence": 1,
+        "end": 57.515,
+        "punctuated_word": "for",
+        "start": 57.355,
+        "word": "for"
+       },
+       {
+        "confidence": 1,
+        "end": 57.754997,
+        "punctuated_word": "that.",
+        "start": 57.515,
+        "word": "that"
+       },
+       {
+        "confidence": 1,
+        "end": 59.129997,
+        "punctuated_word": "Next",
+        "start": 58.809998,
+        "word": "next"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 59.37,
+        "punctuated_word": "up,",
+        "start": 59.129997,
+        "word": "up"
+       },
+       {
+        "confidence": 1,
+        "end": 59.53,
+        "punctuated_word": "we",
+        "start": 59.37,
+        "word": "we"
+       },
+       {
+        "confidence": 0.9970703,
+        "end": 59.769997,
+        "punctuated_word": "undo",
+        "start": 59.53,
+        "word": "undo"
+       },
+       {
+        "confidence": 1,
+        "end": 60.01,
+        "punctuated_word": "the",
+        "start": 59.769997,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 60.329998,
+        "punctuated_word": "clips",
+        "start": 60.01,
+        "word": "clips"
+       },
+       {
+        "confidence": 1,
+        "end": 60.57,
+        "punctuated_word": "from",
+        "start": 60.329998,
+        "word": "from"
+       },
+       {
+        "confidence": 1,
+        "end": 60.809998,
+        "punctuated_word": "one",
+        "start": 60.57,
+        "word": "one"
+       },
+       {
+        "confidence": 1,
+        "end": 60.89,
+        "punctuated_word": "of",
+        "start": 60.809998,
+        "word": "of"
+       },
+       {
+        "confidence": 1,
+        "end": 61.05,
+        "punctuated_word": "the",
+        "start": 60.89,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 61.289997,
+        "punctuated_word": "rear",
+        "start": 61.05,
+        "word": "rear"
+       },
+       {
+        "confidence": 1,
+        "end": 61.69,
+        "punctuated_word": "corners",
+        "start": 61.289997,
+        "word": "corners"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 61.929996,
+        "punctuated_word": "and",
+        "start": 61.69,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 62.17,
+        "punctuated_word": "work",
+        "start": 61.929996,
+        "word": "work"
+       },
+       {
+        "confidence": 1,
+        "end": 62.329998,
+        "punctuated_word": "our",
+        "start": 62.17,
+        "word": "our"
+       },
+       {
+        "confidence": 1,
+        "end": 62.489998,
+        "punctuated_word": "way",
+        "start": 62.329998,
+        "word": "way"
+       },
+       {
+        "confidence": 1,
+        "end": 62.649998,
+        "punctuated_word": "to",
+        "start": 62.489998,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 62.809998,
+        "punctuated_word": "the",
+        "start": 62.649998,
+        "word": "the"
+       },
+       {
+        "confidence": 0.7585449,
+        "end": 63.21,
+        "punctuated_word": "front,",
+        "start": 62.809998,
+        "word": "front"
+       },
+       {
+        "confidence": 1,
+        "end": 63.37,
+        "punctuated_word": "then",
+        "start": 63.21,
+        "word": "then"
+       },
+       {
+        "confidence": 1,
+        "end": 63.609997,
+        "punctuated_word": "do",
+        "start": 63.37,
+        "word": "do"
+       },
+       {
+        "confidence": 1,
+        "end": 63.769997,
+        "punctuated_word": "it",
+        "start": 63.609997,
+        "word": "it"
+       },
+       {
+        "confidence": 1,
+        "end": 63.929996,
+        "punctuated_word": "on",
+        "start": 63.769997,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 64.09,
+        "punctuated_word": "the",
+        "start": 63.929996,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 64.25,
+        "punctuated_word": "other",
+        "start": 64.09,
+        "word": "other"
+       },
+       {
+        "confidence": 1,
+        "end": 64.57,
+        "punctuated_word": "side.",
+        "start": 64.25,
+        "word": "side"
+       },
+       {
+        "confidence": 0.4267578,
+        "end": 74.895,
+        "punctuated_word": "Front",
+        "start": 74.575,
+        "word": "front"
+       },
+       {
+        "confidence": 0.9790039,
+        "end": 75.055,
+        "punctuated_word": "is",
+        "start": 74.895,
+        "word": "is"
+       },
+       {
+        "confidence": 0.98217773,
+        "end": 75.935,
+        "punctuated_word": "unseated,",
+        "start": 75.055,
+        "word": "unseated"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 76.174995,
+        "punctuated_word": "then",
+        "start": 75.935,
+        "word": "then"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 76.335,
+        "punctuated_word": "we",
+        "start": 76.174995,
+        "word": "we"
+       },
+       {
+        "confidence": 1,
+        "end": 76.575,
+        "punctuated_word": "turn",
+        "start": 76.335,
+        "word": "turn"
+       },
+       {
+        "confidence": 1,
+        "end": 76.735,
+        "punctuated_word": "our",
+        "start": 76.575,
+        "word": "our"
+       },
+       {
+        "confidence": 1,
+        "end": 77.055,
+        "punctuated_word": "attention",
+        "start": 76.735,
+        "word": "attention"
+       },
+       {
+        "confidence": 1,
+        "end": 77.295,
+        "punctuated_word": "to",
+        "start": 77.055,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 77.455,
+        "punctuated_word": "the",
+        "start": 77.295,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 77.695,
+        "punctuated_word": "rear",
+        "start": 77.455,
+        "word": "rear"
+       },
+       {
+        "confidence": 0.9975586,
+        "end": 78.335,
+        "punctuated_word": "edge.",
+        "start": 77.695,
+        "word": "edge"
+       },
+       {
+        "confidence": 1,
+        "end": 82.494995,
+        "punctuated_word": "After",
+        "start": 82.174995,
+        "word": "after"
+       },
+       {
+        "confidence": 1,
+        "end": 82.815,
+        "punctuated_word": "that,",
+        "start": 82.494995,
+        "word": "that"
+       },
+       {
+        "confidence": 0.9453125,
+        "end": 82.975,
+        "punctuated_word": "we",
+        "start": 82.815,
+        "word": "we"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 83.215,
+        "punctuated_word": "slide",
+        "start": 82.975,
+        "word": "slide"
+       },
+       {
+        "confidence": 1,
+        "end": 83.455,
+        "punctuated_word": "this",
+        "start": 83.215,
+        "word": "this"
+       },
+       {
+        "confidence": 1,
+        "end": 83.615,
+        "punctuated_word": "a",
+        "start": 83.455,
+        "word": "a"
+       },
+       {
+        "confidence": 1,
+        "end": 83.775,
+        "punctuated_word": "little",
+        "start": 83.615,
+        "word": "little"
+       },
+       {
+        "confidence": 1,
+        "end": 84.174995,
+        "punctuated_word": "downwards",
+        "start": 83.775,
+        "word": "downwards"
+       },
+       {
+        "confidence": 0.9902344,
+        "end": 84.494995,
+        "punctuated_word": "and",
+        "start": 84.174995,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 84.735,
+        "punctuated_word": "take",
+        "start": 84.494995,
+        "word": "take"
+       },
+       {
+        "confidence": 1,
+        "end": 84.895,
+        "punctuated_word": "it",
+        "start": 84.735,
+        "word": "it"
+       },
+       {
+        "confidence": 1,
+        "end": 85.134995,
+        "punctuated_word": "off.",
+        "start": 84.895,
+        "word": "off"
+       },
+       {
+        "confidence": 1,
+        "end": 86.38,
+        "punctuated_word": "To",
+        "start": 86.06,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 86.7,
+        "punctuated_word": "remove",
+        "start": 86.38,
+        "word": "remove"
+       },
+       {
+        "confidence": 1,
+        "end": 86.85999,
+        "punctuated_word": "the",
+        "start": 86.7,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 87.17999,
+        "punctuated_word": "memory",
+        "start": 86.85999,
+        "word": "memory"
+       },
+       {
+        "confidence": 1,
+        "end": 87.82,
+        "punctuated_word": "sticks,",
+        "start": 87.17999,
+        "word": "sticks"
+       },
+       {
+        "confidence": 0.9838867,
+        "end": 88.06,
+        "punctuated_word": "you",
+        "start": 87.82,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 88.21999,
+        "punctuated_word": "just",
+        "start": 88.06,
+        "word": "just"
+       },
+       {
+        "confidence": 1,
+        "end": 88.46,
+        "punctuated_word": "pull",
+        "start": 88.21999,
+        "word": "pull"
+       },
+       {
+        "confidence": 1,
+        "end": 88.7,
+        "punctuated_word": "on",
+        "start": 88.46,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 89.02,
+        "punctuated_word": "these",
+        "start": 88.7,
+        "word": "these"
+       },
+       {
+        "confidence": 1,
+        "end": 89.259995,
+        "punctuated_word": "two",
+        "start": 89.02,
+        "word": "two"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 89.579994,
+        "punctuated_word": "ears",
+        "start": 89.259995,
+        "word": "ears"
+       },
+       {
+        "confidence": 1,
+        "end": 90.21999,
+        "punctuated_word": "here",
+        "start": 89.579994,
+        "word": "here"
+       },
+       {
+        "confidence": 0.95166016,
+        "end": 93.02,
+        "punctuated_word": "and",
+        "start": 92.619995,
+        "word": "and"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 93.34,
+        "punctuated_word": "slide",
+        "start": 93.02,
+        "word": "slide"
+       },
+       {
+        "confidence": 1,
+        "end": 93.579994,
+        "punctuated_word": "them",
+        "start": 93.34,
+        "word": "them"
+       },
+       {
+        "confidence": 1,
+        "end": 93.74,
+        "punctuated_word": "out.",
+        "start": 93.579994,
+        "word": "out"
+       },
+       {
+        "confidence": 1,
+        "end": 98.715004,
+        "punctuated_word": "So",
+        "start": 98.475006,
+        "word": "so"
+       },
+       {
+        "confidence": 1,
+        "end": 99.035,
+        "punctuated_word": "we're",
+        "start": 98.715004,
+        "word": "we're"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 99.19501,
+        "punctuated_word": "gonna",
+        "start": 99.035,
+        "word": "gonna"
+       },
+       {
+        "confidence": 1,
+        "end": 99.355,
+        "punctuated_word": "be",
+        "start": 99.19501,
+        "word": "be"
+       },
+       {
+        "confidence": 1,
+        "end": 99.83501,
+        "punctuated_word": "installing",
+        "start": 99.355,
+        "word": "installing"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 100.475006,
+        "punctuated_word": "64",
+        "start": 99.83501,
+        "word": "64"
+       },
+       {
+        "confidence": 0.9970703,
+        "end": 100.875,
+        "punctuated_word": "gigs",
+        "start": 100.475006,
+        "word": "gigs"
+       },
+       {
+        "confidence": 1,
+        "end": 101.035,
+        "punctuated_word": "of",
+        "start": 100.875,
+        "word": "of"
+       },
+       {
+        "confidence": 0.9428711,
+        "end": 101.355,
+        "punctuated_word": "RAM",
+        "start": 101.035,
+        "word": "ram"
+       },
+       {
+        "confidence": 1,
+        "end": 101.595,
+        "punctuated_word": "in",
+        "start": 101.355,
+        "word": "in"
+       },
+       {
+        "confidence": 1,
+        "end": 102.235,
+        "punctuated_word": "total.",
+        "start": 101.595,
+        "word": "total"
+       },
+       {
+        "confidence": 1,
+        "end": 102.795006,
+        "punctuated_word": "I",
+        "start": 102.555,
+        "word": "i"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 103.355,
+        "punctuated_word": "particularly",
+        "start": 102.795006,
+        "word": "particularly"
+       },
+       {
+        "confidence": 1,
+        "end": 103.675,
+        "punctuated_word": "like",
+        "start": 103.355,
+        "word": "like"
+       },
+       {
+        "confidence": 1,
+        "end": 103.83501,
+        "punctuated_word": "this",
+        "start": 103.675,
+        "word": "this"
+       },
+       {
+        "confidence": 1,
+        "end": 104.075005,
+        "punctuated_word": "brand",
+        "start": 103.83501,
+        "word": "brand"
+       },
+       {
+        "confidence": 0.9941406,
+        "end": 104.395004,
+        "punctuated_word": "because",
+        "start": 104.075005,
+        "word": "because"
+       },
+       {
+        "confidence": 1,
+        "end": 104.635,
+        "punctuated_word": "they",
+        "start": 104.395004,
+        "word": "they"
+       },
+       {
+        "confidence": 1,
+        "end": 104.875,
+        "punctuated_word": "use",
+        "start": 104.635,
+        "word": "use"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 105.355,
+        "punctuated_word": "SK",
+        "start": 104.875,
+        "word": "sk"
+       },
+       {
+        "confidence": 0.8959961,
+        "end": 105.915,
+        "punctuated_word": "Hynix",
+        "start": 105.355,
+        "word": "hynix"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 106.315,
+        "punctuated_word": "modules",
+        "start": 105.915,
+        "word": "modules"
+       },
+       {
+        "confidence": 0.7817383,
+        "end": 106.555,
+        "punctuated_word": "in",
+        "start": 106.315,
+        "word": "in"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 106.795006,
+        "punctuated_word": "every",
+        "start": 106.555,
+        "word": "every"
+       },
+       {
+        "confidence": 1,
+        "end": 106.955,
+        "punctuated_word": "one",
+        "start": 106.795006,
+        "word": "one"
+       },
+       {
+        "confidence": 1,
+        "end": 107.115005,
+        "punctuated_word": "of",
+        "start": 106.955,
+        "word": "of"
+       },
+       {
+        "confidence": 1,
+        "end": 107.275,
+        "punctuated_word": "them.",
+        "start": 107.115005,
+        "word": "them"
+       },
+       {
+        "confidence": 0.55615234,
+        "end": 110.94,
+        "punctuated_word": "Install",
+        "start": 110.3,
+        "word": "install"
+       },
+       {
+        "confidence": 1,
+        "end": 111.18,
+        "punctuated_word": "the",
+        "start": 110.94,
+        "word": "the"
+       },
+       {
+        "confidence": 0.54089355,
+        "end": 111.82,
+        "punctuated_word": "ram.",
+        "start": 111.18,
+        "word": "ram"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 112.38,
+        "punctuated_word": "Just",
+        "start": 112.14,
+        "word": "just"
+       },
+       {
+        "confidence": 1,
+        "end": 112.7,
+        "punctuated_word": "slide",
+        "start": 112.38,
+        "word": "slide"
+       },
+       {
+        "confidence": 1,
+        "end": 112.86,
+        "punctuated_word": "it",
+        "start": 112.7,
+        "word": "it"
+       },
+       {
+        "confidence": 1,
+        "end": 113.02,
+        "punctuated_word": "in",
+        "start": 112.86,
+        "word": "in"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 113.34,
+        "punctuated_word": "like",
+        "start": 113.02,
+        "word": "like"
+       },
+       {
+        "confidence": 1,
+        "end": 113.82,
+        "punctuated_word": "so",
+        "start": 113.34,
+        "word": "so"
+       },
+       {
+        "confidence": 0.6479492,
+        "end": 114.22,
+        "punctuated_word": "and",
+        "start": 113.82,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 114.62,
+        "punctuated_word": "press",
+        "start": 114.22,
+        "word": "press"
+       },
+       {
+        "confidence": 1,
+        "end": 114.86,
+        "punctuated_word": "down",
+        "start": 114.62,
+        "word": "down"
+       },
+       {
+        "confidence": 1,
+        "end": 115.26,
+        "punctuated_word": "until",
+        "start": 114.86,
+        "word": "until"
+       },
+       {
+        "confidence": 1,
+        "end": 115.42,
+        "punctuated_word": "you",
+        "start": 115.26,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 115.58,
+        "punctuated_word": "hear",
+        "start": 115.42,
+        "word": "hear"
+       },
+       {
+        "confidence": 1,
+        "end": 115.74,
+        "punctuated_word": "it",
+        "start": 115.58,
+        "word": "it"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 116.38,
+        "punctuated_word": "click.",
+        "start": 115.74,
+        "word": "click"
+       },
+       {
+        "confidence": 1,
+        "end": 122.86,
+        "punctuated_word": "Now",
+        "start": 122.54,
+        "word": "now"
+       },
+       {
+        "confidence": 1,
+        "end": 123.1,
+        "punctuated_word": "that",
+        "start": 122.86,
+        "word": "that"
+       },
+       {
+        "confidence": 0.99194336,
+        "end": 123.66,
+        "punctuated_word": "everything's",
+        "start": 123.1,
+        "word": "everything's"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 123.9,
+        "punctuated_word": "done,",
+        "start": 123.66,
+        "word": "done"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 125.405,
+        "punctuated_word": "reinstall",
+        "start": 124.525,
+        "word": "reinstall"
+       },
+       {
+        "confidence": 1,
+        "end": 125.725,
+        "punctuated_word": "the",
+        "start": 125.405,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 126.045,
+        "punctuated_word": "lower",
+        "start": 125.725,
+        "word": "lower"
+       },
+       {
+        "confidence": 0.99853516,
+        "end": 126.765,
+        "punctuated_word": "cover.",
+        "start": 126.045,
+        "word": "cover"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 127.325,
+        "punctuated_word": "Press",
+        "start": 127.005,
+        "word": "press"
+       },
+       {
+        "confidence": 1,
+        "end": 127.564995,
+        "punctuated_word": "down",
+        "start": 127.325,
+        "word": "down"
+       },
+       {
+        "confidence": 1,
+        "end": 127.805,
+        "punctuated_word": "on",
+        "start": 127.564995,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 127.884995,
+        "punctuated_word": "the",
+        "start": 127.805,
+        "word": "the"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 128.285,
+        "punctuated_word": "perimeter",
+        "start": 127.884995,
+        "word": "perimeter"
+       },
+       {
+        "confidence": 1,
+        "end": 128.605,
+        "punctuated_word": "to",
+        "start": 128.285,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 128.845,
+        "punctuated_word": "lock",
+        "start": 128.605,
+        "word": "lock"
+       },
+       {
+        "confidence": 1,
+        "end": 129.005,
+        "punctuated_word": "the",
+        "start": 128.845,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 129.325,
+        "punctuated_word": "clips",
+        "start": 129.005,
+        "word": "clips"
+       },
+       {
+        "confidence": 1,
+        "end": 129.565,
+        "punctuated_word": "in",
+        "start": 129.325,
+        "word": "in"
+       },
+       {
+        "confidence": 1,
+        "end": 130.205,
+        "punctuated_word": "place.",
+        "start": 129.565,
+        "word": "place"
+       },
+       {
+        "confidence": 1,
+        "end": 132.125,
+        "punctuated_word": "Just",
+        "start": 131.72499,
+        "word": "just"
+       },
+       {
+        "confidence": 1,
+        "end": 132.285,
+        "punctuated_word": "like",
+        "start": 132.125,
+        "word": "like"
+       },
+       {
+        "confidence": 1,
+        "end": 132.44499,
+        "punctuated_word": "the",
+        "start": 132.285,
+        "word": "the"
+       },
+       {
+        "confidence": 0.92822266,
+        "end": 132.685,
+        "punctuated_word": "t",
+        "start": 132.44499,
+        "word": "t"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 132.925,
+        "punctuated_word": "five",
+        "start": 132.685,
+        "word": "five"
+       },
+       {
+        "confidence": 1,
+        "end": 133.485,
+        "punctuated_word": "eighty,",
+        "start": 132.925,
+        "word": "eighty"
+       },
+       {
+        "confidence": 1,
+        "end": 133.645,
+        "punctuated_word": "the",
+        "start": 133.485,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 133.965,
+        "punctuated_word": "rear",
+        "start": 133.645,
+        "word": "rear"
+       },
+       {
+        "confidence": 0.984375,
+        "end": 134.205,
+        "punctuated_word": "ridge",
+        "start": 133.965,
+        "word": "ridge"
+       },
+       {
+        "confidence": 1,
+        "end": 134.685,
+        "punctuated_word": "always",
+        "start": 134.205,
+        "word": "always"
+       },
+       {
+        "confidence": 1,
+        "end": 135.005,
+        "punctuated_word": "needs",
+        "start": 134.685,
+        "word": "needs"
+       },
+       {
+        "confidence": 1,
+        "end": 135.165,
+        "punctuated_word": "a",
+        "start": 135.005,
+        "word": "a"
+       },
+       {
+        "confidence": 1,
+        "end": 135.325,
+        "punctuated_word": "little",
+        "start": 135.165,
+        "word": "little"
+       },
+       {
+        "confidence": 1,
+        "end": 135.645,
+        "punctuated_word": "more",
+        "start": 135.325,
+        "word": "more"
+       },
+       {
+        "confidence": 1,
+        "end": 135.965,
+        "punctuated_word": "attention.",
+        "start": 135.645,
+        "word": "attention"
+       },
+       {
+        "confidence": 1,
+        "end": 138.4,
+        "punctuated_word": "Do",
+        "start": 138.08,
+        "word": "do"
+       },
+       {
+        "confidence": 1,
+        "end": 138.48,
+        "punctuated_word": "a",
+        "start": 138.4,
+        "word": "a"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 138.88,
+        "punctuated_word": "perimeter",
+        "start": 138.48,
+        "word": "perimeter"
+       },
+       {
+        "confidence": 1,
+        "end": 139.2,
+        "punctuated_word": "check",
+        "start": 138.88,
+        "word": "check"
+       },
+       {
+        "confidence": 1,
+        "end": 139.44,
+        "punctuated_word": "to",
+        "start": 139.2,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 139.6,
+        "punctuated_word": "make",
+        "start": 139.44,
+        "word": "make"
+       },
+       {
+        "confidence": 1,
+        "end": 139.76,
+        "punctuated_word": "sure",
+        "start": 139.6,
+        "word": "sure"
+       },
+       {
+        "confidence": 0.8527832,
+        "end": 140.24,
+        "punctuated_word": "everything's",
+        "start": 139.76,
+        "word": "everything's"
+       },
+       {
+        "confidence": 0.99609375,
+        "end": 140.64,
+        "punctuated_word": "correctly",
+        "start": 140.24,
+        "word": "correctly"
+       },
+       {
+        "confidence": 0.80859375,
+        "end": 141.44,
+        "punctuated_word": "seated,",
+        "start": 140.64,
+        "word": "seated"
+       },
+       {
+        "confidence": 1,
+        "end": 143.28,
+        "punctuated_word": "and",
+        "start": 143.12,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 143.68,
+        "punctuated_word": "tighten",
+        "start": 143.28,
+        "word": "tighten"
+       },
+       {
+        "confidence": 1,
+        "end": 143.92,
+        "punctuated_word": "the",
+        "start": 143.68,
+        "word": "the"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 144.24,
+        "punctuated_word": "screw.",
+        "start": 143.92,
+        "word": "screw"
+       },
+       {
+        "confidence": 0.7602539,
+        "end": 152.33499,
+        "punctuated_word": "Don't",
+        "start": 151.935,
+        "word": "don't"
+       },
+       {
+        "confidence": 1,
+        "end": 152.575,
+        "punctuated_word": "forget",
+        "start": 152.33499,
+        "word": "forget"
+       },
+       {
+        "confidence": 1,
+        "end": 152.815,
+        "punctuated_word": "to",
+        "start": 152.575,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 153.295,
+        "punctuated_word": "reinstall",
+        "start": 152.815,
+        "word": "reinstall"
+       },
+       {
+        "confidence": 1,
+        "end": 153.535,
+        "punctuated_word": "the",
+        "start": 153.295,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 154.095,
+        "punctuated_word": "external",
+        "start": 153.535,
+        "word": "external"
+       },
+       {
+        "confidence": 1,
+        "end": 154.815,
+        "punctuated_word": "battery.",
+        "start": 154.095,
+        "word": "battery"
+       },
+       {
+        "confidence": 0.9690755,
+        "end": 158.495,
+        "punctuated_word": "Reactivate",
+        "start": 157.855,
+        "word": "reactivate"
+       },
+       {
+        "confidence": 1,
+        "end": 158.735,
+        "punctuated_word": "the",
+        "start": 158.495,
+        "word": "the"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 159.215,
+        "punctuated_word": "internal",
+        "start": 158.735,
+        "word": "internal"
+       },
+       {
+        "confidence": 1,
+        "end": 159.535,
+        "punctuated_word": "battery",
+        "start": 159.215,
+        "word": "battery"
+       },
+       {
+        "confidence": 1,
+        "end": 159.775,
+        "punctuated_word": "by",
+        "start": 159.535,
+        "word": "by"
+       },
+       {
+        "confidence": 1,
+        "end": 160.175,
+        "punctuated_word": "connecting",
+        "start": 159.775,
+        "word": "connecting"
+       },
+       {
+        "confidence": 1,
+        "end": 160.33499,
+        "punctuated_word": "a",
+        "start": 160.175,
+        "word": "a"
+       },
+       {
+        "confidence": 1,
+        "end": 160.655,
+        "punctuated_word": "power",
+        "start": 160.33499,
+        "word": "power"
+       },
+       {
+        "confidence": 1,
+        "end": 161.455,
+        "punctuated_word": "supply.",
+        "start": 160.655,
+        "word": "supply"
+       },
+       {
+        "confidence": 1,
+        "end": 163.85501,
+        "punctuated_word": "This",
+        "start": 163.295,
+        "word": "this"
+       },
+       {
+        "confidence": 1,
+        "end": 164.255,
+        "punctuated_word": "one",
+        "start": 164.015,
+        "word": "one"
+       },
+       {
+        "confidence": 0.9902344,
+        "end": 164.975,
+        "punctuated_word": "blinks,",
+        "start": 164.255,
+        "word": "blinks"
+       },
+       {
+        "confidence": 1,
+        "end": 165.295,
+        "punctuated_word": "which",
+        "start": 165.215,
+        "word": "which"
+       },
+       {
+        "confidence": 1,
+        "end": 165.535,
+        "punctuated_word": "means",
+        "start": 165.295,
+        "word": "means"
+       },
+       {
+        "confidence": 1,
+        "end": 165.775,
+        "punctuated_word": "we're",
+        "start": 165.535,
+        "word": "we're"
+       },
+       {
+        "confidence": 1,
+        "end": 165.935,
+        "punctuated_word": "good",
+        "start": 165.775,
+        "word": "good"
+       },
+       {
+        "confidence": 1,
+        "end": 166.095,
+        "punctuated_word": "to",
+        "start": 165.935,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 166.255,
+        "punctuated_word": "go.",
+        "start": 166.095,
+        "word": "go"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 166.95,
+        "punctuated_word": "Boot",
+        "start": 166.55,
+        "word": "boot"
+       },
+       {
+        "confidence": 1,
+        "end": 167.11,
+        "punctuated_word": "it",
+        "start": 166.95,
+        "word": "it"
+       },
+       {
+        "confidence": 0.9123535,
+        "end": 167.43001,
+        "punctuated_word": "up.",
+        "start": 167.11,
+        "word": "up"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 167.67,
+        "punctuated_word": "Go",
+        "start": 167.43001,
+        "word": "go"
+       },
+       {
+        "confidence": 1,
+        "end": 167.83,
+        "punctuated_word": "to",
+        "start": 167.67,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 167.99,
+        "punctuated_word": "the",
+        "start": 167.83,
+        "word": "the"
+       },
+       {
+        "confidence": 0.99121094,
+        "end": 168.63,
+        "punctuated_word": "performance",
+        "start": 167.99,
+        "word": "performance"
+       },
+       {
+        "confidence": 1,
+        "end": 169.03,
+        "punctuated_word": "tab",
+        "start": 168.63,
+        "word": "tab"
+       },
+       {
+        "confidence": 1,
+        "end": 169.27,
+        "punctuated_word": "in",
+        "start": 169.03,
+        "word": "in"
+       },
+       {
+        "confidence": 0.9892578,
+        "end": 169.59,
+        "punctuated_word": "task",
+        "start": 169.27,
+        "word": "task"
+       },
+       {
+        "confidence": 0.92626953,
+        "end": 170.39001,
+        "punctuated_word": "manager.",
+        "start": 169.59,
+        "word": "manager"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 171.99,
+        "punctuated_word": "And",
+        "start": 171.75,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 172.23,
+        "punctuated_word": "once",
+        "start": 171.99,
+        "word": "once"
+       },
+       {
+        "confidence": 1,
+        "end": 172.39,
+        "punctuated_word": "you",
+        "start": 172.23,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 172.63,
+        "punctuated_word": "see",
+        "start": 172.39,
+        "word": "see"
+       },
+       {
+        "confidence": 1,
+        "end": 172.79001,
+        "punctuated_word": "your",
+        "start": 172.63,
+        "word": "your"
+       },
+       {
+        "confidence": 1,
+        "end": 173.03,
+        "punctuated_word": "new",
+        "start": 172.79001,
+        "word": "new"
+       },
+       {
+        "confidence": 0.921875,
+        "end": 173.43001,
+        "punctuated_word": "RAM",
+        "start": 173.03,
+        "word": "ram"
+       },
+       {
+        "confidence": 1,
+        "end": 173.83,
+        "punctuated_word": "correctly",
+        "start": 173.43001,
+        "word": "correctly"
+       },
+       {
+        "confidence": 0.75,
+        "end": 174.55,
+        "punctuated_word": "red,",
+        "start": 173.83,
+        "word": "red"
+       },
+       {
+        "confidence": 1,
+        "end": 175.11,
+        "punctuated_word": "you're",
+        "start": 174.79001,
+        "word": "you're"
+       },
+       {
+        "confidence": 1,
+        "end": 175.35,
+        "punctuated_word": "good",
+        "start": 175.11,
+        "word": "good"
+       },
+       {
+        "confidence": 1,
+        "end": 175.51,
+        "punctuated_word": "to",
+        "start": 175.35,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 175.99,
+        "punctuated_word": "go.",
+        "start": 175.51,
+        "word": "go"
+       },
+       {
+        "confidence": 1,
+        "end": 177.59,
+        "punctuated_word": "I",
+        "start": 177.27,
+        "word": "i"
+       },
+       {
+        "confidence": 1,
+        "end": 177.83,
+        "punctuated_word": "hope",
+        "start": 177.59,
+        "word": "hope"
+       },
+       {
+        "confidence": 1,
+        "end": 177.99,
+        "punctuated_word": "you",
+        "start": 177.83,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 178.31,
+        "punctuated_word": "found",
+        "start": 177.99,
+        "word": "found"
+       },
+       {
+        "confidence": 1,
+        "end": 178.55,
+        "punctuated_word": "this",
+        "start": 178.31,
+        "word": "this"
+       },
+       {
+        "confidence": 1,
+        "end": 178.87,
+        "punctuated_word": "video",
+        "start": 178.55,
+        "word": "video"
+       },
+       {
+        "confidence": 1,
+        "end": 179.27,
+        "punctuated_word": "useful.",
+        "start": 178.87,
+        "word": "useful"
+       },
+       {
+        "confidence": 1,
+        "end": 180.015,
+        "punctuated_word": "If",
+        "start": 179.77501,
+        "word": "if"
+       },
+       {
+        "confidence": 1,
+        "end": 180.175,
+        "punctuated_word": "you",
+        "start": 180.015,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 180.335,
+        "punctuated_word": "want",
+        "start": 180.175,
+        "word": "want"
+       },
+       {
+        "confidence": 1,
+        "end": 180.41501,
+        "punctuated_word": "to",
+        "start": 180.335,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 180.575,
+        "punctuated_word": "see",
+        "start": 180.41501,
+        "word": "see"
+       },
+       {
+        "confidence": 1,
+        "end": 180.815,
+        "punctuated_word": "more",
+        "start": 180.575,
+        "word": "more"
+       },
+       {
+        "confidence": 1,
+        "end": 180.975,
+        "punctuated_word": "of",
+        "start": 180.815,
+        "word": "of"
+       },
+       {
+        "confidence": 1,
+        "end": 181.295,
+        "punctuated_word": "these",
+        "start": 180.975,
+        "word": "these"
+       },
+       {
+        "confidence": 1,
+        "end": 181.85501,
+        "punctuated_word": "DIY",
+        "start": 181.295,
+        "word": "diy"
+       },
+       {
+        "confidence": 0.99853516,
+        "end": 182.575,
+        "punctuated_word": "guides,",
+        "start": 181.85501,
+        "word": "guides"
+       },
+       {
+        "confidence": 1,
+        "end": 182.735,
+        "punctuated_word": "please",
+        "start": 182.575,
+        "word": "please"
+       },
+       {
+        "confidence": 1,
+        "end": 183.05501,
+        "punctuated_word": "feel",
+        "start": 182.735,
+        "word": "feel"
+       },
+       {
+        "confidence": 1,
+        "end": 183.295,
+        "punctuated_word": "free",
+        "start": 183.05501,
+        "word": "free"
+       },
+       {
+        "confidence": 1,
+        "end": 183.455,
+        "punctuated_word": "to",
+        "start": 183.295,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 183.695,
+        "punctuated_word": "hit",
+        "start": 183.455,
+        "word": "hit"
+       },
+       {
+        "confidence": 0.9980469,
+        "end": 183.935,
+        "punctuated_word": "like",
+        "start": 183.695,
+        "word": "like"
+       },
+       {
+        "confidence": 1,
+        "end": 184.175,
+        "punctuated_word": "on",
+        "start": 183.935,
+        "word": "on"
+       },
+       {
+        "confidence": 1,
+        "end": 184.335,
+        "punctuated_word": "this",
+        "start": 184.175,
+        "word": "this"
+       },
+       {
+        "confidence": 1,
+        "end": 184.575,
+        "punctuated_word": "video",
+        "start": 184.335,
+        "word": "video"
+       },
+       {
+        "confidence": 0.9951172,
+        "end": 184.815,
+        "punctuated_word": "and",
+        "start": 184.575,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 185.295,
+        "punctuated_word": "subscribe",
+        "start": 184.815,
+        "word": "subscribe"
+       },
+       {
+        "confidence": 1,
+        "end": 185.455,
+        "punctuated_word": "to",
+        "start": 185.295,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 185.695,
+        "punctuated_word": "my",
+        "start": 185.455,
+        "word": "my"
+       },
+       {
+        "confidence": 1,
+        "end": 186.255,
+        "punctuated_word": "channel.",
+        "start": 185.695,
+        "word": "channel"
+       },
+       {
+        "confidence": 1,
+        "end": 186.655,
+        "punctuated_word": "I",
+        "start": 186.49501,
+        "word": "i"
+       },
+       {
+        "confidence": 1,
+        "end": 187.215,
+        "punctuated_word": "promise",
+        "start": 186.655,
+        "word": "promise"
+       },
+       {
+        "confidence": 1,
+        "end": 187.535,
+        "punctuated_word": "not",
+        "start": 187.215,
+        "word": "not"
+       },
+       {
+        "confidence": 1,
+        "end": 187.695,
+        "punctuated_word": "to",
+        "start": 187.535,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 188.015,
+        "punctuated_word": "spam",
+        "start": 187.695,
+        "word": "spam"
+       },
+       {
+        "confidence": 1,
+        "end": 188.255,
+        "punctuated_word": "your",
+        "start": 188.015,
+        "word": "your"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 188.49501,
+        "punctuated_word": "feed",
+        "start": 188.255,
+        "word": "feed"
+       },
+       {
+        "confidence": 1,
+        "end": 188.655,
+        "punctuated_word": "with",
+        "start": 188.49501,
+        "word": "with"
+       },
+       {
+        "confidence": 0.97509766,
+        "end": 189.295,
+        "punctuated_word": "clickbaity",
+        "start": 188.655,
+        "word": "clickbaity"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 189.935,
+        "punctuated_word": "thumbnails",
+        "start": 189.295,
+        "word": "thumbnails"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 190.255,
+        "punctuated_word": "and",
+        "start": 189.935,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 190.49501,
+        "punctuated_word": "the",
+        "start": 190.255,
+        "word": "the"
+       },
+       {
+        "confidence": 1,
+        "end": 190.815,
+        "punctuated_word": "like.",
+        "start": 190.49501,
+        "word": "like"
+       },
+       {
+        "confidence": 1,
+        "end": 191.56688,
+        "punctuated_word": "There",
+        "start": 191.16689,
+        "word": "there"
+       },
+       {
+        "confidence": 1,
+        "end": 191.72688,
+        "punctuated_word": "should",
+        "start": 191.56688,
+        "word": "should"
+       },
+       {
+        "confidence": 1,
+        "end": 191.96689,
+        "punctuated_word": "be",
+        "start": 191.72688,
+        "word": "be"
+       },
+       {
+        "confidence": 1,
+        "end": 192.12688,
+        "punctuated_word": "some",
+        "start": 191.96689,
+        "word": "some"
+       },
+       {
+        "confidence": 1,
+        "end": 192.36688,
+        "punctuated_word": "more",
+        "start": 192.12688,
+        "word": "more"
+       },
+       {
+        "confidence": 1,
+        "end": 192.92688,
+        "punctuated_word": "DIY",
+        "start": 192.36688,
+        "word": "diy"
+       },
+       {
+        "confidence": 1,
+        "end": 193.40688,
+        "punctuated_word": "videos",
+        "start": 192.92688,
+        "word": "videos"
+       },
+       {
+        "confidence": 1,
+        "end": 193.80688,
+        "punctuated_word": "popping",
+        "start": 193.40688,
+        "word": "popping"
+       },
+       {
+        "confidence": 1,
+        "end": 193.96689,
+        "punctuated_word": "up",
+        "start": 193.80688,
+        "word": "up"
+       },
+       {
+        "confidence": 1,
+        "end": 194.20688,
+        "punctuated_word": "right",
+        "start": 193.96689,
+        "word": "right"
+       },
+       {
+        "confidence": 1,
+        "end": 194.52689,
+        "punctuated_word": "about",
+        "start": 194.20688,
+        "word": "about"
+       },
+       {
+        "confidence": 1,
+        "end": 195.08688,
+        "punctuated_word": "now.",
+        "start": 194.52689,
+        "word": "now"
+       },
+       {
+        "confidence": 0.99902344,
+        "end": 195.24689,
+        "punctuated_word": "If",
+        "start": 195.08688,
+        "word": "if"
+       },
+       {
+        "confidence": 1,
+        "end": 195.48688,
+        "punctuated_word": "you're",
+        "start": 195.24689,
+        "word": "you're"
+       },
+       {
+        "confidence": 1,
+        "end": 195.80688,
+        "punctuated_word": "interested",
+        "start": 195.48688,
+        "word": "interested"
+       },
+       {
+        "confidence": 1,
+        "end": 196.04688,
+        "punctuated_word": "in",
+        "start": 195.80688,
+        "word": "in"
+       },
+       {
+        "confidence": 1,
+        "end": 196.28688,
+        "punctuated_word": "any",
+        "start": 196.04688,
+        "word": "any"
+       },
+       {
+        "confidence": 1,
+        "end": 196.44688,
+        "punctuated_word": "of",
+        "start": 196.28688,
+        "word": "of"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 196.9269,
+        "punctuated_word": "them,",
+        "start": 196.44688,
+        "word": "them"
+       },
+       {
+        "confidence": 1,
+        "end": 197.32687,
+        "punctuated_word": "feel",
+        "start": 197.00688,
+        "word": "feel"
+       },
+       {
+        "confidence": 1,
+        "end": 197.56688,
+        "punctuated_word": "free",
+        "start": 197.32687,
+        "word": "free"
+       },
+       {
+        "confidence": 1,
+        "end": 197.72688,
+        "punctuated_word": "to",
+        "start": 197.56688,
+        "word": "to"
+       },
+       {
+        "confidence": 1,
+        "end": 197.96689,
+        "punctuated_word": "click",
+        "start": 197.72688,
+        "word": "click"
+       },
+       {
+        "confidence": 0.9995117,
+        "end": 198.60689,
+        "punctuated_word": "away.",
+        "start": 197.96689,
+        "word": "away"
+       },
+       {
+        "confidence": 1,
+        "end": 199.16689,
+        "punctuated_word": "Thank",
+        "start": 198.84688,
+        "word": "thank"
+       },
+       {
+        "confidence": 1,
+        "end": 199.40688,
+        "punctuated_word": "you",
+        "start": 199.16689,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 199.56688,
+        "punctuated_word": "for",
+        "start": 199.40688,
+        "word": "for"
+       },
+       {
+        "confidence": 0.9946289,
+        "end": 200.20688,
+        "punctuated_word": "watching,",
+        "start": 199.56688,
+        "word": "watching"
+       },
+       {
+        "confidence": 1,
+        "end": 200.36688,
+        "punctuated_word": "and",
+        "start": 200.20688,
+        "word": "and"
+       },
+       {
+        "confidence": 1,
+        "end": 200.60689,
+        "punctuated_word": "I'll",
+        "start": 200.36688,
+        "word": "i'll"
+       },
+       {
+        "confidence": 1,
+        "end": 200.76688,
+        "punctuated_word": "see",
+        "start": 200.60689,
+        "word": "see"
+       },
+       {
+        "confidence": 1,
+        "end": 201.00688,
+        "punctuated_word": "you",
+        "start": 200.76688,
+        "word": "you"
+       },
+       {
+        "confidence": 1,
+        "end": 201.24689,
+        "punctuated_word": "next",
+        "start": 201.00688,
+        "word": "next"
+       },
+       {
+        "confidence": 1,
+        "end": 201.48688,
+        "punctuated_word": "time.",
+        "start": 201.24689,
+        "word": "time"
+       }
+      ]
+     }
+    ],
+    "detected_language": "en",
+    "language_confidence": 0.9850167
+   }
+  ]
+ }
+}

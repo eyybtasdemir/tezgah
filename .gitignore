@@ -1,0 +1,11 @@
+# Anahtarlar
+.env
+.claude/settings.local.json
+
+# Kurulumla gelenler
+node_modules/
+.venv/
+__pycache__/
+
+# Ustanın ham videosu (99 MB, GitHub sınırına yakın; 720p kopyası app/data/ram altında)
+work_video/

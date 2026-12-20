@@ -1,0 +1,236 @@
+{
+  "machine": "Lenovo ThinkPad T480",
+  "task": "Dizüstü bilgisayarda RAM değişimi",
+  "language": "tr",
+  "source_video": "work_video/Thinkpad-T480-RAM-Upgrade-Guide-Lenovo-64GB-Memory-DIY-Replacement080p.mp4",
+  "extraction": "karelerden elle çıkarıldı + Deepgram Nova-3 dökümü (transcript.json) ile düzeltildi; LLM karşılaştırması: steps_llm.json",
+  "status": "taslak",
+  "approved_by": null,
+  "steps": [
+    {
+      "id": 1,
+      "start": "00:00",
+      "end": "00:08",
+      "action": "Bilgisayarı kapat, şarj kablosunu çıkar ve tornavidayı hazırla",
+      "tools": [
+        "tornavida_ph1"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "Cihaz tamamen kapalı olmalı, uyku modunda değil"
+      ],
+      "safety": [
+        "Şarj kablosu takılıyken kapağı açma"
+      ],
+      "ppe": [],
+      "keyframe": "00:06",
+      "usta_notu": null,
+      "confidence": "medium",
+      "reason": "Usta bu adımı anlatmıyor; kapalı cihaz ve hazır tornavida görüntüden çıkarıldı"
+    },
+    {
+      "id": 2,
+      "start": "00:08",
+      "end": "00:15",
+      "action": "Cihazı ters çevir, mandalları aç ve harici bataryayı çıkar",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "İki batarya mandalı da açık konumda olmalı"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "00:14",
+      "usta_notu": "Her zaman önce harici bataryayı çıkararak başlıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 3,
+      "start": "00:15",
+      "end": "00:34",
+      "action": "BIOS'a gir ve Config > Power altında dahili bataryayı devre dışı bırak",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Dahili batarya devre dışı kalınca cihaz kendiliğinden kapanır",
+        "Bundan sonra cihazı açmak için şarj adaptörü takılmalı",
+        "Güç düğmesine birkaç kez basarak gücün kesildiğini doğrula"
+      ],
+      "safety": [
+        "Dahili batarya devre dışı bırakılmadan anakarta dokunma"
+      ],
+      "ppe": [],
+      "keyframe": "00:26",
+      "usta_notu": "BIOS'a girip dahili bataryayı devre dışı bırakıyoruz. Gücün kesildiğinden emin olmak için güç düğmesine birkaç kez basıp deniyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 4,
+      "start": "00:34",
+      "end": "00:58",
+      "action": "Alt kapağın vidalarını gevşet",
+      "tools": [
+        "tornavida_ph1"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "6 vida var; vidalar kapağa tutunan tiptedir, tamamen çıkmaz",
+        "Plastik vida tutucusu aşınmış olabilir, vidayı kaybetme"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "00:52",
+      "usta_notu": "Alt kapağı altı vida tutuyor. Vidaların kapakta plastik tutucularla kalması gerekir ama buradaki birinin tutucusu aşınmıştı; buna dikkat edin.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 5,
+      "start": "00:58",
+      "end": "01:24",
+      "action": "Alt kapağı kenarlardan ayırarak kaldır",
+      "tools": [],
+      "unknown_tool": "Usta tırnakla açıyor; plastik kazıyıcı önerilebilir",
+      "critical_points": [
+        "Arka köşelerden birinden başla, öne doğru ilerle; sonra diğer taraf",
+        "Ön kenar çıkınca arka kenarı çöz, kapağı hafifçe aşağı kaydırıp al",
+        "Metal alet kullanma, kasa çizilir"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:06",
+      "usta_notu": "Klipsleri arka köşelerden birinden başlayıp öne doğru çözüyoruz, sonra diğer tarafta aynısını yapıyoruz. Ön taraf çıkınca arka kenara geçiyoruz. Ardından kapağı biraz aşağı kaydırıp çıkarıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 6,
+      "start": "01:24",
+      "end": "01:36",
+      "action": "Eski RAM modülünü yan klipsleri dışa iterek çıkar",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Yandaki iki kulakçığı (klips) dışa çek, modül kalkınca kaydırarak çıkar",
+        "Modülü altın temas yüzeyinden tutma"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:30",
+      "usta_notu": "RAM modüllerini çıkarmak için yandaki iki kulakçığı çekip modülü kaydırarak çıkarıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 7,
+      "start": "01:36",
+      "end": "01:48",
+      "action": "Yeni RAM modülünün tipini ve kapasitesini etiketten kontrol et",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Modül DDR4 SO-DIMM olmalı (videoda 32 GB 3200 MHz)"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:44",
+      "usta_notu": "Toplam 64 GB RAM takacağız.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 8,
+      "start": "01:48",
+      "end": "02:02",
+      "action": "Yeni modülleri yuvaya açıyla tak ve klipsler kilitlenene kadar aşağı bastır",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Modüldeki çentik yuvadaki çıkıntıyla hizalı olmalı",
+        "Tık sesi duyulana kadar bastır, iki klips de oturmalı",
+        "İki yuvaya da takıldı (2 x 32 GB)"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:56",
+      "usta_notu": "Modülü yuvaya böyle kaydırıp tık sesini duyana kadar aşağı bastırıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 9,
+      "start": "02:02",
+      "end": "02:22",
+      "action": "Alt kapağı yerleştir ve kenarlara bastırarak tırnakları oturt",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Kenarlar boyunca bastır; arka kenar daha fazla özen ister",
+        "Kenarlarda boşluk kalmamalı"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:08",
+      "usta_notu": "Alt kapağı yerine takıyoruz. Klipslerin kilitlenmesi için kenarlar boyunca bastırıyoruz. Arka kenar her zaman biraz daha özen ister.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 10,
+      "start": "02:22",
+      "end": "02:32",
+      "action": "Alt kapak vidalarını sık",
+      "tools": [
+        "tornavida_ph1"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "Sıkmadan önce kapağın tüm kenarlarının oturduğunu kontrol et",
+        "Fazla sıkma, plastik dişler bozulur"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:28",
+      "usta_notu": "Her şeyin doğru oturduğunu görmek için kenarları baştan sona kontrol edip vidaları sıkıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 11,
+      "start": "02:32",
+      "end": "02:44",
+      "action": "Harici bataryayı tak ve şarj adaptörünü bağlayarak cihazı aç",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Dahili batarya devre dışı olduğu için cihaz ilk açılışta adaptör ister",
+        "Adaptör takılınca ışık yanıp sönmeli"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:42",
+      "usta_notu": "Harici bataryayı takmayı unutmayın. Şarj adaptörünü bağlayınca dahili batarya yeniden etkinleşir. Işık yanıp sönüyorsa sorun yok.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 12,
+      "start": "02:44",
+      "end": "02:56",
+      "action": "Görev Yöneticisi > Performans > Bellek ekranında yeni kapasiteyi doğrula",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Görev Yöneticisi > Performans > Bellek'te toplam 64 GB görünmeli"
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:52",
+      "usta_notu": "Cihazı açıp Görev Yöneticisi'nde Performans sekmesine gidiyoruz. Yeni RAM doğru görünüyorsa işlem tamam.",
+      "confidence": "high",
+      "reason": null
+    }
+  ]
+}

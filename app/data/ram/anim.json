@@ -1,0 +1,116 @@
+{
+ "steps": [
+  {
+   "id": 1,
+   "view": "real",
+   "motion": "none",
+   "focus": [],
+   "sequence": false
+  },
+  {
+   "id": 2,
+   "view": "bottom",
+   "motion": "slide_out",
+   "focus": [
+    "mandal_sol",
+    "mandal_sag",
+    "harici_batarya"
+   ],
+   "sequence": true
+  },
+  {
+   "id": 3,
+   "view": "real",
+   "motion": "none",
+   "focus": [],
+   "sequence": false
+  },
+  {
+   "id": 4,
+   "view": "bottom",
+   "motion": "unscrew",
+   "focus": [
+    "vida_1",
+    "vida_2",
+    "vida_3",
+    "vida_4",
+    "vida_5",
+    "vida_6"
+   ],
+   "sequence": true
+  },
+  {
+   "id": 5,
+   "view": "bottom",
+   "motion": "lift_cover",
+   "focus": [],
+   "sequence": false
+  },
+  {
+   "id": 6,
+   "view": "inside",
+   "motion": "remove_module",
+   "focus": [
+    "ram_1",
+    "ram_2"
+   ],
+   "sequence": true
+  },
+  {
+   "id": 7,
+   "view": "real",
+   "motion": "none",
+   "focus": [],
+   "sequence": false
+  },
+  {
+   "id": 8,
+   "view": "inside",
+   "motion": "insert_module",
+   "focus": [
+    "ram_1",
+    "ram_2"
+   ],
+   "sequence": true
+  },
+  {
+   "id": 9,
+   "view": "bottom",
+   "motion": "press_edges",
+   "focus": [],
+   "sequence": false
+  },
+  {
+   "id": 10,
+   "view": "bottom",
+   "motion": "screw",
+   "focus": [
+    "vida_1",
+    "vida_2",
+    "vida_3",
+    "vida_4",
+    "vida_5",
+    "vida_6"
+   ],
+   "sequence": true
+  },
+  {
+   "id": 11,
+   "view": "bottom",
+   "motion": "slide_in",
+   "focus": [
+    "harici_batarya"
+   ],
+   "sequence": false
+  },
+  {
+   "id": 12,
+   "view": "real",
+   "motion": "none",
+   "focus": [],
+   "sequence": false
+  }
+ ],
+ "device": "Lenovo ThinkPad T480",
+ "device_file": "lenovo_thinkpad_t480.json"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "egitim-web",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["app/web/server.py", "8765"],
+      "port": 8765
+    }
+  ]
+}
