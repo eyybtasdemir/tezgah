@@ -1,8 +1,18 @@
-# Usta videosundan onaylı fabrika eğitimi
+# Tezgah
+
+**Usta videosundan onaylı fabrika eğitimi.**
+
+![Tezgah paneli](docs/tezgah_panel.jpg)
 
 Ustanın telefonla çektiği kısa bir iş videosu, mühendis onayından geçen adım adım bir eğitime dönüşür. Eğitimde seslendirmeli video, kontrol listesi ve senaryo soruları bulunur.
 
 Sistem videodan adımları çıkarır ve her bilgiye kaynağını yazar: **usta** (konuşmadan), **görüntü** (videodan) veya **firma kuralı** (prosedürden). Firma kuralları "onay bekliyor" etiketi taşır. Mühendis onaylamadan hiçbir eğitim yayına çıkmaz.
+
+## Ürün videosu
+
+[![Tezgah ürün videosu: ustanın çekimi, yapay zekâ anlatımı ve quiz'i (TR/AR), çalışanlara atama](docs/tezgah_urun_videosu_kapak.jpg)](docs/tezgah_urun_videosu.mp4)
+
+37 saniyelik akış: ustanın gerçek çekimi, ondan üretilen Türkçe ve Arapça anlatım ile quiz, ardından eğitimin çalışanlara atanması. Görsele tıklayınca video açılır.
 
 ## Örnek çıktılar
 
