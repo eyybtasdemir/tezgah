@@ -35,6 +35,17 @@ CNC ve torna örneklerinde ustanın gerçek videosu oynar. Görüntünün karanl
 4. **Video:** LLM yalnız sahne planını (JSON) yazar. Remotion ve Three.js şablonları videoyu render eder. Üretken video modeli kullanılmaz, bu yüzden makine ve adımlar tutarlı kalır.
 5. **Onay:** Tekniker ve mühendis web ekranlarında eğitimi inceler. Gerekirse düzeltme notu bırakır; ilgili adım ya da soru yeniden üretilir. Yayın kararını mühendis verir.
 
+## Tech stack
+
+| Katman | Teknoloji |
+|---|---|
+| Yapay zekâ modelleri | [Eachlabs](https://eachlabs.ai) üzerinden: Deepgram Nova-3 (konuşmadan yazıya, kelime zamanlı), Gemini 3.6 Flash (adım çıkarma, yazım düzeltme, quiz, sahne planı, düzeltme), Gemini 3.8 Flash TTS (TR/EN/AR seslendirme) |
+| Pipeline | Python 3, ffmpeg (kare ve ses işleme) |
+| Video | Remotion 4, React 19, TypeScript |
+| 3B | Three.js, React Three Fiber (`@remotion/three`), koddan modellenen makineler (dizüstü, CNC, torna) |
+| Web | Bağımlılıksız Python HTTP sunucusu, düz HTML/CSS/JavaScript |
+| Dışa aktarma | Jira CSV (adımlar ve anahtar kareler) |
+
 ## Klasörler
 
 | Yol | İçerik |
