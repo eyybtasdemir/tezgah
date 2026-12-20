@@ -1,0 +1,89 @@
+{
+  "questions": [
+    {
+      "step_id": 1,
+      "source": "safety",
+      "question": "1. adımda kapağı açmadan önce hangi güvenlik uyarısına uyulmalıdır?",
+      "options": [
+        "Alt kapak vidaları sıkılmalıdır.",
+        "Şarj kablosu takılıyken kapak açılmamalıdır.",
+        "Cihaz uyku moduna alınmalıdır.",
+        "Harici batarya takılmalıdır."
+      ],
+      "answer": 1,
+      "explanation": "1. adımdaki güvenlik uyarısına göre şarj kablosu takılıyken kapak açılmamalıdır."
+    },
+    {
+      "step_id": 3,
+      "source": "safety",
+      "question": "3. adıma göre anakarta dokunmadan önce yapılması gereken güvenlik önlemi nedir?",
+      "options": [
+        "Şarj adaptörü takılmalıdır.",
+        "Alt kapak vidaları sıkılmalıdır.",
+        "Dahili batarya devre dışı bırakılmalıdır.",
+        "Harici batarya takılmalıdır."
+      ],
+      "answer": 2,
+      "explanation": "3. adımdaki güvenlik uyarısında dahili batarya devre dışı bırakılmadan anakarta dokunulmaması gerektiği belirtilmiştir."
+    },
+    {
+      "step_id": 4,
+      "source": "order",
+      "question": "4. adım olan alt kapağın vidalarını gevşetme işleminden hemen önce hangi adım uygulanmalıdır?",
+      "options": [
+        "Alt kapağı kenarlardan ayırmak.",
+        "BIOS'a girip dahili bataryayı devre dışı bırakmak.",
+        "Eski RAM modülünü çıkarmak.",
+        "Yeni RAM modülünün etiketini kontrol etmek."
+      ],
+      "answer": 1,
+      "explanation": "İşlem sırasına göre 4. adımdan hemen önce 3. adımda BIOS'a girilip dahili batarya devre dışı bırakılır."
+    },
+    {
+      "step_id": 5,
+      "source": "critical_points",
+      "question": "5. adımda alt kapağı çıkarırken kasanın çizilmesini önlemek için neye dikkat edilmelidir?",
+      "options": [
+        "Metal alet kullanılmamalıdır.",
+        "Vidalar tamamen çıkarılmalıdır.",
+        "Plastik vida tutucusu sökülmelidir.",
+        "Şarj adaptörü takılmalıdır."
+      ],
+      "answer": 0,
+      "explanation": "5. adımın kritik noktalarında kasanın çizilmemesi için metal alet kullanılmaması gerektiği açıklanmıştır."
+    },
+    {
+      "step_id": 6,
+      "source": "critical_points",
+      "question": "6. adımda eski RAM modülü sökülürken temas yüzeyi ile ilgili kritik nokta nedir?",
+      "options": [
+        "Modül altın temas yüzeyinden tutulmamalıdır.",
+        "Yan klipsler içe doğru bastırılmalıdır.",
+        "Güç düğmesine birkaç kez basılmalıdır.",
+        "Kasa kenarları bastırılarak oturtulmalıdır."
+      ],
+      "answer": 0,
+      "explanation": "6. adımın kritik noktalarında RAM modülünün altın temas yüzeyinden tutulmaması gerektiği belirtilmiştir."
+    },
+    {
+      "step_id": 10,
+      "source": "critical_points",
+      "question": "10. adımda alt kapak vidaları sıkılırken plastik dişlerin bozulmaması için ne yapılmalıdır?",
+      "options": [
+        "Vidalar gevşetilmelidir.",
+        "Vidalar tamamen çıkarılmalıdır.",
+        "Vidalar sıkılmadan önce şarj adaptörü takılmalıdır.",
+        "Vidalar fazla sıkılmamalıdır."
+      ],
+      "answer": 3,
+      "explanation": "10. adımdaki kritik noktaya göre plastik dişlerin bozulmaması için vidaların fazla sıkılmaması gerekir."
+    }
+  ],
+  "review_flags": [],
+  "task": "Dizüstü bilgisayarda RAM değişimi",
+  "machine": "Lenovo ThinkPad T480",
+  "language": "tr",
+  "based_on_status": "taslak",
+  "status": "taslak",
+  "approved_by": null
+}

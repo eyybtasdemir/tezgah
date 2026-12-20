@@ -1,0 +1,1910 @@
+{
+ "lang": "tr",
+ "fps": 30,
+ "lead": 0.4,
+ "ui": {
+  "step": "Adım",
+  "critical": "Kritik nokta",
+  "safety": "Güvenlik",
+  "tools": "Alet",
+  "master": "Usta notu",
+  "summary": "Özet",
+  "real": "Ustanın videosu",
+  "safety_label": "Güvenlik",
+  "critical_label": "Dikkat",
+  "speaker": "Usta",
+  "tools_label": "Gerekli alet",
+  "no_tools": "Alet gerekmez",
+  "approved": "Onaylayan",
+  "steps": "adım",
+  "done": "İşlem tamam"
+ },
+ "device": {
+  "device": "Lenovo ThinkPad T480",
+  "status": "taslak",
+  "approved_by": null,
+  "source": "work_video karelerinden ölçüldü (bottom: 00:36, inside: 02:02). Koordinatlar 0-1 arası, menteşe tarafı üstte.",
+  "aspect": 1.4,
+  "views": {
+   "bottom": {
+    "label": "Alt görünüş",
+    "parts": [
+     {
+      "id": "kapak",
+      "kind": "cover",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+     },
+     {
+      "id": "batarya_yuvasi",
+      "kind": "bay",
+      "x": 0.18,
+      "y": 0.0,
+      "w": 0.59,
+      "h": 0.26
+     },
+     {
+      "id": "harici_batarya",
+      "kind": "battery",
+      "label": "Harici batarya",
+      "x": 0.19,
+      "y": 0.01,
+      "w": 0.57,
+      "h": 0.23
+     },
+     {
+      "id": "mandal_sol",
+      "kind": "latch",
+      "x": 0.115,
+      "y": 0.2,
+      "w": 0.05,
+      "h": 0.035
+     },
+     {
+      "id": "mandal_sag",
+      "kind": "latch",
+      "x": 0.79,
+      "y": 0.2,
+      "w": 0.05,
+      "h": 0.035
+     },
+     {
+      "id": "izgara_1",
+      "kind": "vent",
+      "x": 0.34,
+      "y": 0.37,
+      "w": 0.27,
+      "h": 0.05
+     },
+     {
+      "id": "izgara_2",
+      "kind": "vent",
+      "x": 0.35,
+      "y": 0.49,
+      "w": 0.27,
+      "h": 0.05
+     },
+     {
+      "id": "izgara_3",
+      "kind": "vent",
+      "x": 0.13,
+      "y": 0.72,
+      "w": 0.16,
+      "h": 0.05
+     },
+     {
+      "id": "izgara_4",
+      "kind": "vent",
+      "x": 0.36,
+      "y": 0.7,
+      "w": 0.28,
+      "h": 0.05
+     },
+     {
+      "id": "izgara_5",
+      "kind": "vent",
+      "x": 0.75,
+      "y": 0.33,
+      "w": 0.19,
+      "h": 0.2
+     },
+     {
+      "id": "ayak_1",
+      "kind": "foot",
+      "x": 0.075,
+      "y": 0.11,
+      "w": 0.03,
+      "h": 0.08
+     },
+     {
+      "id": "ayak_2",
+      "kind": "foot",
+      "x": 0.86,
+      "y": 0.05,
+      "w": 0.03,
+      "h": 0.08
+     },
+     {
+      "id": "ayak_3",
+      "kind": "foot",
+      "x": 0.105,
+      "y": 0.86,
+      "w": 0.03,
+      "h": 0.08
+     },
+     {
+      "id": "ayak_4",
+      "kind": "foot",
+      "x": 0.9,
+      "y": 0.82,
+      "w": 0.03,
+      "h": 0.08
+     }
+    ],
+    "hotspots": {
+     "vida_1": {
+      "x": 0.04,
+      "y": 0.11,
+      "label": "Vida 1"
+     },
+     "vida_2": {
+      "x": 0.91,
+      "y": 0.04,
+      "label": "Vida 2"
+     },
+     "vida_3": {
+      "x": 0.26,
+      "y": 0.41,
+      "label": "Vida 3"
+     },
+     "vida_4": {
+      "x": 0.71,
+      "y": 0.29,
+      "label": "Vida 4"
+     },
+     "vida_5": {
+      "x": 0.055,
+      "y": 0.97,
+      "label": "Vida 5"
+     },
+     "vida_6": {
+      "x": 0.96,
+      "y": 0.89,
+      "label": "Vida 6"
+     },
+     "mandal_sol": {
+      "x": 0.14,
+      "y": 0.217,
+      "label": "Sol mandal"
+     },
+     "mandal_sag": {
+      "x": 0.815,
+      "y": 0.217,
+      "label": "Sağ mandal"
+     },
+     "harici_batarya": {
+      "x": 0.475,
+      "y": 0.125,
+      "label": "Harici batarya"
+     }
+    },
+    "edge_path": [
+     [
+      [
+       0.0,
+       0.02
+      ],
+      [
+       0.0,
+       0.98
+      ]
+     ],
+     [
+      [
+       1.0,
+       0.02
+      ],
+      [
+       1.0,
+       0.98
+      ]
+     ],
+     [
+      [
+       0.02,
+       0.0
+      ],
+      [
+       0.98,
+       0.0
+      ]
+     ]
+    ]
+   },
+   "inside": {
+    "label": "İç görünüş (alt kapak açık)",
+    "parts": [
+     {
+      "id": "kasa",
+      "kind": "cover",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1
+     },
+     {
+      "id": "anakart",
+      "kind": "board",
+      "x": 0.03,
+      "y": 0.05,
+      "w": 0.94,
+      "h": 0.9
+     },
+     {
+      "id": "yuva_arkasi",
+      "kind": "dark",
+      "x": 0.18,
+      "y": 0.08,
+      "w": 0.61,
+      "h": 0.14
+     },
+     {
+      "id": "fan",
+      "kind": "fan",
+      "label": "Fan",
+      "x": 0.72,
+      "y": 0.28,
+      "w": 0.21,
+      "h": 0.3
+     },
+     {
+      "id": "ssd",
+      "kind": "ssd",
+      "label": "SSD",
+      "x": 0.08,
+      "y": 0.64,
+      "w": 0.33,
+      "h": 0.32
+     },
+     {
+      "id": "ram_1",
+      "kind": "ram_slot",
+      "label": "RAM yuvası 1",
+      "x": 0.45,
+      "y": 0.42,
+      "w": 0.22,
+      "h": 0.15
+     },
+     {
+      "id": "ram_2",
+      "kind": "ram_slot",
+      "label": "RAM yuvası 2",
+      "x": 0.42,
+      "y": 0.6,
+      "w": 0.22,
+      "h": 0.11
+     },
+     {
+      "id": "dahili_batarya",
+      "kind": "battery",
+      "label": "Dahili batarya",
+      "x": 0.67,
+      "y": 0.6,
+      "w": 0.27,
+      "h": 0.33
+     }
+    ],
+    "hotspots": {
+     "ram_1": {
+      "x": 0.56,
+      "y": 0.495,
+      "label": "RAM yuvası 1"
+     },
+     "ram_2": {
+      "x": 0.53,
+      "y": 0.655,
+      "label": "RAM yuvası 2"
+     },
+     "dahili_batarya": {
+      "x": 0.805,
+      "y": 0.765,
+      "label": "Dahili batarya"
+     }
+    }
+   }
+  }
+ },
+ "task": "Dizüstü bilgisayarda RAM değişimi",
+ "machine": "Lenovo ThinkPad T480",
+ "approved_by": null,
+ "scenes": [
+  {
+   "type": "title",
+   "task": "Dizüstü bilgisayarda RAM değişimi",
+   "machine": "Lenovo ThinkPad T480",
+   "count": 12,
+   "tools": [
+    "PH1 tornavida"
+   ],
+   "audio": "ram/audio/intro.wav",
+   "words": [
+    {
+     "w": "Hoş",
+     "s": 0.08,
+     "e": 0.64
+    },
+    {
+     "w": "geldiniz.",
+     "s": 0.64,
+     "e": 1.21
+    },
+    {
+     "w": "Bu",
+     "s": 1.21,
+     "e": 1.77
+    },
+    {
+     "w": "eğitimde",
+     "s": 1.77,
+     "e": 2.34
+    },
+    {
+     "w": "Lenovo",
+     "s": 2.34,
+     "e": 2.9
+    },
+    {
+     "w": "ThinkPad",
+     "s": 2.9,
+     "e": 3.47
+    },
+    {
+     "w": "T480",
+     "s": 3.47,
+     "e": 4.03
+    },
+    {
+     "w": "bilgisayarda",
+     "s": 4.03,
+     "e": 4.6
+    },
+    {
+     "w": "RAM",
+     "s": 4.6,
+     "e": 5.16
+    },
+    {
+     "w": "değişimini",
+     "s": 5.16,
+     "e": 5.73
+    },
+    {
+     "w": "güvenli",
+     "s": 5.73,
+     "e": 6.29
+    },
+    {
+     "w": "bir",
+     "s": 6.29,
+     "e": 6.86
+    },
+    {
+     "w": "şekilde",
+     "s": 6.86,
+     "e": 7.42
+    },
+    {
+     "w": "nasıl",
+     "s": 7.42,
+     "e": 7.99
+    },
+    {
+     "w": "yapacağınızı",
+     "s": 7.99,
+     "e": 8.55
+    },
+    {
+     "w": "öğreneceksiniz.",
+     "s": 8.55,
+     "e": 9.12
+    }
+   ],
+   "frames": 327
+  },
+  {
+   "type": "step",
+   "id": 1,
+   "headline": "Bilgisayarı kapatıp şarj kablosunu çıkarın",
+   "caution": "Şarj kablosu takılıyken kapağı açmayın",
+   "caution_level": "safety",
+   "tools": [
+    "PH1 tornavida"
+   ],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 0,
+   "clip_end": 8,
+   "anim": {
+    "id": 1,
+    "view": "real",
+    "motion": "none",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_01.wav",
+   "words": [
+    {
+     "w": "Bilgisayarı",
+     "s": 0.24,
+     "e": 0.83
+    },
+    {
+     "w": "tamamen",
+     "s": 0.83,
+     "e": 1.42
+    },
+    {
+     "w": "kapatın,",
+     "s": 1.42,
+     "e": 2.0
+    },
+    {
+     "w": "uyku",
+     "s": 2.0,
+     "e": 2.59
+    },
+    {
+     "w": "modunda",
+     "s": 2.59,
+     "e": 3.18
+    },
+    {
+     "w": "kalmasın.",
+     "s": 3.18,
+     "e": 3.77
+    },
+    {
+     "w": "Şarj",
+     "s": 3.77,
+     "e": 4.36
+    },
+    {
+     "w": "kablosunu",
+     "s": 4.36,
+     "e": 4.95
+    },
+    {
+     "w": "çıkarıp",
+     "s": 4.95,
+     "e": 5.53
+    },
+    {
+     "w": "tornavidayı",
+     "s": 5.53,
+     "e": 6.12
+    },
+    {
+     "w": "hazırlayın.",
+     "s": 6.12,
+     "e": 6.71
+    },
+    {
+     "w": "Şarj",
+     "s": 6.71,
+     "e": 7.3
+    },
+    {
+     "w": "kablosu",
+     "s": 7.3,
+     "e": 7.89
+    },
+    {
+     "w": "takılıyken",
+     "s": 7.89,
+     "e": 8.48
+    },
+    {
+     "w": "asla",
+     "s": 8.48,
+     "e": 9.06
+    },
+    {
+     "w": "kapağı",
+     "s": 9.06,
+     "e": 9.65
+    },
+    {
+     "w": "açmayın.",
+     "s": 9.65,
+     "e": 10.24
+    }
+   ],
+   "frames": 352
+  },
+  {
+   "type": "step",
+   "id": 2,
+   "headline": "Harici bataryayı çıkarın",
+   "caution": "İki batarya mandalı da açık olmalıdır",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 8,
+   "clip_end": 15,
+   "anim": {
+    "id": 2,
+    "view": "bottom",
+    "motion": "slide_out",
+    "focus": [
+     "mandal_sol",
+     "mandal_sag",
+     "harici_batarya"
+    ],
+    "sequence": true
+   },
+   "audio": "ram/audio/step_02.wav",
+   "words": [
+    {
+     "w": "Her",
+     "s": 0.24,
+     "e": 0.72
+    },
+    {
+     "w": "zaman",
+     "s": 0.72,
+     "e": 1.21
+    },
+    {
+     "w": "önce",
+     "s": 1.21,
+     "e": 1.69
+    },
+    {
+     "w": "harici",
+     "s": 1.69,
+     "e": 2.18
+    },
+    {
+     "w": "bataryayı",
+     "s": 2.18,
+     "e": 2.66
+    },
+    {
+     "w": "çıkararak",
+     "s": 2.66,
+     "e": 3.15
+    },
+    {
+     "w": "başlıyoruz.",
+     "s": 3.15,
+     "e": 3.63
+    },
+    {
+     "w": "Cihazı",
+     "s": 3.63,
+     "e": 4.11
+    },
+    {
+     "w": "ters",
+     "s": 4.11,
+     "e": 4.6
+    },
+    {
+     "w": "çevirin,",
+     "s": 4.6,
+     "e": 5.08
+    },
+    {
+     "w": "iki",
+     "s": 5.08,
+     "e": 5.57
+    },
+    {
+     "w": "batarya",
+     "s": 5.57,
+     "e": 6.05
+    },
+    {
+     "w": "mandalını",
+     "s": 6.05,
+     "e": 6.53
+    },
+    {
+     "w": "da",
+     "s": 6.53,
+     "e": 7.02
+    },
+    {
+     "w": "açık",
+     "s": 7.02,
+     "e": 7.5
+    },
+    {
+     "w": "konuma",
+     "s": 7.5,
+     "e": 7.99
+    },
+    {
+     "w": "getirip",
+     "s": 7.99,
+     "e": 8.47
+    },
+    {
+     "w": "bataryayı",
+     "s": 8.47,
+     "e": 8.96
+    },
+    {
+     "w": "çıkarın.",
+     "s": 8.96,
+     "e": 9.44
+    }
+   ],
+   "frames": 328
+  },
+  {
+   "type": "step",
+   "id": 3,
+   "headline": "Dahili bataryayı BIOS'tan kapatın",
+   "caution": "Dahili batarya devre dışı bırakılmadan anakarta dokunmayın",
+   "caution_level": "safety",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 15,
+   "clip_end": 34,
+   "anim": {
+    "id": 3,
+    "view": "real",
+    "motion": "none",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_03.wav",
+   "words": [
+    {
+     "w": "BIOS'a",
+     "s": 0.24,
+     "e": 0.79
+    },
+    {
+     "w": "girip",
+     "s": 0.79,
+     "e": 1.35
+    },
+    {
+     "w": "Config",
+     "s": 1.35,
+     "e": 1.9
+    },
+    {
+     "w": "ve",
+     "s": 1.9,
+     "e": 2.45
+    },
+    {
+     "w": "Power",
+     "s": 2.45,
+     "e": 3.01
+    },
+    {
+     "w": "altından",
+     "s": 3.01,
+     "e": 3.56
+    },
+    {
+     "w": "dahili",
+     "s": 3.56,
+     "e": 4.11
+    },
+    {
+     "w": "bataryayı",
+     "s": 4.11,
+     "e": 4.67
+    },
+    {
+     "w": "devre",
+     "s": 4.67,
+     "e": 5.22
+    },
+    {
+     "w": "dışı",
+     "s": 5.22,
+     "e": 5.77
+    },
+    {
+     "w": "bırakın.",
+     "s": 5.77,
+     "e": 6.33
+    },
+    {
+     "w": "Güç",
+     "s": 6.33,
+     "e": 6.88
+    },
+    {
+     "w": "düğmesine",
+     "s": 6.88,
+     "e": 7.43
+    },
+    {
+     "w": "birkaç",
+     "s": 7.43,
+     "e": 7.99
+    },
+    {
+     "w": "kez",
+     "s": 7.99,
+     "e": 8.54
+    },
+    {
+     "w": "basarak",
+     "s": 8.54,
+     "e": 9.09
+    },
+    {
+     "w": "gücün",
+     "s": 9.09,
+     "e": 9.65
+    },
+    {
+     "w": "kesildiğini",
+     "s": 9.65,
+     "e": 10.2
+    },
+    {
+     "w": "doğrulayın.",
+     "s": 10.2,
+     "e": 10.75
+    },
+    {
+     "w": "Dahili",
+     "s": 10.75,
+     "e": 11.31
+    },
+    {
+     "w": "batarya",
+     "s": 11.31,
+     "e": 11.86
+    },
+    {
+     "w": "kapanmadan",
+     "s": 11.86,
+     "e": 12.41
+    },
+    {
+     "w": "anakarta",
+     "s": 12.41,
+     "e": 12.97
+    },
+    {
+     "w": "dokunmayın.",
+     "s": 12.97,
+     "e": 13.52
+    }
+   ],
+   "frames": 454
+  },
+  {
+   "type": "step",
+   "id": 4,
+   "headline": "Alt kapak vidalarını gevşetin",
+   "caution": "Vidalar kapağa tutunur, tamamen çıkarmayın",
+   "caution_level": "critical",
+   "tools": [
+    "PH1 tornavida"
+   ],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 34,
+   "clip_end": 58,
+   "anim": {
+    "id": 4,
+    "view": "bottom",
+    "motion": "unscrew",
+    "focus": [
+     "vida_1",
+     "vida_2",
+     "vida_3",
+     "vida_4",
+     "vida_5",
+     "vida_6"
+    ],
+    "sequence": true
+   },
+   "audio": "ram/audio/step_04.wav",
+   "words": [
+    {
+     "w": "Alt",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "kapağı",
+     "s": 0.66,
+     "e": 1.16
+    },
+    {
+     "w": "tutan",
+     "s": 1.16,
+     "e": 1.65
+    },
+    {
+     "w": "altı",
+     "s": 1.65,
+     "e": 2.15
+    },
+    {
+     "w": "vidayı",
+     "s": 2.15,
+     "e": 2.65
+    },
+    {
+     "w": "gevşetin.",
+     "s": 2.65,
+     "e": 3.15
+    },
+    {
+     "w": "Vidalar",
+     "s": 3.15,
+     "e": 3.64
+    },
+    {
+     "w": "kapakta",
+     "s": 3.64,
+     "e": 4.14
+    },
+    {
+     "w": "kalır",
+     "s": 4.14,
+     "e": 4.64
+    },
+    {
+     "w": "ancak",
+     "s": 4.64,
+     "e": 5.14
+    },
+    {
+     "w": "plastik",
+     "s": 5.14,
+     "e": 5.64
+    },
+    {
+     "w": "tutucu",
+     "s": 5.64,
+     "e": 6.13
+    },
+    {
+     "w": "aşınmış",
+     "s": 6.13,
+     "e": 6.63
+    },
+    {
+     "w": "olabileceğinden",
+     "s": 6.63,
+     "e": 7.13
+    },
+    {
+     "w": "vidayı",
+     "s": 7.13,
+     "e": 7.63
+    },
+    {
+     "w": "kaybetmemeye",
+     "s": 7.63,
+     "e": 8.12
+    },
+    {
+     "w": "dikkat",
+     "s": 8.12,
+     "e": 8.62
+    },
+    {
+     "w": "edin.",
+     "s": 8.62,
+     "e": 9.12
+    }
+   ],
+   "frames": 319
+  },
+  {
+   "type": "step",
+   "id": 5,
+   "headline": "Alt kapağı ayırarak çıkarın",
+   "caution": "Metal alet kullanmayın, kasa çizilebilir",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 58,
+   "clip_end": 84,
+   "anim": {
+    "id": 5,
+    "view": "bottom",
+    "motion": "lift_cover",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_05.wav",
+   "words": [
+    {
+     "w": "Klipsleri",
+     "s": 0.08,
+     "e": 0.59
+    },
+    {
+     "w": "arka",
+     "s": 0.59,
+     "e": 1.11
+    },
+    {
+     "w": "köşeden",
+     "s": 1.11,
+     "e": 1.62
+    },
+    {
+     "w": "başlayıp",
+     "s": 1.62,
+     "e": 2.14
+    },
+    {
+     "w": "öne",
+     "s": 2.14,
+     "e": 2.65
+    },
+    {
+     "w": "doğru",
+     "s": 2.65,
+     "e": 3.17
+    },
+    {
+     "w": "çözün,",
+     "s": 3.17,
+     "e": 3.68
+    },
+    {
+     "w": "diğer",
+     "s": 3.68,
+     "e": 4.2
+    },
+    {
+     "w": "tarafa",
+     "s": 4.2,
+     "e": 4.71
+    },
+    {
+     "w": "geçin.",
+     "s": 4.71,
+     "e": 5.23
+    },
+    {
+     "w": "Ön",
+     "s": 5.23,
+     "e": 5.74
+    },
+    {
+     "w": "kenar",
+     "s": 5.74,
+     "e": 6.26
+    },
+    {
+     "w": "çıkınca",
+     "s": 6.26,
+     "e": 6.77
+    },
+    {
+     "w": "arka",
+     "s": 6.77,
+     "e": 7.29
+    },
+    {
+     "w": "kenarı",
+     "s": 7.29,
+     "e": 7.8
+    },
+    {
+     "w": "çözüp",
+     "s": 7.8,
+     "e": 8.32
+    },
+    {
+     "w": "kapağı",
+     "s": 8.32,
+     "e": 8.83
+    },
+    {
+     "w": "aşağı",
+     "s": 8.83,
+     "e": 9.35
+    },
+    {
+     "w": "kaydırarak",
+     "s": 9.35,
+     "e": 9.86
+    },
+    {
+     "w": "kaldırın.",
+     "s": 9.86,
+     "e": 10.38
+    },
+    {
+     "w": "Metal",
+     "s": 10.38,
+     "e": 10.89
+    },
+    {
+     "w": "alet",
+     "s": 10.89,
+     "e": 11.41
+    },
+    {
+     "w": "kullanmayın.",
+     "s": 11.41,
+     "e": 11.92
+    }
+   ],
+   "frames": 408
+  },
+  {
+   "type": "step",
+   "id": 6,
+   "headline": "Eski RAM modülünü çıkarın",
+   "caution": "Modülü altın temas yüzeyinden tutmayın",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 84,
+   "clip_end": 96,
+   "anim": {
+    "id": 6,
+    "view": "inside",
+    "motion": "remove_module",
+    "focus": [
+     "ram_1",
+     "ram_2"
+    ],
+    "sequence": true
+   },
+   "audio": "ram/audio/step_06.wav",
+   "words": [
+    {
+     "w": "Yandaki",
+     "s": 0.24,
+     "e": 0.77
+    },
+    {
+     "w": "iki",
+     "s": 0.77,
+     "e": 1.29
+    },
+    {
+     "w": "klipsi",
+     "s": 1.29,
+     "e": 1.82
+    },
+    {
+     "w": "dışa",
+     "s": 1.82,
+     "e": 2.34
+    },
+    {
+     "w": "çekin",
+     "s": 2.34,
+     "e": 2.87
+    },
+    {
+     "w": "ve",
+     "s": 2.87,
+     "e": 3.39
+    },
+    {
+     "w": "modül",
+     "s": 3.39,
+     "e": 3.92
+    },
+    {
+     "w": "kalkınca",
+     "s": 3.92,
+     "e": 4.44
+    },
+    {
+     "w": "kaydırarak",
+     "s": 4.44,
+     "e": 4.97
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.97,
+     "e": 5.49
+    },
+    {
+     "w": "Modülü",
+     "s": 5.49,
+     "e": 6.02
+    },
+    {
+     "w": "kesinlikle",
+     "s": 6.02,
+     "e": 6.54
+    },
+    {
+     "w": "altın",
+     "s": 6.54,
+     "e": 7.07
+    },
+    {
+     "w": "temas",
+     "s": 7.07,
+     "e": 7.59
+    },
+    {
+     "w": "yüzeyinden",
+     "s": 7.59,
+     "e": 8.12
+    },
+    {
+     "w": "tutmayın.",
+     "s": 8.12,
+     "e": 8.64
+    }
+   ],
+   "frames": 307
+  },
+  {
+   "type": "step",
+   "id": 7,
+   "headline": "Yeni RAM etiketini kontrol edin",
+   "caution": "Modül DDR4 SO-DIMM tipinde olmalıdır",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 96,
+   "clip_end": 108,
+   "anim": {
+    "id": 7,
+    "view": "real",
+    "motion": "none",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_07.wav",
+   "words": [
+    {
+     "w": "Yeni",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "RAM",
+     "s": 0.66,
+     "e": 1.17
+    },
+    {
+     "w": "modülünün",
+     "s": 1.17,
+     "e": 1.67
+    },
+    {
+     "w": "tipini",
+     "s": 1.67,
+     "e": 2.18
+    },
+    {
+     "w": "ve",
+     "s": 2.18,
+     "e": 2.68
+    },
+    {
+     "w": "kapasitesini",
+     "s": 2.68,
+     "e": 3.18
+    },
+    {
+     "w": "etiketten",
+     "s": 3.18,
+     "e": 3.69
+    },
+    {
+     "w": "kontrol",
+     "s": 3.69,
+     "e": 4.19
+    },
+    {
+     "w": "edin.",
+     "s": 4.19,
+     "e": 4.7
+    },
+    {
+     "w": "Toplam",
+     "s": 4.7,
+     "e": 5.2
+    },
+    {
+     "w": "64",
+     "s": 5.2,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.3
+    },
+    {
+     "w": "RAM",
+     "s": 6.3,
+     "e": 6.85
+    },
+    {
+     "w": "takacağız,",
+     "s": 6.85,
+     "e": 7.39
+    },
+    {
+     "w": "modül",
+     "s": 7.39,
+     "e": 7.94
+    },
+    {
+     "w": "DDR4",
+     "s": 7.94,
+     "e": 8.48
+    },
+    {
+     "w": "SO-DIMM",
+     "s": 8.48,
+     "e": 9.12
+    },
+    {
+     "w": "olmalıdır.",
+     "s": 9.12,
+     "e": 9.6
+    }
+   ],
+   "frames": 338
+  },
+  {
+   "type": "step",
+   "id": 8,
+   "headline": "Yeni RAM modüllerini takın",
+   "caution": "Tık sesi duyulana kadar aşağı bastırın",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 108,
+   "clip_end": 122,
+   "anim": {
+    "id": 8,
+    "view": "inside",
+    "motion": "insert_module",
+    "focus": [
+     "ram_1",
+     "ram_2"
+    ],
+    "sequence": true
+   },
+   "audio": "ram/audio/step_08.wav",
+   "words": [
+    {
+     "w": "Yeni",
+     "s": 0.24,
+     "e": 0.74
+    },
+    {
+     "w": "modülleri",
+     "s": 0.74,
+     "e": 1.24
+    },
+    {
+     "w": "çentiğe",
+     "s": 1.24,
+     "e": 1.74
+    },
+    {
+     "w": "hizalayıp",
+     "s": 1.74,
+     "e": 2.24
+    },
+    {
+     "w": "yuvaya",
+     "s": 2.24,
+     "e": 2.74
+    },
+    {
+     "w": "açıyla",
+     "s": 2.74,
+     "e": 3.24
+    },
+    {
+     "w": "kaydırın.",
+     "s": 3.24,
+     "e": 3.74
+    },
+    {
+     "w": "Tık",
+     "s": 3.74,
+     "e": 4.24
+    },
+    {
+     "w": "sesini",
+     "s": 4.24,
+     "e": 4.74
+    },
+    {
+     "w": "duyana",
+     "s": 4.74,
+     "e": 5.24
+    },
+    {
+     "w": "ve",
+     "s": 5.24,
+     "e": 5.74
+    },
+    {
+     "w": "iki",
+     "s": 5.74,
+     "e": 6.24
+    },
+    {
+     "w": "klips",
+     "s": 6.24,
+     "e": 6.56
+    },
+    {
+     "w": "de",
+     "s": 6.56,
+     "e": 6.88
+    },
+    {
+     "w": "kilitlenene",
+     "s": 6.88,
+     "e": 7.32
+    },
+    {
+     "w": "kadar",
+     "s": 7.32,
+     "e": 7.76
+    },
+    {
+     "w": "aşağı",
+     "s": 7.76,
+     "e": 8.2
+    },
+    {
+     "w": "bastırın.",
+     "s": 8.2,
+     "e": 8.64
+    }
+   ],
+   "frames": 304
+  },
+  {
+   "type": "step",
+   "id": 9,
+   "headline": "Alt kapağı kenarlara bastırarak oturtun",
+   "caution": "Kenarlarda hiçbir boşluk kalmamalıdır",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 122,
+   "clip_end": 142,
+   "anim": {
+    "id": 9,
+    "view": "bottom",
+    "motion": "press_edges",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_09.wav",
+   "words": [
+    {
+     "w": "Alt",
+     "s": 0.08,
+     "e": 0.69
+    },
+    {
+     "w": "kapağı",
+     "s": 0.69,
+     "e": 1.31
+    },
+    {
+     "w": "yerleştirip",
+     "s": 1.31,
+     "e": 1.92
+    },
+    {
+     "w": "kenarlar",
+     "s": 1.92,
+     "e": 2.53
+    },
+    {
+     "w": "boyunca",
+     "s": 2.53,
+     "e": 3.15
+    },
+    {
+     "w": "bastırarak",
+     "s": 3.15,
+     "e": 3.76
+    },
+    {
+     "w": "tırnakları",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "oturtun.",
+     "s": 4.4,
+     "e": 4.79
+    },
+    {
+     "w": "Arka",
+     "s": 4.79,
+     "e": 5.18
+    },
+    {
+     "w": "kenara",
+     "s": 5.18,
+     "e": 5.58
+    },
+    {
+     "w": "daha",
+     "s": 5.58,
+     "e": 5.97
+    },
+    {
+     "w": "fazla",
+     "s": 5.97,
+     "e": 6.36
+    },
+    {
+     "w": "özen",
+     "s": 6.36,
+     "e": 6.75
+    },
+    {
+     "w": "gösterin,",
+     "s": 6.75,
+     "e": 7.14
+    },
+    {
+     "w": "hiç",
+     "s": 7.14,
+     "e": 7.54
+    },
+    {
+     "w": "boşluk",
+     "s": 7.54,
+     "e": 7.93
+    },
+    {
+     "w": "kalmasın.",
+     "s": 7.93,
+     "e": 8.32
+    }
+   ],
+   "frames": 298
+  },
+  {
+   "type": "step",
+   "id": 10,
+   "headline": "Alt kapak vidalarını sıkın",
+   "caution": "Fazla sıkmayın, plastik dişler bozulabilir",
+   "caution_level": "critical",
+   "tools": [
+    "PH1 tornavida"
+   ],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 142,
+   "clip_end": 152,
+   "anim": {
+    "id": 10,
+    "view": "bottom",
+    "motion": "screw",
+    "focus": [
+     "vida_1",
+     "vida_2",
+     "vida_3",
+     "vida_4",
+     "vida_5",
+     "vida_6"
+    ],
+    "sequence": true
+   },
+   "audio": "ram/audio/step_10.wav",
+   "words": [
+    {
+     "w": "Vidaları",
+     "s": 0.24,
+     "e": 0.76
+    },
+    {
+     "w": "sıkmadan",
+     "s": 0.76,
+     "e": 1.28
+    },
+    {
+     "w": "önce",
+     "s": 1.28,
+     "e": 1.81
+    },
+    {
+     "w": "kenarların",
+     "s": 1.81,
+     "e": 2.33
+    },
+    {
+     "w": "tamamen",
+     "s": 2.33,
+     "e": 2.85
+    },
+    {
+     "w": "oturduğunu",
+     "s": 2.85,
+     "e": 3.37
+    },
+    {
+     "w": "kontrol",
+     "s": 3.37,
+     "e": 3.9
+    },
+    {
+     "w": "edin.",
+     "s": 3.9,
+     "e": 4.42
+    },
+    {
+     "w": "Vidaları",
+     "s": 4.42,
+     "e": 4.94
+    },
+    {
+     "w": "sıkın",
+     "s": 4.94,
+     "e": 5.46
+    },
+    {
+     "w": "ancak",
+     "s": 5.46,
+     "e": 5.99
+    },
+    {
+     "w": "plastik",
+     "s": 5.99,
+     "e": 6.51
+    },
+    {
+     "w": "dişleri",
+     "s": 6.51,
+     "e": 7.03
+    },
+    {
+     "w": "bozmamak",
+     "s": 7.03,
+     "e": 7.55
+    },
+    {
+     "w": "için",
+     "s": 7.55,
+     "e": 8.08
+    },
+    {
+     "w": "fazla",
+     "s": 8.08,
+     "e": 8.6
+    },
+    {
+     "w": "zorlamayın.",
+     "s": 8.6,
+     "e": 9.12
+    }
+   ],
+   "frames": 321
+  },
+  {
+   "type": "step",
+   "id": 11,
+   "headline": "Bataryayı takıp adaptörü bağlayın",
+   "caution": "Cihaz ilk açılışta şarj adaptörü ister",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 152,
+   "clip_end": 164,
+   "anim": {
+    "id": 11,
+    "view": "bottom",
+    "motion": "slide_in",
+    "focus": [
+     "harici_batarya"
+    ],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_11.wav",
+   "words": [
+    {
+     "w": "Harici",
+     "s": 0.16,
+     "e": 0.71
+    },
+    {
+     "w": "bataryayı",
+     "s": 0.71,
+     "e": 1.27
+    },
+    {
+     "w": "takmayı",
+     "s": 1.27,
+     "e": 1.82
+    },
+    {
+     "w": "unutmayın.",
+     "s": 1.82,
+     "e": 2.38
+    },
+    {
+     "w": "Şarj",
+     "s": 2.38,
+     "e": 2.93
+    },
+    {
+     "w": "adaptörünü",
+     "s": 2.93,
+     "e": 3.49
+    },
+    {
+     "w": "bağlayın",
+     "s": 3.49,
+     "e": 4.04
+    },
+    {
+     "w": "ve",
+     "s": 4.04,
+     "e": 4.6
+    },
+    {
+     "w": "cihazı",
+     "s": 4.6,
+     "e": 5.15
+    },
+    {
+     "w": "açın.",
+     "s": 5.15,
+     "e": 5.71
+    },
+    {
+     "w": "Adaptör",
+     "s": 5.71,
+     "e": 6.26
+    },
+    {
+     "w": "bağlandığında",
+     "s": 6.26,
+     "e": 6.82
+    },
+    {
+     "w": "ışık",
+     "s": 6.82,
+     "e": 7.37
+    },
+    {
+     "w": "yanıp",
+     "s": 7.37,
+     "e": 7.93
+    },
+    {
+     "w": "sönecektir.",
+     "s": 7.93,
+     "e": 8.48
+    }
+   ],
+   "frames": 303
+  },
+  {
+   "type": "step",
+   "id": 12,
+   "headline": "Bellek kapasitesini Görev Yöneticisi'nden doğrulayın",
+   "caution": "Bellek ekranında toplam 64 GB görünmelidir",
+   "caution_level": "critical",
+   "tools": [],
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 164,
+   "clip_end": 176,
+   "anim": {
+    "id": 12,
+    "view": "real",
+    "motion": "none",
+    "focus": [],
+    "sequence": false
+   },
+   "audio": "ram/audio/step_12.wav",
+   "words": [
+    {
+     "w": "Görev",
+     "s": 0.08,
+     "e": 0.64
+    },
+    {
+     "w": "Yöneticisi",
+     "s": 0.64,
+     "e": 1.2
+    },
+    {
+     "w": "altında",
+     "s": 1.2,
+     "e": 1.76
+    },
+    {
+     "w": "Performans",
+     "s": 1.76,
+     "e": 2.32
+    },
+    {
+     "w": "ve",
+     "s": 2.32,
+     "e": 2.88
+    },
+    {
+     "w": "Bellek",
+     "s": 2.88,
+     "e": 3.44
+    },
+    {
+     "w": "ekranına",
+     "s": 3.44,
+     "e": 4.0
+    },
+    {
+     "w": "gidin.",
+     "s": 4.0,
+     "e": 4.56
+    },
+    {
+     "w": "Toplam",
+     "s": 4.56,
+     "e": 5.12
+    },
+    {
+     "w": "64",
+     "s": 5.12,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.16
+    },
+    {
+     "w": "yeni",
+     "s": 6.16,
+     "e": 6.56
+    },
+    {
+     "w": "kapasitenin",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "göründüğünü",
+     "s": 6.96,
+     "e": 7.36
+    },
+    {
+     "w": "kontrol",
+     "s": 7.36,
+     "e": 7.76
+    },
+    {
+     "w": "edin.",
+     "s": 7.76,
+     "e": 8.16
+    }
+   ],
+   "frames": 291
+  },
+  {
+   "type": "summary",
+   "steps": [
+    "Bilgisayarı kapatıp şarj kablosunu çıkarın",
+    "Harici bataryayı çıkarın",
+    "Dahili bataryayı BIOS'tan kapatın",
+    "Alt kapak vidalarını gevşetin",
+    "Alt kapağı ayırarak çıkarın",
+    "Eski RAM modülünü çıkarın",
+    "Yeni RAM etiketini kontrol edin",
+    "Yeni RAM modüllerini takın",
+    "Alt kapağı kenarlara bastırarak oturtun",
+    "Alt kapak vidalarını sıkın",
+    "Bataryayı takıp adaptörü bağlayın",
+    "Bellek kapasitesini Görev Yöneticisi'nden doğrulayın"
+   ],
+   "audio": "ram/audio/outro.wav",
+   "words": [
+    {
+     "w": "RAM",
+     "s": 0.16,
+     "e": 0.71
+    },
+    {
+     "w": "değişimi",
+     "s": 0.71,
+     "e": 1.26
+    },
+    {
+     "w": "işlemini",
+     "s": 1.26,
+     "e": 1.81
+    },
+    {
+     "w": "başarıyla",
+     "s": 1.81,
+     "e": 2.36
+    },
+    {
+     "w": "tamamladık.",
+     "s": 2.36,
+     "e": 2.91
+    },
+    {
+     "w": "Süreçte",
+     "s": 2.91,
+     "e": 3.46
+    },
+    {
+     "w": "emin",
+     "s": 3.46,
+     "e": 4.01
+    },
+    {
+     "w": "olamadığınız",
+     "s": 4.01,
+     "e": 4.56
+    },
+    {
+     "w": "herhangi",
+     "s": 4.56,
+     "e": 5.12
+    },
+    {
+     "w": "bir",
+     "s": 5.12,
+     "e": 5.67
+    },
+    {
+     "w": "adım",
+     "s": 5.67,
+     "e": 6.22
+    },
+    {
+     "w": "olursa",
+     "s": 6.22,
+     "e": 6.77
+    },
+    {
+     "w": "mutlaka",
+     "s": 6.77,
+     "e": 7.32
+    },
+    {
+     "w": "bana",
+     "s": 7.32,
+     "e": 7.87
+    },
+    {
+     "w": "veya",
+     "s": 7.87,
+     "e": 8.42
+    },
+    {
+     "w": "sorumlunuza",
+     "s": 8.42,
+     "e": 8.97
+    },
+    {
+     "w": "danışın.",
+     "s": 8.97,
+     "e": 9.52
+    }
+   ],
+   "frames": 330
+  }
+ ],
+ "total_frames": 4680
+}

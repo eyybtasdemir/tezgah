@@ -1,0 +1,139 @@
+{
+ "status": "yayında",
+ "steps": {
+  "2": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "1": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "3": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "4": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "5": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "6": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "7": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "8": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "9": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "10": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "11": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "12": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  }
+ },
+ "quiz": {
+  "5": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "0": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "1": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "2": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "3": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  },
+  "4": {
+   "state": "onay",
+   "not": "",
+   "kim": "s (Bakım mühendisi)",
+   "tarih": "2026-12-20 06:09"
+  }
+ },
+ "approved_by": "s (Bakım mühendisi)",
+ "approved_at": "2026-12-20 06:09",
+ "log": [
+  "2026-12-20 06:07 a (Bakım mühendisi): Adım 2: düzeltme istendi",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 1: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 3: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 4: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 5: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 6: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 7: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 8: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 9: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 10: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 11: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 12: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 6: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 1: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 2: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 3: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 4: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Soru 5: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): Adım 2: onaylandı",
+  "2026-12-20 06:09 s (Bakım mühendisi): yayınladı"
+ ]
+}

@@ -1,0 +1,182 @@
+{
+  "machine": "Lenovo ThinkPad T480",
+  "task": "RAM Yükseltme",
+  "language": "tr",
+  "steps": [
+    {
+      "id": 1,
+      "start": "00:09",
+      "end": "00:15",
+      "action": "Harici bataryayı çıkarma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Harici batarya kilit mandallarını serbest bırakın."
+      ],
+      "safety": [
+        "İşleme başlamadan önce harici bataryayı sökerek elektrik bağlantısını kesin."
+      ],
+      "ppe": [],
+      "keyframe": "00:14",
+      "usta_notu": "İşleme her zaman harici bataryayı çıkararak başlıyoruz.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 2,
+      "start": "00:18",
+      "end": "00:35",
+      "action": "BIOS ayarlarından dahili bataryayı devre dışı bırakma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "BIOS menüsüne girerek dahili bataryayı kapatma seçeneğini onaylayın.",
+        "Gücün tamamen kesildiğinden emin olmak için güç tuşuna birkaç kez basarak test edin."
+      ],
+      "safety": [
+        "Anakart üzerinde kısa devre oluşmasını önlemek için dahili bataryayı BIOS üzerinden devre dışı bırakın."
+      ],
+      "ppe": [],
+      "keyframe": "00:24",
+      "usta_notu": "BIOS ayarlarına girip dahili bataryayı devre dışı bırakın ve gücün kesildiğinden emin olmak için test edin.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 3,
+      "start": "00:36",
+      "end": "00:57",
+      "action": "Alt kapağı tutan vidaları gevşetme",
+      "tools": [
+        "tornavida_ph0"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "Alt kapağı tutan 6 adet vidayı gevşetin.",
+        "Vidaların altındaki plastik tutucu klipslerin durumunu kontrol edin."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "00:44",
+      "usta_notu": "Alt kapağı tutan altı vidayı sökün. Vidaları tutan plastik klipslerin aşınmamış olmasına dikkat edin.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 4,
+      "start": "00:58",
+      "end": "01:25",
+      "action": "Alt kapağı klipslerden ayırma ve çıkarma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Arka köşelerdeki klipsleri açarak ön tarafa doğru ilerleyin.",
+        "Arka kenarı serbest bıraktıktan sonra alt kapağı hafifçe aşağı kaydırarak çıkarın."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:06",
+      "usta_notu": "Klipsleri arka köşeden açıp öne doğru ilerleyin, ardından alt kapağı aşağı kaydırıp çıkarın.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 5,
+      "start": "01:26",
+      "end": "01:37",
+      "action": "Mevcut RAM modülünü çıkarma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "RAM modülünü tutan her iki taraftaki klipsleri dışarı doğru çekin.",
+        "Açılı şekilde boşa çıkan RAM modülünü yuvadan dışarı kaydırın."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:30",
+      "usta_notu": "RAM modülünü çıkarmak için iki yandaki klipsleri dışa çekin ve modülü kaydırarak alın.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 6,
+      "start": "01:50",
+      "end": "02:01",
+      "action": "Yeni RAM modülünü takma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Yeni RAM modülünü yuvaya belirli bir açıyla oturtun.",
+        "Klipsler yerine kilitlenip tık sesi gelene kadar RAM modülünü aşağı doğru bastırın."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "01:54",
+      "usta_notu": "RAM modülünü yuvaya açılı şekilde yerleştirin ve tık sesini duyana kadar aşağı bastırın.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 7,
+      "start": "02:02",
+      "end": "02:30",
+      "action": "Alt kapağı yerine takma ve vidalama",
+      "tools": [
+        "tornavida_ph0"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "Alt kapağı hizalayıp kenarlar boyunca bastırarak klipsleri kilitleyin.",
+        "Arka kenarın tam oturduğunu kontrol edin.",
+        "Vidaları sıkarak sabitleyin."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:08",
+      "usta_notu": "Alt kapağı takıp klipslerin kilitlenmesi için kenarlara bastırın, ardından vidaları sıkın.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 8,
+      "start": "02:31",
+      "end": "02:36",
+      "action": "Harici bataryayı yerine takma",
+      "tools": [],
+      "unknown_tool": null,
+      "critical_points": [
+        "Harici bataryayı yuvasına tam oturana kadar itin."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:34",
+      "usta_notu": "Harici bataryayı tekrar yerine takmayı unutmayın.",
+      "confidence": "high",
+      "reason": null
+    },
+    {
+      "id": 9,
+      "start": "02:37",
+      "end": "02:56",
+      "action": "Dahili bataryayı tekrar etkinleştirme ve yeni RAM'i doğrulama",
+      "tools": [
+        "sarj_adaptoru"
+      ],
+      "unknown_tool": null,
+      "critical_points": [
+        "Şarj adaptörünü takarak BIOS tarafından kapatılan dahili bataryayı tekrar aktif hale getirin.",
+        "Sistemi açıp Görev Yöneticisi Performans sekmesinden bellek miktarını kontrol edin."
+      ],
+      "safety": [],
+      "ppe": [],
+      "keyframe": "02:52",
+      "usta_notu": "Şarj adaptörünü takıp dahili bataryayı tekrar etkinleştirin, ardından sistemi açıp Görev Yöneticisi'nden yeni RAM miktarını doğrulayın.",
+      "confidence": "high",
+      "reason": null
+    }
+  ],
+  "extraction": "llm:google/gemini-3.6-flash",
+  "status": "taslak",
+  "approved_by": null,
+  "review_flags": []
+}

@@ -1,0 +1,2715 @@
+{
+ "status": "taslak",
+ "approved_by": null,
+ "voice": {
+  "voice_name": "Charon",
+  "language_code": "tr-TR",
+  "prompt": "Deneyimli, sakin ve sıcak bir usta gibi; yeni başlayan birine yanında durup anlatıyormuş gibi, orta hızda konuş."
+ },
+ "review_flags": [],
+ "segments": [
+  {
+   "key": "intro",
+   "speech": "Hoş geldiniz. Bu eğitimde Lenovo ThinkPad T480 bilgisayarda RAM değişimini güvenli bir şekilde nasıl yapacağınızı öğreneceksiniz.",
+   "duration": 9.52,
+   "cost": 0.005,
+   "words": [
+    {
+     "w": "Hoş",
+     "s": 0.08,
+     "e": 0.64
+    },
+    {
+     "w": "geldiniz.",
+     "s": 0.64,
+     "e": 1.21
+    },
+    {
+     "w": "Bu",
+     "s": 1.21,
+     "e": 1.77
+    },
+    {
+     "w": "eğitimde",
+     "s": 1.77,
+     "e": 2.34
+    },
+    {
+     "w": "Lenovo",
+     "s": 2.34,
+     "e": 2.9
+    },
+    {
+     "w": "ThinkPad",
+     "s": 2.9,
+     "e": 3.47
+    },
+    {
+     "w": "T480",
+     "s": 3.47,
+     "e": 4.03
+    },
+    {
+     "w": "bilgisayarda",
+     "s": 4.03,
+     "e": 4.6
+    },
+    {
+     "w": "RAM",
+     "s": 4.6,
+     "e": 5.16
+    },
+    {
+     "w": "değişimini",
+     "s": 5.16,
+     "e": 5.73
+    },
+    {
+     "w": "güvenli",
+     "s": 5.73,
+     "e": 6.29
+    },
+    {
+     "w": "bir",
+     "s": 6.29,
+     "e": 6.86
+    },
+    {
+     "w": "şekilde",
+     "s": 6.86,
+     "e": 7.42
+    },
+    {
+     "w": "nasıl",
+     "s": 7.42,
+     "e": 7.99
+    },
+    {
+     "w": "yapacağınızı",
+     "s": 7.99,
+     "e": 8.55
+    },
+    {
+     "w": "öğreneceksiniz.",
+     "s": 8.55,
+     "e": 9.12
+    }
+   ],
+   "heard": [
+    {
+     "w": "Hoş",
+     "s": 0.08,
+     "e": 0.48
+    },
+    {
+     "w": "geldiniz,",
+     "s": 0.48,
+     "e": 1.28
+    },
+    {
+     "w": "bu",
+     "s": 1.52,
+     "e": 1.92
+    },
+    {
+     "w": "eğitimde",
+     "s": 1.92,
+     "e": 2.56
+    },
+    {
+     "w": "Lenovo",
+     "s": 2.56,
+     "e": 3.2
+    },
+    {
+     "w": "ThinkPad",
+     "s": 3.2,
+     "e": 3.76
+    },
+    {
+     "w": "T480",
+     "s": 3.76,
+     "e": 4.8
+    },
+    {
+     "w": "bilgisayarda",
+     "s": 4.8,
+     "e": 5.68
+    },
+    {
+     "w": "RAM",
+     "s": 5.68,
+     "e": 6.16
+    },
+    {
+     "w": "değişimini",
+     "s": 6.16,
+     "e": 6.8
+    },
+    {
+     "w": "güvenli",
+     "s": 6.8,
+     "e": 7.2
+    },
+    {
+     "w": "bir",
+     "s": 7.2,
+     "e": 7.36
+    },
+    {
+     "w": "şekilde",
+     "s": 7.36,
+     "e": 7.6
+    },
+    {
+     "w": "nasıl",
+     "s": 7.6,
+     "e": 7.92
+    },
+    {
+     "w": "yapacağınızı",
+     "s": 7.92,
+     "e": 8.48
+    },
+    {
+     "w": "öğreneceksiniz.",
+     "s": 8.48,
+     "e": 9.12
+    }
+   ]
+  },
+  {
+   "key": "step_01",
+   "id": 1,
+   "speech": "Bilgisayarı tamamen kapatın, uyku modunda kalmasın. Şarj kablosunu çıkarıp tornavidayı hazırlayın. Şarj kablosu takılıyken asla kapağı açmayın.",
+   "headline": "Bilgisayarı kapatıp şarj kablosunu çıkarın",
+   "caution": "Şarj kablosu takılıyken kapağı açmayın",
+   "caution_level": "safety",
+   "duration": 10.36,
+   "cost": 0.0055,
+   "words": [
+    {
+     "w": "Bilgisayarı",
+     "s": 0.24,
+     "e": 0.83
+    },
+    {
+     "w": "tamamen",
+     "s": 0.83,
+     "e": 1.42
+    },
+    {
+     "w": "kapatın,",
+     "s": 1.42,
+     "e": 2.0
+    },
+    {
+     "w": "uyku",
+     "s": 2.0,
+     "e": 2.59
+    },
+    {
+     "w": "modunda",
+     "s": 2.59,
+     "e": 3.18
+    },
+    {
+     "w": "kalmasın.",
+     "s": 3.18,
+     "e": 3.77
+    },
+    {
+     "w": "Şarj",
+     "s": 3.77,
+     "e": 4.36
+    },
+    {
+     "w": "kablosunu",
+     "s": 4.36,
+     "e": 4.95
+    },
+    {
+     "w": "çıkarıp",
+     "s": 4.95,
+     "e": 5.53
+    },
+    {
+     "w": "tornavidayı",
+     "s": 5.53,
+     "e": 6.12
+    },
+    {
+     "w": "hazırlayın.",
+     "s": 6.12,
+     "e": 6.71
+    },
+    {
+     "w": "Şarj",
+     "s": 6.71,
+     "e": 7.3
+    },
+    {
+     "w": "kablosu",
+     "s": 7.3,
+     "e": 7.89
+    },
+    {
+     "w": "takılıyken",
+     "s": 7.89,
+     "e": 8.48
+    },
+    {
+     "w": "asla",
+     "s": 8.48,
+     "e": 9.06
+    },
+    {
+     "w": "kapağı",
+     "s": 9.06,
+     "e": 9.65
+    },
+    {
+     "w": "açmayın.",
+     "s": 9.65,
+     "e": 10.24
+    }
+   ],
+   "heard": [
+    {
+     "w": "Bilgisayarı",
+     "s": 0.24,
+     "e": 0.96
+    },
+    {
+     "w": "tamamen",
+     "s": 0.96,
+     "e": 1.52
+    },
+    {
+     "w": "kapatın,",
+     "s": 1.52,
+     "e": 2.32
+    },
+    {
+     "w": "uyku",
+     "s": 2.32,
+     "e": 2.64
+    },
+    {
+     "w": "modunda",
+     "s": 2.64,
+     "e": 3.04
+    },
+    {
+     "w": "kalmasın.",
+     "s": 3.04,
+     "e": 3.84
+    },
+    {
+     "w": "Şarj",
+     "s": 4,
+     "e": 4.32
+    },
+    {
+     "w": "kablosunu",
+     "s": 4.32,
+     "e": 4.96
+    },
+    {
+     "w": "çıkarıp",
+     "s": 4.96,
+     "e": 5.28
+    },
+    {
+     "w": "tornavidayı",
+     "s": 5.28,
+     "e": 6
+    },
+    {
+     "w": "hazırlayın.",
+     "s": 6,
+     "e": 6.8
+    },
+    {
+     "w": "Şarj",
+     "s": 6.96,
+     "e": 7.2
+    },
+    {
+     "w": "kablosu",
+     "s": 7.2,
+     "e": 7.76
+    },
+    {
+     "w": "takılıyken",
+     "s": 7.76,
+     "e": 8.8
+    },
+    {
+     "w": "asla",
+     "s": 8.8,
+     "e": 9.28
+    },
+    {
+     "w": "kapağı",
+     "s": 9.28,
+     "e": 9.76
+    },
+    {
+     "w": "açmayın.",
+     "s": 9.76,
+     "e": 10.24
+    }
+   ]
+  },
+  {
+   "key": "step_02",
+   "id": 2,
+   "speech": "Her zaman önce harici bataryayı çıkararak başlıyoruz. Cihazı ters çevirin, iki batarya mandalını da açık konuma getirip bataryayı çıkarın.",
+   "headline": "Harici bataryayı çıkarın",
+   "caution": "İki batarya mandalı da açık olmalıdır",
+   "caution_level": "critical",
+   "duration": 9.56,
+   "cost": 0.0051,
+   "words": [
+    {
+     "w": "Her",
+     "s": 0.24,
+     "e": 0.72
+    },
+    {
+     "w": "zaman",
+     "s": 0.72,
+     "e": 1.21
+    },
+    {
+     "w": "önce",
+     "s": 1.21,
+     "e": 1.69
+    },
+    {
+     "w": "harici",
+     "s": 1.69,
+     "e": 2.18
+    },
+    {
+     "w": "bataryayı",
+     "s": 2.18,
+     "e": 2.66
+    },
+    {
+     "w": "çıkararak",
+     "s": 2.66,
+     "e": 3.15
+    },
+    {
+     "w": "başlıyoruz.",
+     "s": 3.15,
+     "e": 3.63
+    },
+    {
+     "w": "Cihazı",
+     "s": 3.63,
+     "e": 4.11
+    },
+    {
+     "w": "ters",
+     "s": 4.11,
+     "e": 4.6
+    },
+    {
+     "w": "çevirin,",
+     "s": 4.6,
+     "e": 5.08
+    },
+    {
+     "w": "iki",
+     "s": 5.08,
+     "e": 5.57
+    },
+    {
+     "w": "batarya",
+     "s": 5.57,
+     "e": 6.05
+    },
+    {
+     "w": "mandalını",
+     "s": 6.05,
+     "e": 6.53
+    },
+    {
+     "w": "da",
+     "s": 6.53,
+     "e": 7.02
+    },
+    {
+     "w": "açık",
+     "s": 7.02,
+     "e": 7.5
+    },
+    {
+     "w": "konuma",
+     "s": 7.5,
+     "e": 7.99
+    },
+    {
+     "w": "getirip",
+     "s": 7.99,
+     "e": 8.47
+    },
+    {
+     "w": "bataryayı",
+     "s": 8.47,
+     "e": 8.96
+    },
+    {
+     "w": "çıkarın.",
+     "s": 8.96,
+     "e": 9.44
+    }
+   ],
+   "heard": [
+    {
+     "w": "Her",
+     "s": 0.24,
+     "e": 0.64
+    },
+    {
+     "w": "zaman",
+     "s": 0.64,
+     "e": 1.04
+    },
+    {
+     "w": "önce",
+     "s": 1.04,
+     "e": 1.44
+    },
+    {
+     "w": "harici",
+     "s": 1.44,
+     "e": 2.08
+    },
+    {
+     "w": "bataryayı",
+     "s": 2.08,
+     "e": 2.72
+    },
+    {
+     "w": "çıkararak",
+     "s": 2.72,
+     "e": 3.12
+    },
+    {
+     "w": "başlıyoruz.",
+     "s": 3.12,
+     "e": 4.0
+    },
+    {
+     "w": "Cihazı",
+     "s": 4.48,
+     "e": 4.96
+    },
+    {
+     "w": "ters",
+     "s": 4.96,
+     "e": 5.28
+    },
+    {
+     "w": "çevirin,",
+     "s": 5.28,
+     "e": 5.92
+    },
+    {
+     "w": "iki",
+     "s": 5.92,
+     "e": 6.16
+    },
+    {
+     "w": "batarya",
+     "s": 6.16,
+     "e": 6.64
+    },
+    {
+     "w": "mandalını",
+     "s": 6.64,
+     "e": 7.2
+    },
+    {
+     "w": "da",
+     "s": 7.2,
+     "e": 7.44
+    },
+    {
+     "w": "açık",
+     "s": 7.44,
+     "e": 7.76
+    },
+    {
+     "w": "konuma",
+     "s": 7.76,
+     "e": 8.16
+    },
+    {
+     "w": "getirip",
+     "s": 8.16,
+     "e": 8.48
+    },
+    {
+     "w": "bataryayı",
+     "s": 8.48,
+     "e": 9.04
+    },
+    {
+     "w": "çıkarın.",
+     "s": 9.04,
+     "e": 9.44
+    }
+   ]
+  },
+  {
+   "key": "step_03",
+   "id": 3,
+   "speech": "BIOS'a girip Config ve Power altından dahili bataryayı devre dışı bırakın. Güç düğmesine birkaç kez basarak gücün kesildiğini doğrulayın. Dahili batarya kapanmadan anakarta dokunmayın.",
+   "headline": "Dahili bataryayı BIOS'tan kapatın",
+   "caution": "Dahili batarya devre dışı bırakılmadan anakarta dokunmayın",
+   "caution_level": "safety",
+   "duration": 13.76,
+   "cost": 0.0073,
+   "words": [
+    {
+     "w": "BIOS'a",
+     "s": 0.24,
+     "e": 0.79
+    },
+    {
+     "w": "girip",
+     "s": 0.79,
+     "e": 1.35
+    },
+    {
+     "w": "Config",
+     "s": 1.35,
+     "e": 1.9
+    },
+    {
+     "w": "ve",
+     "s": 1.9,
+     "e": 2.45
+    },
+    {
+     "w": "Power",
+     "s": 2.45,
+     "e": 3.01
+    },
+    {
+     "w": "altından",
+     "s": 3.01,
+     "e": 3.56
+    },
+    {
+     "w": "dahili",
+     "s": 3.56,
+     "e": 4.11
+    },
+    {
+     "w": "bataryayı",
+     "s": 4.11,
+     "e": 4.67
+    },
+    {
+     "w": "devre",
+     "s": 4.67,
+     "e": 5.22
+    },
+    {
+     "w": "dışı",
+     "s": 5.22,
+     "e": 5.77
+    },
+    {
+     "w": "bırakın.",
+     "s": 5.77,
+     "e": 6.33
+    },
+    {
+     "w": "Güç",
+     "s": 6.33,
+     "e": 6.88
+    },
+    {
+     "w": "düğmesine",
+     "s": 6.88,
+     "e": 7.43
+    },
+    {
+     "w": "birkaç",
+     "s": 7.43,
+     "e": 7.99
+    },
+    {
+     "w": "kez",
+     "s": 7.99,
+     "e": 8.54
+    },
+    {
+     "w": "basarak",
+     "s": 8.54,
+     "e": 9.09
+    },
+    {
+     "w": "gücün",
+     "s": 9.09,
+     "e": 9.65
+    },
+    {
+     "w": "kesildiğini",
+     "s": 9.65,
+     "e": 10.2
+    },
+    {
+     "w": "doğrulayın.",
+     "s": 10.2,
+     "e": 10.75
+    },
+    {
+     "w": "Dahili",
+     "s": 10.75,
+     "e": 11.31
+    },
+    {
+     "w": "batarya",
+     "s": 11.31,
+     "e": 11.86
+    },
+    {
+     "w": "kapanmadan",
+     "s": 11.86,
+     "e": 12.41
+    },
+    {
+     "w": "anakarta",
+     "s": 12.41,
+     "e": 12.97
+    },
+    {
+     "w": "dokunmayın.",
+     "s": 12.97,
+     "e": 13.52
+    }
+   ],
+   "heard": [
+    {
+     "w": "BIOS'a",
+     "s": 0.24,
+     "e": 0.88
+    },
+    {
+     "w": "girip",
+     "s": 0.88,
+     "e": 1.28
+    },
+    {
+     "w": "Config",
+     "s": 1.28,
+     "e": 1.84
+    },
+    {
+     "w": "ve",
+     "s": 1.84,
+     "e": 2.08
+    },
+    {
+     "w": "Power",
+     "s": 2.08,
+     "e": 2.56
+    },
+    {
+     "w": "altından",
+     "s": 2.56,
+     "e": 3.2
+    },
+    {
+     "w": "dahili",
+     "s": 3.2,
+     "e": 3.84
+    },
+    {
+     "w": "bataryayı",
+     "s": 3.84,
+     "e": 4.4
+    },
+    {
+     "w": "devre",
+     "s": 4.4,
+     "e": 4.72
+    },
+    {
+     "w": "dışı",
+     "s": 4.72,
+     "e": 5.04
+    },
+    {
+     "w": "bırakın.",
+     "s": 5.04,
+     "e": 5.68
+    },
+    {
+     "w": "Güç",
+     "s": 6.16,
+     "e": 6.4
+    },
+    {
+     "w": "düğmesine",
+     "s": 6.4,
+     "e": 6.96
+    },
+    {
+     "w": "birkaç",
+     "s": 6.96,
+     "e": 7.36
+    },
+    {
+     "w": "kez",
+     "s": 7.36,
+     "e": 7.6
+    },
+    {
+     "w": "basarak",
+     "s": 7.6,
+     "e": 8
+    },
+    {
+     "w": "gücün",
+     "s": 8,
+     "e": 8.4
+    },
+    {
+     "w": "kesildiğini",
+     "s": 8.4,
+     "e": 8.96
+    },
+    {
+     "w": "doğrulayın.",
+     "s": 8.96,
+     "e": 9.92
+    },
+    {
+     "w": "Dahili",
+     "s": 10.4,
+     "e": 10.96
+    },
+    {
+     "w": "batarya",
+     "s": 10.96,
+     "e": 11.36
+    },
+    {
+     "w": "kapanmadan",
+     "s": 11.36,
+     "e": 12.16
+    },
+    {
+     "w": "anakarta",
+     "s": 12.16,
+     "e": 12.88
+    },
+    {
+     "w": "dokunmayın.",
+     "s": 12.88,
+     "e": 13.52
+    }
+   ]
+  },
+  {
+   "key": "step_04",
+   "id": 4,
+   "speech": "Alt kapağı tutan altı vidayı gevşetin. Vidalar kapakta kalır ancak plastik tutucu aşınmış olabileceğinden vidayı kaybetmemeye dikkat edin.",
+   "headline": "Alt kapak vidalarını gevşetin",
+   "caution": "Vidalar kapağa tutunur, tamamen çıkarmayın",
+   "caution_level": "critical",
+   "duration": 9.24,
+   "cost": 0.0049,
+   "words": [
+    {
+     "w": "Alt",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "kapağı",
+     "s": 0.66,
+     "e": 1.16
+    },
+    {
+     "w": "tutan",
+     "s": 1.16,
+     "e": 1.65
+    },
+    {
+     "w": "altı",
+     "s": 1.65,
+     "e": 2.15
+    },
+    {
+     "w": "vidayı",
+     "s": 2.15,
+     "e": 2.65
+    },
+    {
+     "w": "gevşetin.",
+     "s": 2.65,
+     "e": 3.15
+    },
+    {
+     "w": "Vidalar",
+     "s": 3.15,
+     "e": 3.64
+    },
+    {
+     "w": "kapakta",
+     "s": 3.64,
+     "e": 4.14
+    },
+    {
+     "w": "kalır",
+     "s": 4.14,
+     "e": 4.64
+    },
+    {
+     "w": "ancak",
+     "s": 4.64,
+     "e": 5.14
+    },
+    {
+     "w": "plastik",
+     "s": 5.14,
+     "e": 5.64
+    },
+    {
+     "w": "tutucu",
+     "s": 5.64,
+     "e": 6.13
+    },
+    {
+     "w": "aşınmış",
+     "s": 6.13,
+     "e": 6.63
+    },
+    {
+     "w": "olabileceğinden",
+     "s": 6.63,
+     "e": 7.13
+    },
+    {
+     "w": "vidayı",
+     "s": 7.13,
+     "e": 7.63
+    },
+    {
+     "w": "kaybetmemeye",
+     "s": 7.63,
+     "e": 8.12
+    },
+    {
+     "w": "dikkat",
+     "s": 8.12,
+     "e": 8.62
+    },
+    {
+     "w": "edin.",
+     "s": 8.62,
+     "e": 9.12
+    }
+   ],
+   "heard": [
+    {
+     "w": "Alt",
+     "s": 0.16,
+     "e": 0.48
+    },
+    {
+     "w": "kapağı",
+     "s": 0.48,
+     "e": 0.96
+    },
+    {
+     "w": "tutan",
+     "s": 0.96,
+     "e": 1.28
+    },
+    {
+     "w": "altı",
+     "s": 1.28,
+     "e": 1.68
+    },
+    {
+     "w": "vidayı",
+     "s": 1.68,
+     "e": 2.16
+    },
+    {
+     "w": "gevşetin.",
+     "s": 2.16,
+     "e": 3.04
+    },
+    {
+     "w": "Vidalar",
+     "s": 3.12,
+     "e": 3.6
+    },
+    {
+     "w": "kapakta",
+     "s": 3.6,
+     "e": 4.08
+    },
+    {
+     "w": "kalır,",
+     "s": 4.08,
+     "e": 4.72
+    },
+    {
+     "w": "ancak",
+     "s": 4.72,
+     "e": 4.96
+    },
+    {
+     "w": "plastik",
+     "s": 4.96,
+     "e": 5.44
+    },
+    {
+     "w": "tutucu",
+     "s": 5.44,
+     "e": 5.92
+    },
+    {
+     "w": "aşınmış",
+     "s": 5.92,
+     "e": 6.4
+    },
+    {
+     "w": "olabileceğinden",
+     "s": 6.4,
+     "e": 7.28
+    },
+    {
+     "w": "vidayı",
+     "s": 7.28,
+     "e": 7.84
+    },
+    {
+     "w": "kaybetmemeye",
+     "s": 7.84,
+     "e": 8.48
+    },
+    {
+     "w": "dikkat",
+     "s": 8.48,
+     "e": 8.8
+    },
+    {
+     "w": "edin.",
+     "s": 8.8,
+     "e": 9.12
+    }
+   ]
+  },
+  {
+   "key": "step_05",
+   "id": 5,
+   "speech": "Klipsleri arka köşeden başlayıp öne doğru çözün, diğer tarafa geçin. Ön kenar çıkınca arka kenarı çözüp kapağı aşağı kaydırarak kaldırın. Metal alet kullanmayın.",
+   "headline": "Alt kapağı ayırarak çıkarın",
+   "caution": "Metal alet kullanmayın, kasa çizilebilir",
+   "caution_level": "critical",
+   "duration": 12.2,
+   "cost": 0.0064,
+   "words": [
+    {
+     "w": "Klipsleri",
+     "s": 0.08,
+     "e": 0.59
+    },
+    {
+     "w": "arka",
+     "s": 0.59,
+     "e": 1.11
+    },
+    {
+     "w": "köşeden",
+     "s": 1.11,
+     "e": 1.62
+    },
+    {
+     "w": "başlayıp",
+     "s": 1.62,
+     "e": 2.14
+    },
+    {
+     "w": "öne",
+     "s": 2.14,
+     "e": 2.65
+    },
+    {
+     "w": "doğru",
+     "s": 2.65,
+     "e": 3.17
+    },
+    {
+     "w": "çözün,",
+     "s": 3.17,
+     "e": 3.68
+    },
+    {
+     "w": "diğer",
+     "s": 3.68,
+     "e": 4.2
+    },
+    {
+     "w": "tarafa",
+     "s": 4.2,
+     "e": 4.71
+    },
+    {
+     "w": "geçin.",
+     "s": 4.71,
+     "e": 5.23
+    },
+    {
+     "w": "Ön",
+     "s": 5.23,
+     "e": 5.74
+    },
+    {
+     "w": "kenar",
+     "s": 5.74,
+     "e": 6.26
+    },
+    {
+     "w": "çıkınca",
+     "s": 6.26,
+     "e": 6.77
+    },
+    {
+     "w": "arka",
+     "s": 6.77,
+     "e": 7.29
+    },
+    {
+     "w": "kenarı",
+     "s": 7.29,
+     "e": 7.8
+    },
+    {
+     "w": "çözüp",
+     "s": 7.8,
+     "e": 8.32
+    },
+    {
+     "w": "kapağı",
+     "s": 8.32,
+     "e": 8.83
+    },
+    {
+     "w": "aşağı",
+     "s": 8.83,
+     "e": 9.35
+    },
+    {
+     "w": "kaydırarak",
+     "s": 9.35,
+     "e": 9.86
+    },
+    {
+     "w": "kaldırın.",
+     "s": 9.86,
+     "e": 10.38
+    },
+    {
+     "w": "Metal",
+     "s": 10.38,
+     "e": 10.89
+    },
+    {
+     "w": "alet",
+     "s": 10.89,
+     "e": 11.41
+    },
+    {
+     "w": "kullanmayın.",
+     "s": 11.41,
+     "e": 11.92
+    }
+   ],
+   "heard": [
+    {
+     "w": "Klipsleri",
+     "s": 0.08,
+     "e": 0.96
+    },
+    {
+     "w": "arka",
+     "s": 0.96,
+     "e": 1.44
+    },
+    {
+     "w": "köşeden",
+     "s": 1.44,
+     "e": 1.92
+    },
+    {
+     "w": "başlayıp",
+     "s": 1.92,
+     "e": 2.48
+    },
+    {
+     "w": "öne",
+     "s": 2.48,
+     "e": 2.88
+    },
+    {
+     "w": "doğru",
+     "s": 2.88,
+     "e": 3.2
+    },
+    {
+     "w": "çözün,",
+     "s": 3.2,
+     "e": 3.92
+    },
+    {
+     "w": "diğer",
+     "s": 4,
+     "e": 4.32
+    },
+    {
+     "w": "tarafa",
+     "s": 4.32,
+     "e": 4.72
+    },
+    {
+     "w": "geçin.",
+     "s": 4.72,
+     "e": 5.28
+    },
+    {
+     "w": "Ön",
+     "s": 5.52,
+     "e": 5.84
+    },
+    {
+     "w": "kenar",
+     "s": 5.84,
+     "e": 6.16
+    },
+    {
+     "w": "çıkınca",
+     "s": 6.16,
+     "e": 6.8
+    },
+    {
+     "w": "arka",
+     "s": 6.8,
+     "e": 7.28
+    },
+    {
+     "w": "kenarı",
+     "s": 7.28,
+     "e": 7.68
+    },
+    {
+     "w": "çözüp",
+     "s": 7.68,
+     "e": 8.16
+    },
+    {
+     "w": "kapağı",
+     "s": 8.16,
+     "e": 8.72
+    },
+    {
+     "w": "aşağı",
+     "s": 8.72,
+     "e": 9.28
+    },
+    {
+     "w": "kaydırarak",
+     "s": 9.28,
+     "e": 9.84
+    },
+    {
+     "w": "kaldırın.",
+     "s": 9.84,
+     "e": 10.72
+    },
+    {
+     "w": "Metal",
+     "s": 10.72,
+     "e": 11.04
+    },
+    {
+     "w": "alet",
+     "s": 11.04,
+     "e": 11.36
+    },
+    {
+     "w": "kullanmayın.",
+     "s": 11.36,
+     "e": 11.92
+    }
+   ]
+  },
+  {
+   "key": "step_06",
+   "id": 6,
+   "speech": "Yandaki iki klipsi dışa çekin ve modül kalkınca kaydırarak çıkarın. Modülü kesinlikle altın temas yüzeyinden tutmayın.",
+   "headline": "Eski RAM modülünü çıkarın",
+   "caution": "Modülü altın temas yüzeyinden tutmayın",
+   "caution_level": "critical",
+   "duration": 8.84,
+   "cost": 0.0047,
+   "words": [
+    {
+     "w": "Yandaki",
+     "s": 0.24,
+     "e": 0.77
+    },
+    {
+     "w": "iki",
+     "s": 0.77,
+     "e": 1.29
+    },
+    {
+     "w": "klipsi",
+     "s": 1.29,
+     "e": 1.82
+    },
+    {
+     "w": "dışa",
+     "s": 1.82,
+     "e": 2.34
+    },
+    {
+     "w": "çekin",
+     "s": 2.34,
+     "e": 2.87
+    },
+    {
+     "w": "ve",
+     "s": 2.87,
+     "e": 3.39
+    },
+    {
+     "w": "modül",
+     "s": 3.39,
+     "e": 3.92
+    },
+    {
+     "w": "kalkınca",
+     "s": 3.92,
+     "e": 4.44
+    },
+    {
+     "w": "kaydırarak",
+     "s": 4.44,
+     "e": 4.97
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.97,
+     "e": 5.49
+    },
+    {
+     "w": "Modülü",
+     "s": 5.49,
+     "e": 6.02
+    },
+    {
+     "w": "kesinlikle",
+     "s": 6.02,
+     "e": 6.54
+    },
+    {
+     "w": "altın",
+     "s": 6.54,
+     "e": 7.07
+    },
+    {
+     "w": "temas",
+     "s": 7.07,
+     "e": 7.59
+    },
+    {
+     "w": "yüzeyinden",
+     "s": 7.59,
+     "e": 8.12
+    },
+    {
+     "w": "tutmayın.",
+     "s": 8.12,
+     "e": 8.64
+    }
+   ],
+   "heard": [
+    {
+     "w": "Yandaki",
+     "s": 0.24,
+     "e": 0.88
+    },
+    {
+     "w": "iki",
+     "s": 0.88,
+     "e": 1.2
+    },
+    {
+     "w": "klipsi",
+     "s": 1.2,
+     "e": 1.68
+    },
+    {
+     "w": "dışa",
+     "s": 1.68,
+     "e": 2.08
+    },
+    {
+     "w": "çekin",
+     "s": 2.08,
+     "e": 2.48
+    },
+    {
+     "w": "ve",
+     "s": 2.48,
+     "e": 2.8
+    },
+    {
+     "w": "modül",
+     "s": 2.8,
+     "e": 3.2
+    },
+    {
+     "w": "kalkınca",
+     "s": 3.2,
+     "e": 3.92
+    },
+    {
+     "w": "kaydırarak",
+     "s": 3.92,
+     "e": 4.56
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.56,
+     "e": 5.28
+    },
+    {
+     "w": "Modülü",
+     "s": 5.52,
+     "e": 6.08
+    },
+    {
+     "w": "kesinlikle",
+     "s": 6.08,
+     "e": 6.64
+    },
+    {
+     "w": "altın",
+     "s": 6.64,
+     "e": 7.2
+    },
+    {
+     "w": "temas",
+     "s": 7.2,
+     "e": 7.52
+    },
+    {
+     "w": "yüzeyinden",
+     "s": 7.52,
+     "e": 8.16
+    },
+    {
+     "w": "tutmayın.",
+     "s": 8.16,
+     "e": 8.64
+    }
+   ]
+  },
+  {
+   "key": "step_07",
+   "id": 7,
+   "speech": "Yeni RAM modülünün tipini ve kapasitesini etiketten kontrol edin. Toplam 64 GB RAM takacağız, modül DDR4 SO-DIMM olmalıdır.",
+   "headline": "Yeni RAM etiketini kontrol edin",
+   "caution": "Modül DDR4 SO-DIMM tipinde olmalıdır",
+   "caution_level": "critical",
+   "duration": 9.88,
+   "cost": 0.0052,
+   "words": [
+    {
+     "w": "Yeni",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "RAM",
+     "s": 0.66,
+     "e": 1.17
+    },
+    {
+     "w": "modülünün",
+     "s": 1.17,
+     "e": 1.67
+    },
+    {
+     "w": "tipini",
+     "s": 1.67,
+     "e": 2.18
+    },
+    {
+     "w": "ve",
+     "s": 2.18,
+     "e": 2.68
+    },
+    {
+     "w": "kapasitesini",
+     "s": 2.68,
+     "e": 3.18
+    },
+    {
+     "w": "etiketten",
+     "s": 3.18,
+     "e": 3.69
+    },
+    {
+     "w": "kontrol",
+     "s": 3.69,
+     "e": 4.19
+    },
+    {
+     "w": "edin.",
+     "s": 4.19,
+     "e": 4.7
+    },
+    {
+     "w": "Toplam",
+     "s": 4.7,
+     "e": 5.2
+    },
+    {
+     "w": "64",
+     "s": 5.2,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.3
+    },
+    {
+     "w": "RAM",
+     "s": 6.3,
+     "e": 6.85
+    },
+    {
+     "w": "takacağız,",
+     "s": 6.85,
+     "e": 7.39
+    },
+    {
+     "w": "modül",
+     "s": 7.39,
+     "e": 7.94
+    },
+    {
+     "w": "DDR4",
+     "s": 7.94,
+     "e": 8.48
+    },
+    {
+     "w": "SO-DIMM",
+     "s": 8.48,
+     "e": 9.12
+    },
+    {
+     "w": "olmalıdır.",
+     "s": 9.12,
+     "e": 9.6
+    }
+   ],
+   "heard": [
+    {
+     "w": "Yeni",
+     "s": 0.16,
+     "e": 0.48
+    },
+    {
+     "w": "RAM",
+     "s": 0.48,
+     "e": 0.8
+    },
+    {
+     "w": "modülünün",
+     "s": 0.8,
+     "e": 1.36
+    },
+    {
+     "w": "tipini",
+     "s": 1.36,
+     "e": 1.76
+    },
+    {
+     "w": "ve",
+     "s": 1.76,
+     "e": 2
+    },
+    {
+     "w": "kapasitesini",
+     "s": 2,
+     "e": 2.96
+    },
+    {
+     "w": "etiketten",
+     "s": 2.96,
+     "e": 3.52
+    },
+    {
+     "w": "kontrol",
+     "s": 3.52,
+     "e": 4
+    },
+    {
+     "w": "edin.",
+     "s": 4,
+     "e": 4.56
+    },
+    {
+     "w": "Toplam",
+     "s": 4.8,
+     "e": 5.2
+    },
+    {
+     "w": "altmış",
+     "s": 5.2,
+     "e": 5.6
+    },
+    {
+     "w": "dört",
+     "s": 5.6,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.24
+    },
+    {
+     "w": "RAM",
+     "s": 6.24,
+     "e": 6.48
+    },
+    {
+     "w": "takacağız.",
+     "s": 6.48,
+     "e": 7.28
+    },
+    {
+     "w": "Modül",
+     "s": 7.28,
+     "e": 7.68
+    },
+    {
+     "w": "DDR4",
+     "s": 7.68,
+     "e": 8.48
+    },
+    {
+     "w": "Sodium",
+     "s": 8.48,
+     "e": 9.12
+    },
+    {
+     "w": "olmalıdır.",
+     "s": 9.12,
+     "e": 9.6
+    }
+   ]
+  },
+  {
+   "key": "step_08",
+   "id": 8,
+   "speech": "Yeni modülleri çentiğe hizalayıp yuvaya açıyla kaydırın. Tık sesini duyana ve iki klips de kilitlenene kadar aşağı bastırın.",
+   "headline": "Yeni RAM modüllerini takın",
+   "caution": "Tık sesi duyulana kadar aşağı bastırın",
+   "caution_level": "critical",
+   "duration": 8.76,
+   "cost": 0.0047,
+   "words": [
+    {
+     "w": "Yeni",
+     "s": 0.24,
+     "e": 0.74
+    },
+    {
+     "w": "modülleri",
+     "s": 0.74,
+     "e": 1.24
+    },
+    {
+     "w": "çentiğe",
+     "s": 1.24,
+     "e": 1.74
+    },
+    {
+     "w": "hizalayıp",
+     "s": 1.74,
+     "e": 2.24
+    },
+    {
+     "w": "yuvaya",
+     "s": 2.24,
+     "e": 2.74
+    },
+    {
+     "w": "açıyla",
+     "s": 2.74,
+     "e": 3.24
+    },
+    {
+     "w": "kaydırın.",
+     "s": 3.24,
+     "e": 3.74
+    },
+    {
+     "w": "Tık",
+     "s": 3.74,
+     "e": 4.24
+    },
+    {
+     "w": "sesini",
+     "s": 4.24,
+     "e": 4.74
+    },
+    {
+     "w": "duyana",
+     "s": 4.74,
+     "e": 5.24
+    },
+    {
+     "w": "ve",
+     "s": 5.24,
+     "e": 5.74
+    },
+    {
+     "w": "iki",
+     "s": 5.74,
+     "e": 6.24
+    },
+    {
+     "w": "klips",
+     "s": 6.24,
+     "e": 6.56
+    },
+    {
+     "w": "de",
+     "s": 6.56,
+     "e": 6.88
+    },
+    {
+     "w": "kilitlenene",
+     "s": 6.88,
+     "e": 7.32
+    },
+    {
+     "w": "kadar",
+     "s": 7.32,
+     "e": 7.76
+    },
+    {
+     "w": "aşağı",
+     "s": 7.76,
+     "e": 8.2
+    },
+    {
+     "w": "bastırın.",
+     "s": 8.2,
+     "e": 8.64
+    }
+   ],
+   "heard": [
+    {
+     "w": "Yeni",
+     "s": 0.24,
+     "e": 0.56
+    },
+    {
+     "w": "modülleri",
+     "s": 0.56,
+     "e": 1.12
+    },
+    {
+     "w": "çentiğe",
+     "s": 1.12,
+     "e": 1.68
+    },
+    {
+     "w": "hizalayıp",
+     "s": 1.68,
+     "e": 2.32
+    },
+    {
+     "w": "yuvaya",
+     "s": 2.32,
+     "e": 2.88
+    },
+    {
+     "w": "açıyla",
+     "s": 2.88,
+     "e": 3.52
+    },
+    {
+     "w": "kaydırın",
+     "s": 3.52,
+     "e": 4.4
+    },
+    {
+     "w": "tık",
+     "s": 4.4,
+     "e": 4.72
+    },
+    {
+     "w": "sesini",
+     "s": 4.72,
+     "e": 5.2
+    },
+    {
+     "w": "duyana",
+     "s": 5.2,
+     "e": 5.68
+    },
+    {
+     "w": "ve",
+     "s": 5.68,
+     "e": 5.92
+    },
+    {
+     "w": "iki",
+     "s": 5.92,
+     "e": 6.24
+    },
+    {
+     "w": "klipsle",
+     "s": 6.24,
+     "e": 6.88
+    },
+    {
+     "w": "kilitlenene",
+     "s": 6.88,
+     "e": 7.52
+    },
+    {
+     "w": "kadar",
+     "s": 7.52,
+     "e": 7.76
+    },
+    {
+     "w": "aşağı",
+     "s": 7.76,
+     "e": 8.16
+    },
+    {
+     "w": "bastırın.",
+     "s": 8.16,
+     "e": 8.64
+    }
+   ]
+  },
+  {
+   "key": "step_09",
+   "id": 9,
+   "speech": "Alt kapağı yerleştirip kenarlar boyunca bastırarak tırnakları oturtun. Arka kenara daha fazla özen gösterin, hiç boşluk kalmasın.",
+   "headline": "Alt kapağı kenarlara bastırarak oturtun",
+   "caution": "Kenarlarda hiçbir boşluk kalmamalıdır",
+   "caution_level": "critical",
+   "duration": 8.56,
+   "cost": 0.0045,
+   "words": [
+    {
+     "w": "Alt",
+     "s": 0.08,
+     "e": 0.69
+    },
+    {
+     "w": "kapağı",
+     "s": 0.69,
+     "e": 1.31
+    },
+    {
+     "w": "yerleştirip",
+     "s": 1.31,
+     "e": 1.92
+    },
+    {
+     "w": "kenarlar",
+     "s": 1.92,
+     "e": 2.53
+    },
+    {
+     "w": "boyunca",
+     "s": 2.53,
+     "e": 3.15
+    },
+    {
+     "w": "bastırarak",
+     "s": 3.15,
+     "e": 3.76
+    },
+    {
+     "w": "tırnakları",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "oturtun.",
+     "s": 4.4,
+     "e": 4.79
+    },
+    {
+     "w": "Arka",
+     "s": 4.79,
+     "e": 5.18
+    },
+    {
+     "w": "kenara",
+     "s": 5.18,
+     "e": 5.58
+    },
+    {
+     "w": "daha",
+     "s": 5.58,
+     "e": 5.97
+    },
+    {
+     "w": "fazla",
+     "s": 5.97,
+     "e": 6.36
+    },
+    {
+     "w": "özen",
+     "s": 6.36,
+     "e": 6.75
+    },
+    {
+     "w": "gösterin,",
+     "s": 6.75,
+     "e": 7.14
+    },
+    {
+     "w": "hiç",
+     "s": 7.14,
+     "e": 7.54
+    },
+    {
+     "w": "boşluk",
+     "s": 7.54,
+     "e": 7.93
+    },
+    {
+     "w": "kalmasın.",
+     "s": 7.93,
+     "e": 8.32
+    }
+   ],
+   "heard": [
+    {
+     "w": "Alt",
+     "s": 0.08,
+     "e": 0.48
+    },
+    {
+     "w": "kapağı",
+     "s": 0.48,
+     "e": 0.96
+    },
+    {
+     "w": "yerleştirip",
+     "s": 0.96,
+     "e": 2.08
+    },
+    {
+     "w": "kenarlar",
+     "s": 2.08,
+     "e": 2.72
+    },
+    {
+     "w": "boyunca",
+     "s": 2.72,
+     "e": 3.12
+    },
+    {
+     "w": "bastırarak",
+     "s": 3.12,
+     "e": 3.76
+    },
+    {
+     "w": "tırnaklara",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "oturtun.",
+     "s": 4.4,
+     "e": 5.2
+    },
+    {
+     "w": "Arka",
+     "s": 5.28,
+     "e": 5.6
+    },
+    {
+     "w": "kenara",
+     "s": 5.6,
+     "e": 6
+    },
+    {
+     "w": "daha",
+     "s": 6,
+     "e": 6.24
+    },
+    {
+     "w": "fazla",
+     "s": 6.24,
+     "e": 6.48
+    },
+    {
+     "w": "özen",
+     "s": 6.48,
+     "e": 6.88
+    },
+    {
+     "w": "gösterin,",
+     "s": 6.88,
+     "e": 7.36
+    },
+    {
+     "w": "hiç",
+     "s": 7.36,
+     "e": 7.52
+    },
+    {
+     "w": "boşluk",
+     "s": 7.52,
+     "e": 7.92
+    },
+    {
+     "w": "kalmasın.",
+     "s": 7.92,
+     "e": 8.32
+    }
+   ]
+  },
+  {
+   "key": "step_10",
+   "id": 10,
+   "speech": "Vidaları sıkmadan önce kenarların tamamen oturduğunu kontrol edin. Vidaları sıkın ancak plastik dişleri bozmamak için fazla zorlamayın.",
+   "headline": "Alt kapak vidalarını sıkın",
+   "caution": "Fazla sıkmayın, plastik dişler bozulabilir",
+   "caution_level": "critical",
+   "duration": 9.32,
+   "cost": 0.0049,
+   "words": [
+    {
+     "w": "Vidaları",
+     "s": 0.24,
+     "e": 0.76
+    },
+    {
+     "w": "sıkmadan",
+     "s": 0.76,
+     "e": 1.28
+    },
+    {
+     "w": "önce",
+     "s": 1.28,
+     "e": 1.81
+    },
+    {
+     "w": "kenarların",
+     "s": 1.81,
+     "e": 2.33
+    },
+    {
+     "w": "tamamen",
+     "s": 2.33,
+     "e": 2.85
+    },
+    {
+     "w": "oturduğunu",
+     "s": 2.85,
+     "e": 3.37
+    },
+    {
+     "w": "kontrol",
+     "s": 3.37,
+     "e": 3.9
+    },
+    {
+     "w": "edin.",
+     "s": 3.9,
+     "e": 4.42
+    },
+    {
+     "w": "Vidaları",
+     "s": 4.42,
+     "e": 4.94
+    },
+    {
+     "w": "sıkın",
+     "s": 4.94,
+     "e": 5.46
+    },
+    {
+     "w": "ancak",
+     "s": 5.46,
+     "e": 5.99
+    },
+    {
+     "w": "plastik",
+     "s": 5.99,
+     "e": 6.51
+    },
+    {
+     "w": "dişleri",
+     "s": 6.51,
+     "e": 7.03
+    },
+    {
+     "w": "bozmamak",
+     "s": 7.03,
+     "e": 7.55
+    },
+    {
+     "w": "için",
+     "s": 7.55,
+     "e": 8.08
+    },
+    {
+     "w": "fazla",
+     "s": 8.08,
+     "e": 8.6
+    },
+    {
+     "w": "zorlamayın.",
+     "s": 8.6,
+     "e": 9.12
+    }
+   ],
+   "heard": [
+    {
+     "w": "Vidaları",
+     "s": 0.24,
+     "e": 0.8
+    },
+    {
+     "w": "sıkmadan",
+     "s": 0.8,
+     "e": 1.36
+    },
+    {
+     "w": "önce",
+     "s": 1.36,
+     "e": 2
+    },
+    {
+     "w": "kenarların",
+     "s": 2,
+     "e": 2.56
+    },
+    {
+     "w": "tamamen",
+     "s": 2.56,
+     "e": 3.2
+    },
+    {
+     "w": "oturduğunu",
+     "s": 3.2,
+     "e": 3.76
+    },
+    {
+     "w": "kontrol",
+     "s": 3.76,
+     "e": 4.16
+    },
+    {
+     "w": "edin.",
+     "s": 4.16,
+     "e": 4.8
+    },
+    {
+     "w": "Vidaları",
+     "s": 4.8,
+     "e": 5.36
+    },
+    {
+     "w": "sıkın,",
+     "s": 5.36,
+     "e": 6
+    },
+    {
+     "w": "ancak",
+     "s": 6,
+     "e": 6.32
+    },
+    {
+     "w": "plastik",
+     "s": 6.32,
+     "e": 6.88
+    },
+    {
+     "w": "dişleri",
+     "s": 6.88,
+     "e": 7.36
+    },
+    {
+     "w": "bozmamak",
+     "s": 7.36,
+     "e": 7.92
+    },
+    {
+     "w": "için",
+     "s": 7.92,
+     "e": 8.16
+    },
+    {
+     "w": "fazla",
+     "s": 8.16,
+     "e": 8.48
+    },
+    {
+     "w": "zorlamayın.",
+     "s": 8.48,
+     "e": 9.12
+    }
+   ]
+  },
+  {
+   "key": "step_11",
+   "id": 11,
+   "speech": "Harici bataryayı takmayı unutmayın. Şarj adaptörünü bağlayın ve cihazı açın. Adaptör bağlandığında ışık yanıp sönecektir.",
+   "headline": "Bataryayı takıp adaptörü bağlayın",
+   "caution": "Cihaz ilk açılışta şarj adaptörü ister",
+   "caution_level": "critical",
+   "duration": 8.72,
+   "cost": 0.0046,
+   "words": [
+    {
+     "w": "Harici",
+     "s": 0.16,
+     "e": 0.71
+    },
+    {
+     "w": "bataryayı",
+     "s": 0.71,
+     "e": 1.27
+    },
+    {
+     "w": "takmayı",
+     "s": 1.27,
+     "e": 1.82
+    },
+    {
+     "w": "unutmayın.",
+     "s": 1.82,
+     "e": 2.38
+    },
+    {
+     "w": "Şarj",
+     "s": 2.38,
+     "e": 2.93
+    },
+    {
+     "w": "adaptörünü",
+     "s": 2.93,
+     "e": 3.49
+    },
+    {
+     "w": "bağlayın",
+     "s": 3.49,
+     "e": 4.04
+    },
+    {
+     "w": "ve",
+     "s": 4.04,
+     "e": 4.6
+    },
+    {
+     "w": "cihazı",
+     "s": 4.6,
+     "e": 5.15
+    },
+    {
+     "w": "açın.",
+     "s": 5.15,
+     "e": 5.71
+    },
+    {
+     "w": "Adaptör",
+     "s": 5.71,
+     "e": 6.26
+    },
+    {
+     "w": "bağlandığında",
+     "s": 6.26,
+     "e": 6.82
+    },
+    {
+     "w": "ışık",
+     "s": 6.82,
+     "e": 7.37
+    },
+    {
+     "w": "yanıp",
+     "s": 7.37,
+     "e": 7.93
+    },
+    {
+     "w": "sönecektir.",
+     "s": 7.93,
+     "e": 8.48
+    }
+   ],
+   "heard": [
+    {
+     "w": "Harici",
+     "s": 0.16,
+     "e": 0.72
+    },
+    {
+     "w": "bataryayı",
+     "s": 0.72,
+     "e": 1.36
+    },
+    {
+     "w": "takmayı",
+     "s": 1.36,
+     "e": 1.76
+    },
+    {
+     "w": "unutmayın.",
+     "s": 1.76,
+     "e": 2.56
+    },
+    {
+     "w": "Şarj",
+     "s": 2.64,
+     "e": 3.04
+    },
+    {
+     "w": "adaptörünü",
+     "s": 3.04,
+     "e": 3.76
+    },
+    {
+     "w": "bağlayın",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "ve",
+     "s": 4.4,
+     "e": 4.64
+    },
+    {
+     "w": "cihazı",
+     "s": 4.64,
+     "e": 5.28
+    },
+    {
+     "w": "açın.",
+     "s": 5.28,
+     "e": 5.92
+    },
+    {
+     "w": "Adaptör",
+     "s": 6.08,
+     "e": 6.64
+    },
+    {
+     "w": "bağlandığında",
+     "s": 6.64,
+     "e": 7.28
+    },
+    {
+     "w": "ışık",
+     "s": 7.28,
+     "e": 7.6
+    },
+    {
+     "w": "yanıp",
+     "s": 7.6,
+     "e": 7.92
+    },
+    {
+     "w": "sönecektir.",
+     "s": 7.92,
+     "e": 8.48
+    }
+   ]
+  },
+  {
+   "key": "step_12",
+   "id": 12,
+   "speech": "Görev Yöneticisi altında Performans ve Bellek ekranına gidin. Toplam 64 GB yeni kapasitenin göründüğünü kontrol edin.",
+   "headline": "Bellek kapasitesini Görev Yöneticisi'nden doğrulayın",
+   "caution": "Bellek ekranında toplam 64 GB görünmelidir",
+   "caution_level": "critical",
+   "duration": 8.32,
+   "cost": 0.0044,
+   "words": [
+    {
+     "w": "Görev",
+     "s": 0.08,
+     "e": 0.64
+    },
+    {
+     "w": "Yöneticisi",
+     "s": 0.64,
+     "e": 1.2
+    },
+    {
+     "w": "altında",
+     "s": 1.2,
+     "e": 1.76
+    },
+    {
+     "w": "Performans",
+     "s": 1.76,
+     "e": 2.32
+    },
+    {
+     "w": "ve",
+     "s": 2.32,
+     "e": 2.88
+    },
+    {
+     "w": "Bellek",
+     "s": 2.88,
+     "e": 3.44
+    },
+    {
+     "w": "ekranına",
+     "s": 3.44,
+     "e": 4.0
+    },
+    {
+     "w": "gidin.",
+     "s": 4.0,
+     "e": 4.56
+    },
+    {
+     "w": "Toplam",
+     "s": 4.56,
+     "e": 5.12
+    },
+    {
+     "w": "64",
+     "s": 5.12,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.16
+    },
+    {
+     "w": "yeni",
+     "s": 6.16,
+     "e": 6.56
+    },
+    {
+     "w": "kapasitenin",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "göründüğünü",
+     "s": 6.96,
+     "e": 7.36
+    },
+    {
+     "w": "kontrol",
+     "s": 7.36,
+     "e": 7.76
+    },
+    {
+     "w": "edin.",
+     "s": 7.76,
+     "e": 8.16
+    }
+   ],
+   "heard": [
+    {
+     "w": "Görev",
+     "s": 0.08,
+     "e": 0.64
+    },
+    {
+     "w": "yöneticisi",
+     "s": 0.64,
+     "e": 1.2
+    },
+    {
+     "w": "altında",
+     "s": 1.2,
+     "e": 2.08
+    },
+    {
+     "w": "performans",
+     "s": 2.08,
+     "e": 2.72
+    },
+    {
+     "w": "ve",
+     "s": 2.72,
+     "e": 2.96
+    },
+    {
+     "w": "bellek",
+     "s": 2.96,
+     "e": 3.36
+    },
+    {
+     "w": "ekranına",
+     "s": 3.36,
+     "e": 3.84
+    },
+    {
+     "w": "gidin.",
+     "s": 3.84,
+     "e": 4.4
+    },
+    {
+     "w": "Toplam",
+     "s": 4.72,
+     "e": 5.12
+    },
+    {
+     "w": "altmış",
+     "s": 5.12,
+     "e": 5.52
+    },
+    {
+     "w": "dört",
+     "s": 5.52,
+     "e": 5.76
+    },
+    {
+     "w": "GB",
+     "s": 5.76,
+     "e": 6.24
+    },
+    {
+     "w": "yeni",
+     "s": 6.24,
+     "e": 6.48
+    },
+    {
+     "w": "kapasitenin",
+     "s": 6.48,
+     "e": 7.04
+    },
+    {
+     "w": "göründüğünü",
+     "s": 7.04,
+     "e": 7.52
+    },
+    {
+     "w": "kontrol",
+     "s": 7.52,
+     "e": 7.92
+    },
+    {
+     "w": "edin.",
+     "s": 7.92,
+     "e": 8.16
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "speech": "RAM değişimi işlemini başarıyla tamamladık. Süreçte emin olamadığınız herhangi bir adım olursa mutlaka bana veya sorumlunuza danışın.",
+   "duration": 9.6,
+   "cost": 0.0051,
+   "words": [
+    {
+     "w": "RAM",
+     "s": 0.16,
+     "e": 0.71
+    },
+    {
+     "w": "değişimi",
+     "s": 0.71,
+     "e": 1.26
+    },
+    {
+     "w": "işlemini",
+     "s": 1.26,
+     "e": 1.81
+    },
+    {
+     "w": "başarıyla",
+     "s": 1.81,
+     "e": 2.36
+    },
+    {
+     "w": "tamamladık.",
+     "s": 2.36,
+     "e": 2.91
+    },
+    {
+     "w": "Süreçte",
+     "s": 2.91,
+     "e": 3.46
+    },
+    {
+     "w": "emin",
+     "s": 3.46,
+     "e": 4.01
+    },
+    {
+     "w": "olamadığınız",
+     "s": 4.01,
+     "e": 4.56
+    },
+    {
+     "w": "herhangi",
+     "s": 4.56,
+     "e": 5.12
+    },
+    {
+     "w": "bir",
+     "s": 5.12,
+     "e": 5.67
+    },
+    {
+     "w": "adım",
+     "s": 5.67,
+     "e": 6.22
+    },
+    {
+     "w": "olursa",
+     "s": 6.22,
+     "e": 6.77
+    },
+    {
+     "w": "mutlaka",
+     "s": 6.77,
+     "e": 7.32
+    },
+    {
+     "w": "bana",
+     "s": 7.32,
+     "e": 7.87
+    },
+    {
+     "w": "veya",
+     "s": 7.87,
+     "e": 8.42
+    },
+    {
+     "w": "sorumlunuza",
+     "s": 8.42,
+     "e": 8.97
+    },
+    {
+     "w": "danışın.",
+     "s": 8.97,
+     "e": 9.52
+    }
+   ],
+   "heard": [
+    {
+     "w": "RAM",
+     "s": 0.16,
+     "e": 0.56
+    },
+    {
+     "w": "değişimi",
+     "s": 0.56,
+     "e": 1.12
+    },
+    {
+     "w": "işlemini",
+     "s": 1.12,
+     "e": 1.68
+    },
+    {
+     "w": "başarıyla",
+     "s": 1.68,
+     "e": 2.32
+    },
+    {
+     "w": "tamamladık.",
+     "s": 2.32,
+     "e": 3.28
+    },
+    {
+     "w": "Süreçte",
+     "s": 3.52,
+     "e": 4.16
+    },
+    {
+     "w": "emin",
+     "s": 4.16,
+     "e": 4.48
+    },
+    {
+     "w": "olamadığınız",
+     "s": 4.48,
+     "e": 5.28
+    },
+    {
+     "w": "herhangi",
+     "s": 5.28,
+     "e": 5.68
+    },
+    {
+     "w": "bir",
+     "s": 5.68,
+     "e": 5.92
+    },
+    {
+     "w": "adım",
+     "s": 5.92,
+     "e": 6.16
+    },
+    {
+     "w": "olursa",
+     "s": 6.16,
+     "e": 6.88
+    },
+    {
+     "w": "mutlaka",
+     "s": 6.88,
+     "e": 7.44
+    },
+    {
+     "w": "bana",
+     "s": 7.44,
+     "e": 7.92
+    },
+    {
+     "w": "veya",
+     "s": 7.92,
+     "e": 8.32
+    },
+    {
+     "w": "sorumlunuza",
+     "s": 8.32,
+     "e": 9.04
+    },
+    {
+     "w": "danışın.",
+     "s": 9.04,
+     "e": 9.52
+    }
+   ]
+  }
+ ]
+}
