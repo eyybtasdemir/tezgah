@@ -48,7 +48,7 @@ Adımlarla ilgili notlar:
 
 - **Hazırlık elle yapıldı:** Ham videoyu 720p'ye çevirme, sesi ayırma ve ses dökümü (`transcript.json`) şimdilik tek bir betikte değil. RAM vakası için bu çıktılar repoda hazır.
 - **Kredi harcar:** 1, 3, 4 ve 5. adımlar Eachlabs kredisi harcar. Gerek yoksa tekrar çalıştırma, repodaki çıktılar günceldir.
-- **Kod yazmadan önce çalıştır:** Bir adımın parametrelerinden emin değilsen o betiğin başındaki açıklamayı oku.
+- **Parametreler:** Bir adımın parametrelerinden emin değilsen o betiğin başındaki açıklamayı oku.
 
 ## 3. Eğitim videosu (Remotion)
 
