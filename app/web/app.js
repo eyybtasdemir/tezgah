@@ -111,7 +111,7 @@ async function tWatch(cs, q) {
   const seen = new Set(store.get(`izlenen_${cs}`) || []);
   page({
     crumb: `${esc(d.machine)} · <b>${esc(d.task)}</b>`, role: "t",
-    main: `<div class="media v169"><video id="v" src="/media/egitim.mp4" controls playsinline preload="auto"></video></div>
+    main: `<div class="media v169"><video id="v" src="/media/egitim.mp4?v=${d.video_v}" controls playsinline preload="auto"></video></div>
       <div class="strip" id="strip">${d.steps.map((s) => `<button data-i="${s.id}" aria-label="Adım ${s.id}">${s.id}</button>`).join("")}</div>`,
     side: `<div class="card stack" id="cur"></div>
       <div class="row"><button class="btn" id="prev">◀ Önceki</button><button class="btn" id="again">↺ Tekrar</button><button class="btn" id="next">Sonraki ▶</button></div>
@@ -232,20 +232,37 @@ async function mList() {
   });
 }
 
+const FIELD = { action: "Eylem", critical_points: "Kritik noktalar", safety: "Güvenlik", tools: "Alet", speech: "Seslendirme", headline: "Başlık",
+  caution: "Uyarı", caution_level: "Uyarı türü", question: "Soru", options: "Şıklar", answer: "Doğru şık", explanation: "Açıklama" };
+const VALUE = { safety: "güvenlik", critical: "dikkat" };
+const showVal = (k, v) => v === null || v.length === 0 ? "yok" : k === "answer" ? "ABCD"[v] : k === "caution_level" ? VALUE[v] : Array.isArray(v) ? v.join(" · ") : v;
+const changes = (r) => !r.degisti ? "" : `<div class="label">Notunuza göre değişenler</div>${r.degisti.map((c) =>
+  `<div><b>${FIELD[c.alan]}</b><br><del class="bad-t">${esc(showVal(c.alan, c.eski))}</del><br><ins class="ok-t">${esc(showVal(c.alan, c.yeni))}</ins></div>`).join("")}`;
+// Üretim sürerken ekranı tazeler; kullanıcı başka ekrana geçtiyse ya da hâlâ sürüyorsa dokunmaz.
+function waitJob(cs, running) {
+  const h = location.hash;
+  const t = setInterval(async () => {
+    if (location.hash !== h) return clearInterval(t);
+    const d = await api(`/api/egitim/${cs}`).catch(() => null);
+    if (d && location.hash === h && !running(d)) { clearInterval(t); route(); }
+  }, 3000);
+}
+
 // Ortak karar kutusu: onayla ya da neyin yanlış olduğunu yaz.
 function decision(item, locked, onSave) {
   const r = item.review;
   const html = `<div class="card stack" id="dec">
     <div class="label">Kararınız</div>
-    ${r.state !== "bekliyor" ? `<div class="${r.state === "onay" ? "ok-t" : "bad-t"}">${STATE[r.state]} · ${esc(r.kim)} · ${esc(r.tarih)}</div>${r.not ? `<p>“${esc(r.not)}”</p>` : ""}` : ""}
-    ${locked ? `<p class="muted">Eğitim yayında; değiştirmek için önce yayından kaldırın.</p>` : `
+    ${r.state !== "bekliyor" ? `<div class="${r.state === "onay" ? "ok-t" : "bad-t"}">${STATE[r.state]} · ${esc(r.kim)} · ${esc(r.tarih)}</div>` : ""}${r.not ? `<p>“${esc(r.not)}”</p>` : ""}
+    ${r.mesaj ? `<div class="err">${esc(r.mesaj)}</div>` : ""}${changes(r)}
+    ${item.job ? `<p role="status"><b>Yeniden üretiliyor…</b> Bu sırada diğer maddelere geçebilirsiniz; bitince onayınıza döner.</p>` : locked ? `<p class="muted">Eğitim yayında; değiştirmek için önce yayından kaldırın.</p>` : `
       <button class="btn ok big" id="ok">✓ Doğru, onayla</button>
       <button class="btn bad" id="fixb">Düzeltme gerekli</button>
       <div id="fixf" class="stack" hidden><label>Ne yanlış? Doğrusu ne?<textarea id="note" placeholder="Örn: Vidalar tamamen çıkmaz değil, 4 numaralı vida çıkıyor">${esc(r.state === "duzeltme" ? r.not : "")}</textarea></label>
-        <button class="btn primary" id="fixs">Düzeltme notunu kaydet</button><p class="muted">Sistem bu adımın metnini ve sesini notunuza göre yeniden üretir, size tekrar gelir.</p></div>
+        <button class="btn primary" id="fixs">Düzeltme notunu kaydet</button><p class="muted">Sistem ${item.question ? "soruyu" : "bu adımın metnini, sesini ve videosunu"} notunuza göre yeniden üretir, size tekrar gelir.</p></div>
       <div class="err" id="err"></div>`}</div>`;
   const bind = () => {
-    if (locked) return;
+    if (locked || item.job) return;
     const err = document.getElementById("err");
     const send = (state, not = "") => onSave(state, not).catch((e) => (err.textContent = e.message));
     document.getElementById("ok").onclick = () => send("onay");
@@ -281,7 +298,7 @@ async function mStep(cs, id, q) {
     main: `${mStrip(d, `s${s.id}`)}
       <div class="row" style="flex:0"><a class="btn ${src ? "primary" : ""}" href="#/m/incele/${cs}/${s.id}">Ustanın videosu (${s.src_start}–${s.src_end})</a>
         <a class="btn ${src ? "" : "primary"}" href="#/m/incele/${cs}/${s.id}?v=egitim">Eğitim videosunda bu adım</a></div>
-      <div class="media"><video id="v" src="/media/${src ? "kaynak" : "egitim"}.mp4" controls playsinline muted autoplay></video></div>
+      <div class="media"><video id="v" src="/media/${src ? "kaynak.mp4" : `egitim.mp4?v=${d.video_v}`}" controls playsinline muted autoplay></video></div>
       <div class="card src"><div class="label">Kaynak · usta ne dedi</div><p>${esc(s.usta_notu) || `<span class="muted">Usta bu adımda konuşmuyor; adım görüntüden çıkarıldı.</span>`}</p>
         ${s.critical_points.length || s.safety.length ? `<ul class="clean">${[...s.safety.map((x) => `<li><b>Güvenlik:</b> ${esc(x)}</li>`), ...s.critical_points.map((x) => `<li>${esc(x)}</li>`)].join("")}</ul>` : ""}</div>`,
     side: `${s.flags.map((f) => `<div class="flag">${WARN}<div><b>Buna özellikle bakın</b><p>${esc(f)}</p></div></div>`).join("")}
@@ -289,6 +306,7 @@ async function mStep(cs, id, q) {
         <div><div class="label">Seslendirme</div><p>${esc(s.speech)}</p></div></div>${decHtml}`,
   });
   bindStrip(); bindDec();
+  if (s.job) waitJob(cs, (x) => x.steps.find((y) => y.id === s.id).job);
   const v = document.getElementById("v"), [a, b] = src ? [sec(s.src_start), sec(s.src_end)] : [s.t, nextT];
   v.onloadedmetadata = () => (v.currentTime = a);
   v.ontimeupdate = () => { if (v.currentTime >= b || v.currentTime < a - 1) v.currentTime = a; }; // yalnız bu adımın aralığı döner
@@ -314,6 +332,7 @@ async function mQuestion(cs, i) {
         <b>${esc(s.headline)}</b><p class="muted">${esc(s.usta_notu)}</p></div>${decHtml}`,
   });
   bindStrip(); bindDec();
+  if (q.job) waitJob(cs, (x) => x.quiz[q.i].job);
 }
 
 async function mPublish(cs) {
