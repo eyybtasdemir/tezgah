@@ -7,6 +7,8 @@ API = "https://api.eachlabs.ai/v1"
 
 def _env():
     env = Path(__file__).resolve().parent.parent / ".env"
+    if not env.exists():
+        return
     for line in env.read_text(encoding="utf-8").splitlines():
         if "=" in line and not line.lstrip().startswith("#"):
             k, v = line.split("=", 1)
@@ -14,7 +16,7 @@ def _env():
 
 
 _env()
-KEY = os.environ["EACHLABS_API_KEY"]
+KEY = os.environ.get("EACHLABS_API_KEY")  # web sunucusu anahtarsız da açılır; eksikse _req durdurur
 # eachlabs her istekte kişiye bağlı sabit, takma adlı bir kimlik istiyor; isim/e-posta asla girmez.
 SAFETY_ID = os.environ.get("EACHLABS_SAFETY_ID") or hashlib.sha256(b"usr_0001").hexdigest()
 
@@ -22,6 +24,8 @@ SAFETY_ID = os.environ.get("EACHLABS_SAFETY_ID") or hashlib.sha256(b"usr_0001").
 def _req(method, url, body=None, headers=None, auth=True, timeout=120):
     h = {"Content-Type": "application/json", **(headers or {})}
     if auth:
+        if not KEY:
+            raise RuntimeError("EACHLABS_API_KEY yok: app/.env dosyasına yazın (şablon: app/.env.example)")
         h["Authorization"] = f"Bearer {KEY}"
     data = body if isinstance(body, (bytes, type(None))) else json.dumps(body).encode()
     req = urllib.request.Request(url, data=data, method=method, headers=h)
