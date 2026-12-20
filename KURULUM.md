@@ -82,6 +82,8 @@ T480'in parametrik 3B modeli `src/three/Laptop.tsx`, adım animasyonları `src/t
 - **`app/.env`:** Herkes kendi anahtarını yazar.
 - **`node_modules/` ve `.venv/`:** Yukarıdaki kurulum komutlarıyla gelir.
 - **`work_video/` içindeki 1080p ham video:** 99 MB, GitHub sınırına çok yakın olduğu için repoda yok. Pipeline'ın kullandığı 720p kopyası `app/data/ram/video_720p.mp4` olarak repoda.
+- **CNC ve torna videolarının tam boy render'ları:** Repoda yalnız `_kucuk` kopyaları var. Tam boyu `npx remotion render src/index.ts Egitim3D out/torna_tr.mp4 --props=public/torna/scene_3d.json --gl=angle` ile yeniden üretilir.
+- **İSO ham üye listesi:** Repoda yalnız pazar özeti (`iso_meslek_ozet.csv`) var.
 
 ## Kurallar
 

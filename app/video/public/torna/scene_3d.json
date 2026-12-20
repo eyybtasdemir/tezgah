@@ -1,0 +1,799 @@
+{
+ "model": "torna",
+ "lang": "tr",
+ "step_count": 9,
+ "fps": 30,
+ "lead": 0.5,
+ "task": "Tornaya parça bağlama",
+ "machine": "Üniversal masa tornası",
+ "approved_by": null,
+ "scenes": [
+  {
+   "type": "clip",
+   "seamless": true,
+   "clip": "torna/video_720p.mp4",
+   "clip_start": 2.8,
+   "clip_end": 19.707312,
+   "dark_from": 999,
+   "words": [
+    {
+     "w": "Merhaba",
+     "s": 0.24,
+     "e": 0.8
+    },
+    {
+     "w": "arkadaşlar.",
+     "s": 0.88,
+     "e": 1.6
+    },
+    {
+     "w": "Bugün",
+     "s": 1.6,
+     "e": 2.0
+    },
+    {
+     "w": "Universal",
+     "s": 2.0,
+     "e": 2.64
+    },
+    {
+     "w": "Torna'ya",
+     "s": 2.64,
+     "e": 3.52
+    },
+    {
+     "w": "parça",
+     "s": 3.52,
+     "e": 3.92
+    },
+    {
+     "w": "bağlamayı",
+     "s": 3.92,
+     "e": 4.4
+    },
+    {
+     "w": "göstereceğim.",
+     "s": 4.4,
+     "e": 4.8
+    },
+    {
+     "w": "İlk",
+     "s": 5.76,
+     "e": 6.08
+    },
+    {
+     "w": "olarak",
+     "s": 6.08,
+     "e": 6.4
+    },
+    {
+     "w": "kapağımızı",
+     "s": 6.4,
+     "e": 6.96
+    },
+    {
+     "w": "kaldırıyoruz.",
+     "s": 6.96,
+     "e": 7.76
+    },
+    {
+     "w": "Bıçağımızı",
+     "s": 8.56,
+     "e": 9.2
+    },
+    {
+     "w": "uzaklaştırıyoruz.",
+     "s": 9.2,
+     "e": 10.32
+    },
+    {
+     "w": "Sonrasında",
+     "s": 12.32,
+     "e": 12.96
+    },
+    {
+     "w": "mandreni",
+     "s": 13.12,
+     "e": 13.68
+    },
+    {
+     "w": "kontrol",
+     "s": 13.68,
+     "e": 14.08
+    },
+    {
+     "w": "ediyoruz.",
+     "s": 14.08,
+     "e": 14.4
+    }
+   ],
+   "chapters": [
+    {
+     "id": 1,
+     "from": 5.6,
+     "headline": "Koruma kapağını kaldırın",
+     "caution": "Mil dönerken kapağı açmayın",
+     "caution_level": "safety"
+    },
+    {
+     "id": 2,
+     "from": 8.4,
+     "headline": "Bıçağı mandrenden uzaklaştırın",
+     "caution": null,
+     "caution_level": null
+    },
+    {
+     "id": 3,
+     "from": 12.2,
+     "headline": "Mandreni kontrol edin",
+     "caution": "Ayaklarda talaş kalmasın",
+     "caution_level": "critical"
+    }
+   ],
+   "task": "Tornaya parça bağlama",
+   "machine": "Üniversal masa tornası",
+   "audio": null,
+   "frames": 507
+  },
+  {
+   "type": "step",
+   "id": 4,
+   "headline": "Anahtarla ayakları açın",
+   "caution": "Anahtar pinyona tam otursun",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Mandren anahtarı pinyona tam oturtulur, ayaklar parça çapından biraz geniş açılır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Ayaklar parçadan geniş"
+   ],
+   "if_wrong": "Anahtar dönmüyorsa ayaklar sonuna gelmiştir; zorlamayın.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_04.wav",
+   "words": [
+    {
+     "w": "Mandren",
+     "s": 0.24,
+     "e": 0.81
+    },
+    {
+     "w": "anahtarını",
+     "s": 0.81,
+     "e": 1.36
+    },
+    {
+     "w": "pinyona",
+     "s": 1.36,
+     "e": 1.93
+    },
+    {
+     "w": "tam",
+     "s": 1.93,
+     "e": 2.49
+    },
+    {
+     "w": "oturtun.",
+     "s": 2.49,
+     "e": 3.06
+    },
+    {
+     "w": "Anahtarı",
+     "s": 3.06,
+     "e": 3.62
+    },
+    {
+     "w": "çevirerek",
+     "s": 3.62,
+     "e": 4.18
+    },
+    {
+     "w": "ayakları",
+     "s": 4.18,
+     "e": 4.75
+    },
+    {
+     "w": "parçanın",
+     "s": 4.75,
+     "e": 5.32
+    },
+    {
+     "w": "çapından",
+     "s": 5.32,
+     "e": 5.87
+    },
+    {
+     "w": "biraz",
+     "s": 5.87,
+     "e": 6.44
+    },
+    {
+     "w": "geniş",
+     "s": 6.44,
+     "e": 7.0
+    },
+    {
+     "w": "açın.",
+     "s": 7.0,
+     "e": 7.57
+    }
+   ],
+   "frames": 300,
+   "panel_in": true
+  },
+  {
+   "type": "step",
+   "id": 5,
+   "headline": "Parçayı ayakların arasına oturtun",
+   "caution": "Taşan boyu kısa tutun",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Parça ayaklara olabildiğince derin oturtulur; mandrenden taşan boy kısa tutulur",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça ayakların arasında",
+    "Taşan boy kısa"
+   ],
+   "if_wrong": "Uzun parçada ucu puntayla destekleyin; sorumluya sorun.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_05.wav",
+   "words": [
+    {
+     "w": "Parçayı",
+     "s": 0.16,
+     "e": 0.62
+    },
+    {
+     "w": "ayakların",
+     "s": 0.62,
+     "e": 1.09
+    },
+    {
+     "w": "arasına",
+     "s": 1.09,
+     "e": 1.55
+    },
+    {
+     "w": "olabildiğince",
+     "s": 1.55,
+     "e": 2.01
+    },
+    {
+     "w": "derin",
+     "s": 2.01,
+     "e": 2.48
+    },
+    {
+     "w": "oturtun.",
+     "s": 2.48,
+     "e": 2.94
+    },
+    {
+     "w": "Mandrenden",
+     "s": 2.94,
+     "e": 3.4
+    },
+    {
+     "w": "dışarıda",
+     "s": 3.4,
+     "e": 3.87
+    },
+    {
+     "w": "kalan",
+     "s": 3.87,
+     "e": 4.33
+    },
+    {
+     "w": "boy",
+     "s": 4.33,
+     "e": 4.79
+    },
+    {
+     "w": "ne",
+     "s": 4.79,
+     "e": 5.25
+    },
+    {
+     "w": "kadar",
+     "s": 5.25,
+     "e": 5.72
+    },
+    {
+     "w": "kısa",
+     "s": 5.72,
+     "e": 6.18
+    },
+    {
+     "w": "olursa,",
+     "s": 6.18,
+     "e": 6.64
+    },
+    {
+     "w": "parça",
+     "s": 6.64,
+     "e": 7.11
+    },
+    {
+     "w": "o",
+     "s": 7.11,
+     "e": 7.57
+    },
+    {
+     "w": "kadar",
+     "s": 7.57,
+     "e": 8.03
+    },
+    {
+     "w": "sağlam",
+     "s": 8.03,
+     "e": 8.5
+    },
+    {
+     "w": "tutulur.",
+     "s": 8.5,
+     "e": 8.96
+    }
+   ],
+   "frames": 346
+  },
+  {
+   "type": "step",
+   "id": 6,
+   "headline": "Ayakları sıkın",
+   "caution": "Üç pinyondan da sıkın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Anahtar ters yöne çevrilerek ayaklar sıkılır",
+     "source": "kural"
+    },
+    {
+     "text": "Mandren çevrilip öbür pinyonlardan da sıkılır; sıkma eşitlenir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça elle oynamıyor"
+   ],
+   "if_wrong": "Parça kayıyorsa ayakları açıp parçayı yeniden oturtun.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_06.wav",
+   "words": [
+    {
+     "w": "Anahtarı",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "ters",
+     "s": 0.66,
+     "e": 1.16
+    },
+    {
+     "w": "yöne",
+     "s": 1.16,
+     "e": 1.66
+    },
+    {
+     "w": "çevirerek",
+     "s": 1.66,
+     "e": 2.16
+    },
+    {
+     "w": "ayakları",
+     "s": 2.16,
+     "e": 2.66
+    },
+    {
+     "w": "sıkın.",
+     "s": 2.66,
+     "e": 3.16
+    },
+    {
+     "w": "Sonra",
+     "s": 3.16,
+     "e": 3.66
+    },
+    {
+     "w": "mandreni",
+     "s": 3.66,
+     "e": 4.16
+    },
+    {
+     "w": "çevirin",
+     "s": 4.16,
+     "e": 4.66
+    },
+    {
+     "w": "ve",
+     "s": 4.66,
+     "e": 5.16
+    },
+    {
+     "w": "öbür",
+     "s": 5.16,
+     "e": 5.66
+    },
+    {
+     "w": "pinyonlardan",
+     "s": 5.66,
+     "e": 6.16
+    },
+    {
+     "w": "da",
+     "s": 6.16,
+     "e": 6.66
+    },
+    {
+     "w": "sıkın;",
+     "s": 6.66,
+     "e": 7.16
+    },
+    {
+     "w": "böylece",
+     "s": 7.16,
+     "e": 7.66
+    },
+    {
+     "w": "parça",
+     "s": 7.66,
+     "e": 8.16
+    },
+    {
+     "w": "her",
+     "s": 8.16,
+     "e": 8.66
+    },
+    {
+     "w": "yerden",
+     "s": 8.66,
+     "e": 9.16
+    },
+    {
+     "w": "eşit",
+     "s": 9.16,
+     "e": 9.66
+    },
+    {
+     "w": "tutulur.",
+     "s": 9.66,
+     "e": 10.16
+    }
+   ],
+   "frames": 383
+  },
+  {
+   "type": "step",
+   "id": 7,
+   "headline": "Mandren anahtarını çıkarın",
+   "caution": "Anahtarı asla mandrende bırakmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Mandren anahtarı mandrende bırakılmaz; tezgâh çalışınca fırlar",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Anahtar mandrende değil"
+   ],
+   "if_wrong": "Anahtarı bıraktığınızı fark ederseniz tezgâhı çalıştırmayın.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_07.wav",
+   "words": [
+    {
+     "w": "Şimdi",
+     "s": 0.32,
+     "e": 0.89
+    },
+    {
+     "w": "en",
+     "s": 0.89,
+     "e": 1.45
+    },
+    {
+     "w": "önemli",
+     "s": 1.45,
+     "e": 2.02
+    },
+    {
+     "w": "kural:",
+     "s": 2.02,
+     "e": 2.59
+    },
+    {
+     "w": "mandren",
+     "s": 2.59,
+     "e": 3.16
+    },
+    {
+     "w": "anahtarını",
+     "s": 3.16,
+     "e": 3.72
+    },
+    {
+     "w": "hemen",
+     "s": 3.72,
+     "e": 4.29
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.29,
+     "e": 4.85
+    },
+    {
+     "w": "Anahtar",
+     "s": 4.85,
+     "e": 5.42
+    },
+    {
+     "w": "mandrende",
+     "s": 5.42,
+     "e": 5.98
+    },
+    {
+     "w": "kalırsa,",
+     "s": 5.98,
+     "e": 6.55
+    },
+    {
+     "w": "tezgâh",
+     "s": 6.55,
+     "e": 6.95
+    },
+    {
+     "w": "çalıştığı",
+     "s": 6.95,
+     "e": 7.4
+    },
+    {
+     "w": "anda",
+     "s": 7.4,
+     "e": 7.86
+    },
+    {
+     "w": "fırlar.",
+     "s": 7.86,
+     "e": 8.31
+    }
+   ],
+   "frames": 323
+  },
+  {
+   "type": "step",
+   "id": 8,
+   "headline": "Mandreni elle bir tur çevirin",
+   "caution": "Parça yalpalamamalı, bıçağa değmemeli",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Mandren elle bir tur çevrilir; parça yalpalamamalı, bıçağa değmemeli",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça yalpalamıyor",
+    "Parça bıçağa değmiyor"
+   ],
+   "if_wrong": "Yalpa varsa parçayı söküp yeniden bağlayın.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_08.wav",
+   "words": [
+    {
+     "w": "Mandreni",
+     "s": 0.24,
+     "e": 0.74
+    },
+    {
+     "w": "elle",
+     "s": 0.74,
+     "e": 1.24
+    },
+    {
+     "w": "bir",
+     "s": 1.24,
+     "e": 1.75
+    },
+    {
+     "w": "tur",
+     "s": 1.75,
+     "e": 2.25
+    },
+    {
+     "w": "çevirin.",
+     "s": 2.25,
+     "e": 2.75
+    },
+    {
+     "w": "Parça",
+     "s": 2.75,
+     "e": 3.25
+    },
+    {
+     "w": "yalpalamadan",
+     "s": 3.25,
+     "e": 3.75
+    },
+    {
+     "w": "dönmeli",
+     "s": 3.75,
+     "e": 4.25
+    },
+    {
+     "w": "ve",
+     "s": 4.25,
+     "e": 4.76
+    },
+    {
+     "w": "bıçağa",
+     "s": 4.76,
+     "e": 5.26
+    },
+    {
+     "w": "değmemeli.",
+     "s": 5.26,
+     "e": 5.76
+    }
+   ],
+   "frames": 245
+  },
+  {
+   "type": "step",
+   "id": 9,
+   "headline": "Koruma kapağını indirin",
+   "caution": "Kapak kapanmadan çalıştırmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Koruma kapağı kapatılmadan tezgâh çalıştırılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Kapak kapalı"
+   ],
+   "if_wrong": "Kapak kapanmıyorsa parça ya da anahtar engel oluyordur; kontrol edin.",
+   "clip": null,
+   "clip_start": 15,
+   "clip_end": 19,
+   "audio": "torna/audio/step_09.wav",
+   "words": [
+    {
+     "w": "Son",
+     "s": 0.16,
+     "e": 0.67
+    },
+    {
+     "w": "olarak",
+     "s": 0.67,
+     "e": 1.19
+    },
+    {
+     "w": "koruma",
+     "s": 1.19,
+     "e": 1.7
+    },
+    {
+     "w": "kapağını",
+     "s": 1.7,
+     "e": 2.22
+    },
+    {
+     "w": "indirin.",
+     "s": 2.22,
+     "e": 2.73
+    },
+    {
+     "w": "Kapak",
+     "s": 2.73,
+     "e": 3.25
+    },
+    {
+     "w": "kapanmadan",
+     "s": 3.25,
+     "e": 3.76
+    },
+    {
+     "w": "tezgâhı",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "çalıştırmayın.",
+     "s": 4.4,
+     "e": 5.12
+    }
+   ],
+   "frames": 240
+  },
+  {
+   "type": "summary",
+   "steps": [
+    "Koruma kapağını kaldırın",
+    "Bıçağı mandrenden uzaklaştırın",
+    "Mandreni kontrol edin",
+    "Anahtarla ayakları açın",
+    "Parçayı ayakların arasına oturtun",
+    "Ayakları sıkın",
+    "Mandren anahtarını çıkarın",
+    "Mandreni elle bir tur çevirin",
+    "Koruma kapağını indirin"
+   ],
+   "audio": "torna/audio/outro.wav",
+   "words": [
+    {
+     "w": "Parça",
+     "s": 0.32,
+     "e": 0.84
+    },
+    {
+     "w": "bağlandı.",
+     "s": 0.84,
+     "e": 1.36
+    },
+    {
+     "w": "Bir",
+     "s": 1.36,
+     "e": 1.88
+    },
+    {
+     "w": "adımda",
+     "s": 1.88,
+     "e": 2.4
+    },
+    {
+     "w": "emin",
+     "s": 2.4,
+     "e": 2.92
+    },
+    {
+     "w": "olamazsanız",
+     "s": 2.92,
+     "e": 3.44
+    },
+    {
+     "w": "tezgâhı",
+     "s": 3.44,
+     "e": 4.08
+    },
+    {
+     "w": "çalıştırmayın,",
+     "s": 4.08,
+     "e": 4.62
+    },
+    {
+     "w": "sorumlu",
+     "s": 4.62,
+     "e": 5.16
+    },
+    {
+     "w": "mühendise",
+     "s": 5.16,
+     "e": 5.7
+    },
+    {
+     "w": "sorun.",
+     "s": 5.7,
+     "e": 6.24
+    }
+   ],
+   "frames": 262
+  }
+ ],
+ "total_frames": 2606
+}

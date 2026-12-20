@@ -1,0 +1,69 @@
+{
+ "intro": "Tornaya parça bağlamayı adım adım göstereceğiz.",
+ "outro": "Parça bağlandı. Bir adımda emin olamazsanız tezgâhı çalıştırmayın, sorumlu mühendise sorun.",
+ "steps": [
+  {
+   "id": 1,
+   "headline": "Koruma kapağını kaldırın",
+   "caution": "Mil dönerken kapağı açmayın",
+   "caution_level": "safety",
+   "speech": "Önce tezgâhın kapalı olduğundan emin olun ve mandrenin koruma kapağını kaldırın."
+  },
+  {
+   "id": 2,
+   "headline": "Bıçağı mandrenden uzaklaştırın",
+   "caution": null,
+   "caution_level": null,
+   "speech": "Arabanın el çarkını çevirerek bıçağı mandrenden uzaklaştırın."
+  },
+  {
+   "id": 3,
+   "headline": "Mandreni kontrol edin",
+   "caution": "Ayaklarda talaş kalmasın",
+   "caution_level": "critical",
+   "speech": "Mandreni ve ayakları kontrol edin. Talaş varsa fırçayla temizleyin."
+  },
+  {
+   "id": 4,
+   "headline": "Anahtarla ayakları açın",
+   "caution": "Anahtar pinyona tam otursun",
+   "caution_level": "critical",
+   "speech": "Mandren anahtarını pinyona tam oturtun. Anahtarı çevirerek ayakları parçanın çapından biraz geniş açın."
+  },
+  {
+   "id": 5,
+   "headline": "Parçayı ayakların arasına oturtun",
+   "caution": "Taşan boyu kısa tutun",
+   "caution_level": "critical",
+   "speech": "Parçayı ayakların arasına olabildiğince derin oturtun. Mandrenden dışarıda kalan boy ne kadar kısa olursa, parça o kadar sağlam tutulur."
+  },
+  {
+   "id": 6,
+   "headline": "Ayakları sıkın",
+   "caution": "Üç pinyondan da sıkın",
+   "caution_level": "critical",
+   "speech": "Anahtarı ters yöne çevirerek ayakları sıkın. Sonra mandreni çevirin ve öbür pinyonlardan da sıkın; böylece parça her yerden eşit tutulur."
+  },
+  {
+   "id": 7,
+   "headline": "Mandren anahtarını çıkarın",
+   "caution": "Anahtarı asla mandrende bırakmayın",
+   "caution_level": "safety",
+   "speech": "Şimdi en önemli kural: mandren anahtarını hemen çıkarın. Anahtar mandrende kalırsa, tezgâh çalıştığı anda fırlar."
+  },
+  {
+   "id": 8,
+   "headline": "Mandreni elle bir tur çevirin",
+   "caution": "Parça yalpalamamalı, bıçağa değmemeli",
+   "caution_level": "critical",
+   "speech": "Mandreni elle bir tur çevirin. Parça yalpalamadan dönmeli ve bıçağa değmemeli."
+  },
+  {
+   "id": 9,
+   "headline": "Koruma kapağını indirin",
+   "caution": "Kapak kapanmadan çalıştırmayın",
+   "caution_level": "safety",
+   "speech": "Son olarak koruma kapağını indirin. Kapak kapanmadan tezgâhı çalıştırmayın."
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """steps.json -> seslendirme metni (LLM) -> yazım düzeltme -> TTS -> kelime zamanları (Deepgram) -> narration.json
 
 Kullanım: python narration.py ../data/ram
+         python narration.py ../data/cnc en   # i18n/en.json'daki çeviriyi seslendirir -> narration_en.json, audio_en/
 Ses dosyaları video/public/<vaka>/audio/ altına yazılır. Sahne süresini seslendirmenin süresi belirler.
 """
 import json, sys, urllib.request, wave
@@ -12,6 +13,11 @@ from proofread import proofread
 VIDEO_PUBLIC = Path(__file__).resolve().parent.parent / "video" / "public"
 VOICE = {"voice_name": "Charon", "language_code": "tr-TR",
          "prompt": "Deneyimli, sakin ve sıcak bir usta gibi; yeni başlayan birine yanında durup anlatıyormuş gibi, orta hızda konuş."}
+VOICES = {"tr": VOICE,
+          "en": {"voice_name": "Charon", "language_code": "en-US",
+                 "prompt": "Speak like an experienced, calm and warm master technician standing next to a beginner; medium pace."},
+          "ar": {"voice_name": "Charon", "language_code": "ar-EG",
+                 "prompt": "تحدث بالعربية الفصحى كخبير متمرس هادئ ودود يقف بجانب متدرب جديد، بسرعة متوسطة."}}
 
 PROMPT = """Bir fabrikada yeni başlayan bir teknisyen için kısa bir eğitim videosunun seslendirme metnini yazıyorsun.
 Konuşan, bu işi yıllardır yapan sakin ve yardımsever bir usta. Onaylı adım listesini kullan.
@@ -52,15 +58,15 @@ def align(text, heard):
     return out
 
 
-def tts_and_time(seg, out_dir):
+def tts_and_time(seg, out_dir, lang="tr"):
     """Bir metni seslendirir, sesi indirir, Deepgram ile kelime zamanlarını çıkarır."""
-    p = eachlabs.predict("gemini-3-8-flash-text-to-speech", {"text": seg["speech"], **VOICE})
+    p = eachlabs.predict("gemini-3-8-flash-text-to-speech", {"text": seg["speech"], **VOICES[lang]})
     url = p["output"] if isinstance(p["output"], str) else p["output"]["url"]
     dst = out_dir / f"{seg.get('file', seg['key'])}.wav"  # düzeltilen adım yeni dosya adı alır (revise.py)
     urllib.request.urlretrieve(url, dst)
     with wave.open(str(dst)) as w:
         duration = w.getnframes() / w.getframerate()
-    stt = eachlabs.predict("deepgram-nova-3-speech-to-text", {"media_url": url, "language_code": "tr", "diarize": False})
+    stt = eachlabs.predict("deepgram-nova-3-speech-to-text", {"media_url": url, "language_code": lang, "diarize": False})
     words = stt["output"]["results"]["channels"][0]["alternatives"][0]["words"]
     seg.update(duration=round(duration, 2), cost=round(p["metrics"]["cost"] + stt["metrics"]["cost"], 4),
                heard=[{"w": w.get("punctuated_word", w["word"]), "s": round(w["start"], 2), "e": round(w["end"], 2)} for w in words])
@@ -68,11 +74,14 @@ def tts_and_time(seg, out_dir):
     return seg
 
 
-def main(root):
+def main(root, lang="tr"):
     root = Path(root).resolve()
     doc = json.loads((root / "steps.json").read_text(encoding="utf-8"))
     script = root / "script.json"  # elle (ya da Claude ile) yazılmış metin varsa LLM ve yazım düzeltme atlanır
-    if script.exists():
+    suffix = "" if lang == "tr" else f"_{lang}"
+    if lang != "tr":  # çeviri elle yazılır ve mühendis onayına girer
+        n, flags = json.loads((root / "i18n" / f"{lang}.json").read_text(encoding="utf-8"))["script"], []
+    elif script.exists():
         n, flags = json.loads(script.read_text(encoding="utf-8")), []
     else:
         steps = [{k: s[k] for k in ("id", "action", "critical_points", "safety", "usta_notu")} for s in doc["steps"]]
@@ -90,18 +99,18 @@ def main(root):
     for s in n["steps"]:
         assert len(s["headline"].split()) <= 8, f"adım {s['id']}: başlık uzun"
 
-    out_dir = VIDEO_PUBLIC / root.name / "audio"
+    out_dir = VIDEO_PUBLIC / root.name / f"audio{suffix}"
     out_dir.mkdir(parents=True, exist_ok=True)
     segs = [{"key": "intro", "speech": n["intro"]}] + \
            [{"key": f"step_{s['id']:02d}", "id": s["id"], **s} for s in n["steps"]] + [{"key": "outro", "speech": n["outro"]}]
     with ThreadPoolExecutor(6) as ex:
-        segs = list(ex.map(lambda s: tts_and_time(s, out_dir), segs))
+        segs = list(ex.map(lambda s: tts_and_time(s, out_dir, lang), segs))
     for s in segs:
         assert s["duration"] > 0.5 and s["words"], f"{s['key']}: ses ya da kelime zamanı boş"
 
     # Seslendirme metni de onaylı adımlardan türetildi; mühendis onayına dahildir.
-    out = {"status": "taslak", "approved_by": None, "voice": VOICE, "review_flags": flags, "segments": segs}
-    (root / "narration.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    out = {"status": "taslak", "approved_by": None, "lang": lang, "voice": VOICES[lang], "review_flags": flags, "segments": segs}
+    (root / f"narration{suffix}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     total = sum(s["duration"] for s in segs)
     print(f"{len(segs)} parça, {total:.0f} sn ses, maliyet ${sum(s['cost'] for s in segs):.3f}")
     for s in segs:

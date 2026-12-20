@@ -1,0 +1,48 @@
+{
+ "intro": "Ustamızın videosunda başlığın altı karanlık kalıyor. Uç bağlamayı bu yüzden animasyonla, adım adım göstereceğiz.",
+ "outro": "Uç bağlandı ve ölçüldü. Bir adımda emin olamazsanız tezgâhı çalıştırmayın, sorumlu mühendise sorun.",
+ "steps": [
+  {
+   "id": 1,
+   "headline": "Mili durdurun, siperliği indirin",
+   "caution": "Mil dönerken başlığa el uzatmayın",
+   "caution_level": "safety",
+   "speech": "Uca dokunmadan önce iş milinin tamamen durduğundan emin olun. Tezgâhı bekleme konumuna alın ve yüz siperliğinizi indirin."
+  },
+  {
+   "id": 2,
+   "headline": "Somunu iki anahtarla gevşetin",
+   "caution": "Mili tutmadan somunu çevirmeyin",
+   "caution_level": "critical",
+   "speech": "Başlığın altında iki anahtar kullanılır. Biriyle mili sabit tutun. Diğeriyle pens somununu saat yönünün tersine çevirerek gevşetin."
+  },
+  {
+   "id": 3,
+   "headline": "Eski ucu çıkarın, pensi temizleyin",
+   "caution": "Ucu kesici kısmından çıplak elle tutmayın",
+   "caution_level": "safety",
+   "speech": "Somunu elle sökün ve eski ucu aşağı doğru çekin. Kesici ağızlar keskindir, ucu bezle tutun. Pensi ve yuvayı talaştan temizleyin."
+  },
+  {
+   "id": 4,
+   "headline": "Yeni ucu penseye yerleştirin",
+   "caution": "Kesici ağız pensin içine girmesin",
+   "caution_level": "critical",
+   "speech": "Yeni ucun sap çapı pensle aynı olmalı. Sapı pensin içine yeterince sokun, ama kesici ağız pensin içine girmesin."
+  },
+  {
+   "id": 5,
+   "headline": "Somunu takıp saat yönünde sıkın",
+   "caution": "Aşırı sıkmayın, anahtarları içeride bırakmayın",
+   "caution_level": "critical",
+   "speech": "Somunu önce elle takın. Sonra mili tutup somunu saat yönünde sıkın. Aşırı sıkmayın, pens bozulur. Anahtarları tezgâhın içinde bırakmayın."
+  },
+  {
+   "id": 6,
+   "headline": "Takım boyunu ölçtürün",
+   "caution": "Ölçülmeyen uç tablaya çarpabilir",
+   "caution_level": "safety",
+   "speech": "Uç değişince takım boyu da değişir. Kapıyı kapatın ve takım boyunu ölçtürün. Ölçmeden çalıştırırsanız uç tablaya çarpabilir."
+  }
+ ]
+}

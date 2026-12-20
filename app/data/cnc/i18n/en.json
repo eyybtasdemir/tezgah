@@ -1,0 +1,120 @@
+{
+ "lang": "en",
+ "task": "Mounting a tool on a CNC machine",
+ "machine": "CNC milling machine",
+ "usta_subtitle": "Hello everyone. Today, as part of the training for new colleagues at our factory, we'll show how to mount a tool on our CNC machine.",
+ "script": {
+  "intro": "In the expert's video, the area under the spindle head is too dark to see. So we'll show tool mounting step by step, with animation.",
+  "outro": "The tool is mounted and measured. If you're unsure about any step, don't start the machine. Ask the responsible engineer.",
+  "steps": [
+   {
+    "id": 1,
+    "headline": "Stop the spindle, lower your face shield",
+    "caution": "Never reach toward a spinning spindle",
+    "speech": "Before you touch the tool, make sure the spindle has stopped completely. Put the machine in standby and lower your face shield.",
+    "caution_level": "safety"
+   },
+   {
+    "id": 2,
+    "headline": "Loosen the nut with two wrenches",
+    "caution": "Never turn the nut without holding the spindle",
+    "speech": "Under the spindle head you use two wrenches. Hold the spindle still with one. With the other, turn the collet nut counter-clockwise to loosen it.",
+    "caution_level": "critical"
+   },
+   {
+    "id": 3,
+    "headline": "Remove the old tool, clean the collet",
+    "caution": "Don't hold the cutting edges bare-handed",
+    "speech": "Unscrew the nut by hand and pull the old tool down. The cutting edges are sharp, so hold the tool with a cloth. Clean the chips from the collet and its seat.",
+    "caution_level": "safety"
+   },
+   {
+    "id": 4,
+    "headline": "Insert the new tool into the collet",
+    "caution": "Keep the cutting flutes out of the collet",
+    "speech": "The shank diameter of the new tool must match the collet. Push the shank far enough into the collet, but don't let the cutting flutes go inside.",
+    "caution_level": "critical"
+   },
+   {
+    "id": 5,
+    "headline": "Fit the nut, tighten it clockwise",
+    "caution": "Don't overtighten; never leave wrenches inside",
+    "speech": "Thread the nut on by hand first. Then hold the spindle and tighten the nut clockwise. Don't overtighten, or the collet gets damaged. Never leave wrenches inside the machine.",
+    "caution_level": "critical"
+   },
+   {
+    "id": 6,
+    "headline": "Measure the tool length",
+    "caution": "An unmeasured tool can crash into the table",
+    "speech": "When you change the tool, the tool length changes too. Close the door and measure the tool length. If you run the machine without measuring, the tool can crash into the table.",
+    "caution_level": "safety"
+   }
+  ]
+ },
+ "steps": {
+  "1": {
+   "claims": [
+    "The expert lowers his face shield",
+    "Never reach toward the spindle head until the spindle has fully stopped and the machine is in standby"
+   ],
+   "done": [
+    "Spindle fully stopped",
+    "Face shield down"
+   ],
+   "if_wrong": "If the spindle is still turning, stay away from the head and press the emergency stop."
+  },
+  "2": {
+   "claims": [
+    "The expert reaches under the head with a wrench (image is dark)",
+    "One wrench holds the spindle, the other turns the collet nut counter-clockwise"
+   ],
+   "done": [
+    "Nut turns by hand"
+   ],
+   "if_wrong": "If the nut won't turn, don't add a wrench extension; ask your supervisor."
+  },
+  "3": {
+   "claims": [
+    "Unscrew the nut by hand and pull the old tool down; hold the cutting part with a cloth",
+    "Clean the chips from the collet and the taper seat"
+   ],
+   "done": [
+    "Old tool removed",
+    "Collet clean"
+   ],
+   "if_wrong": "If the tool won't come out, loosen the nut one more turn; don't force it."
+  },
+  "4": {
+   "claims": [
+    "The shank diameter must match the collet size",
+    "The shank goes in far enough; the cutting flutes stay outside the collet"
+   ],
+   "done": [
+    "Tool diameter matches the collet",
+    "Flutes outside the collet"
+   ],
+   "if_wrong": "If the tool won't go in, the diameter is different; use the correct collet."
+  },
+  "5": {
+   "claims": [
+    "Tighten the nut by hand, then clockwise with the wrench; overtightening damages the collet",
+    "Wrenches are never left inside the machine"
+   ],
+   "done": [
+    "Tool doesn't move when pulled",
+    "Wrenches removed from the machine"
+   ],
+   "if_wrong": "If the tool wobbles, the collet is seated wrong; remove it and refit."
+  },
+  "6": {
+   "claims": [
+    "Changing the tool changes the tool length; no work starts before measuring"
+   ],
+   "done": [
+    "Tool length measured and recorded",
+    "Door closed"
+   ],
+   "if_wrong": "If the probe stops before the tool touches it, repeat the measurement and tell your supervisor."
+  }
+ }
+}

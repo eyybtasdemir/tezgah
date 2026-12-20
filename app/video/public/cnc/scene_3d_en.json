@@ -1,0 +1,1403 @@
+{
+ "model": "cnc",
+ "lang": "en",
+ "fps": 30,
+ "lead": 0.5,
+ "task": "Mounting a tool on a CNC machine",
+ "machine": "CNC milling machine",
+ "approved_by": null,
+ "scenes": [
+  {
+   "type": "clip",
+   "clip": "cnc/video_720p.mp4",
+   "clip_end": 12.115188,
+   "dark_from": 9.4,
+   "words": [
+    {
+     "w": "Hello",
+     "s": 0.08,
+     "e": 0.32
+    },
+    {
+     "w": "everyone.",
+     "s": 0.32,
+     "e": 0.57
+    },
+    {
+     "w": "Today,",
+     "s": 0.57,
+     "e": 0.81
+    },
+    {
+     "w": "as",
+     "s": 0.81,
+     "e": 1.05
+    },
+    {
+     "w": "part",
+     "s": 1.05,
+     "e": 1.3
+    },
+    {
+     "w": "of",
+     "s": 1.3,
+     "e": 1.54
+    },
+    {
+     "w": "the",
+     "s": 1.54,
+     "e": 1.78
+    },
+    {
+     "w": "training",
+     "s": 1.78,
+     "e": 2.03
+    },
+    {
+     "w": "for",
+     "s": 2.03,
+     "e": 2.27
+    },
+    {
+     "w": "new",
+     "s": 2.27,
+     "e": 2.51
+    },
+    {
+     "w": "colleagues",
+     "s": 2.51,
+     "e": 2.76
+    },
+    {
+     "w": "at",
+     "s": 2.76,
+     "e": 3.0
+    },
+    {
+     "w": "our",
+     "s": 3.0,
+     "e": 3.24
+    },
+    {
+     "w": "factory,",
+     "s": 3.24,
+     "e": 3.48
+    },
+    {
+     "w": "we'll",
+     "s": 3.48,
+     "e": 3.73
+    },
+    {
+     "w": "show",
+     "s": 3.73,
+     "e": 3.97
+    },
+    {
+     "w": "how",
+     "s": 3.97,
+     "e": 4.21
+    },
+    {
+     "w": "to",
+     "s": 4.21,
+     "e": 4.46
+    },
+    {
+     "w": "mount",
+     "s": 4.46,
+     "e": 4.7
+    },
+    {
+     "w": "a",
+     "s": 4.7,
+     "e": 4.94
+    },
+    {
+     "w": "tool",
+     "s": 4.94,
+     "e": 5.19
+    },
+    {
+     "w": "on",
+     "s": 5.19,
+     "e": 5.43
+    },
+    {
+     "w": "our",
+     "s": 5.43,
+     "e": 5.67
+    },
+    {
+     "w": "CNC",
+     "s": 5.67,
+     "e": 5.92
+    },
+    {
+     "w": "machine.",
+     "s": 5.92,
+     "e": 6.16
+    }
+   ],
+   "audio": null,
+   "frames": 363
+  },
+  {
+   "type": "title",
+   "task": "Mounting a tool on a CNC machine",
+   "machine": "CNC milling machine",
+   "count": 6,
+   "audio": "cnc/audio_en/intro.wav",
+   "words": [
+    {
+     "w": "In",
+     "s": 0.16,
+     "e": 0.53
+    },
+    {
+     "w": "the",
+     "s": 0.53,
+     "e": 0.9
+    },
+    {
+     "w": "expert's",
+     "s": 0.9,
+     "e": 1.27
+    },
+    {
+     "w": "video,",
+     "s": 1.27,
+     "e": 1.64
+    },
+    {
+     "w": "the",
+     "s": 1.64,
+     "e": 2.02
+    },
+    {
+     "w": "area",
+     "s": 2.02,
+     "e": 2.39
+    },
+    {
+     "w": "under",
+     "s": 2.39,
+     "e": 2.76
+    },
+    {
+     "w": "the",
+     "s": 2.76,
+     "e": 3.13
+    },
+    {
+     "w": "spindle",
+     "s": 3.13,
+     "e": 3.5
+    },
+    {
+     "w": "head",
+     "s": 3.5,
+     "e": 3.87
+    },
+    {
+     "w": "is",
+     "s": 3.87,
+     "e": 4.24
+    },
+    {
+     "w": "too",
+     "s": 4.24,
+     "e": 4.61
+    },
+    {
+     "w": "dark",
+     "s": 4.61,
+     "e": 4.99
+    },
+    {
+     "w": "to",
+     "s": 4.99,
+     "e": 5.36
+    },
+    {
+     "w": "see.",
+     "s": 5.36,
+     "e": 5.73
+    },
+    {
+     "w": "So",
+     "s": 5.73,
+     "e": 6.1
+    },
+    {
+     "w": "we'll",
+     "s": 6.1,
+     "e": 6.47
+    },
+    {
+     "w": "show",
+     "s": 6.47,
+     "e": 6.84
+    },
+    {
+     "w": "tool",
+     "s": 6.84,
+     "e": 7.21
+    },
+    {
+     "w": "mounting",
+     "s": 7.21,
+     "e": 7.58
+    },
+    {
+     "w": "step",
+     "s": 7.58,
+     "e": 7.96
+    },
+    {
+     "w": "by",
+     "s": 7.96,
+     "e": 8.33
+    },
+    {
+     "w": "step,",
+     "s": 8.33,
+     "e": 8.7
+    },
+    {
+     "w": "with",
+     "s": 8.7,
+     "e": 9.07
+    },
+    {
+     "w": "animation.",
+     "s": 9.07,
+     "e": 9.44
+    }
+   ],
+   "frames": 364
+  },
+  {
+   "type": "step",
+   "id": 1,
+   "headline": "Stop the spindle, lower your face shield",
+   "caution": "Never reach toward a spinning spindle",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "The expert lowers his face shield",
+     "source": "goruntu",
+     "t": "00:07"
+    },
+    {
+     "text": "Never reach toward the spindle head until the spindle has fully stopped and the machine is in standby",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Spindle fully stopped",
+    "Face shield down"
+   ],
+   "if_wrong": "If the spindle is still turning, stay away from the head and press the emergency stop.",
+   "clip": "cnc/video_720p.mp4",
+   "clip_start": 6,
+   "clip_end": 9,
+   "audio": "cnc/audio_en/step_01.wav",
+   "words": [
+    {
+     "w": "Before",
+     "s": 0.24,
+     "e": 0.59
+    },
+    {
+     "w": "you",
+     "s": 0.59,
+     "e": 0.94
+    },
+    {
+     "w": "touch",
+     "s": 0.94,
+     "e": 1.29
+    },
+    {
+     "w": "the",
+     "s": 1.29,
+     "e": 1.64
+    },
+    {
+     "w": "tool,",
+     "s": 1.64,
+     "e": 1.99
+    },
+    {
+     "w": "make",
+     "s": 1.99,
+     "e": 2.33
+    },
+    {
+     "w": "sure",
+     "s": 2.33,
+     "e": 2.68
+    },
+    {
+     "w": "the",
+     "s": 2.68,
+     "e": 3.03
+    },
+    {
+     "w": "spindle",
+     "s": 3.03,
+     "e": 3.38
+    },
+    {
+     "w": "has",
+     "s": 3.38,
+     "e": 3.73
+    },
+    {
+     "w": "stopped",
+     "s": 3.73,
+     "e": 4.08
+    },
+    {
+     "w": "completely.",
+     "s": 4.08,
+     "e": 4.43
+    },
+    {
+     "w": "Put",
+     "s": 4.43,
+     "e": 4.78
+    },
+    {
+     "w": "the",
+     "s": 4.78,
+     "e": 5.13
+    },
+    {
+     "w": "machine",
+     "s": 5.13,
+     "e": 5.48
+    },
+    {
+     "w": "in",
+     "s": 5.48,
+     "e": 5.83
+    },
+    {
+     "w": "standby",
+     "s": 5.83,
+     "e": 6.17
+    },
+    {
+     "w": "and",
+     "s": 6.17,
+     "e": 6.52
+    },
+    {
+     "w": "lower",
+     "s": 6.52,
+     "e": 6.87
+    },
+    {
+     "w": "your",
+     "s": 6.87,
+     "e": 7.22
+    },
+    {
+     "w": "face",
+     "s": 7.22,
+     "e": 7.57
+    },
+    {
+     "w": "shield.",
+     "s": 7.57,
+     "e": 7.92
+    }
+   ],
+   "frames": 316
+  },
+  {
+   "type": "step",
+   "id": 2,
+   "headline": "Loosen the nut with two wrenches",
+   "caution": "Never turn the nut without holding the spindle",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "The expert reaches under the head with a wrench (image is dark)",
+     "source": "goruntu",
+     "t": "00:10"
+    },
+    {
+     "text": "One wrench holds the spindle, the other turns the collet nut counter-clockwise",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Nut turns by hand"
+   ],
+   "if_wrong": "If the nut won't turn, don't add a wrench extension; ask your supervisor.",
+   "clip": "cnc/video_720p.mp4",
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio_en/step_02.wav",
+   "words": [
+    {
+     "w": "Under",
+     "s": 0.24,
+     "e": 0.57
+    },
+    {
+     "w": "the",
+     "s": 0.57,
+     "e": 0.91
+    },
+    {
+     "w": "spindle",
+     "s": 0.91,
+     "e": 1.24
+    },
+    {
+     "w": "head",
+     "s": 1.24,
+     "e": 1.57
+    },
+    {
+     "w": "you",
+     "s": 1.57,
+     "e": 1.9
+    },
+    {
+     "w": "use",
+     "s": 1.9,
+     "e": 2.24
+    },
+    {
+     "w": "two",
+     "s": 2.24,
+     "e": 2.57
+    },
+    {
+     "w": "wrenches.",
+     "s": 2.57,
+     "e": 2.9
+    },
+    {
+     "w": "Hold",
+     "s": 2.9,
+     "e": 3.24
+    },
+    {
+     "w": "the",
+     "s": 3.24,
+     "e": 3.57
+    },
+    {
+     "w": "spindle",
+     "s": 3.57,
+     "e": 3.9
+    },
+    {
+     "w": "still",
+     "s": 3.9,
+     "e": 4.23
+    },
+    {
+     "w": "with",
+     "s": 4.23,
+     "e": 4.57
+    },
+    {
+     "w": "one.",
+     "s": 4.57,
+     "e": 4.9
+    },
+    {
+     "w": "With",
+     "s": 4.9,
+     "e": 5.23
+    },
+    {
+     "w": "the",
+     "s": 5.23,
+     "e": 5.56
+    },
+    {
+     "w": "other,",
+     "s": 5.56,
+     "e": 5.9
+    },
+    {
+     "w": "turn",
+     "s": 5.9,
+     "e": 6.23
+    },
+    {
+     "w": "the",
+     "s": 6.23,
+     "e": 6.56
+    },
+    {
+     "w": "collet",
+     "s": 6.56,
+     "e": 6.9
+    },
+    {
+     "w": "nut",
+     "s": 6.9,
+     "e": 7.23
+    },
+    {
+     "w": "counter-clockwise",
+     "s": 7.23,
+     "e": 7.56
+    },
+    {
+     "w": "to",
+     "s": 7.56,
+     "e": 7.89
+    },
+    {
+     "w": "loosen",
+     "s": 7.89,
+     "e": 8.23
+    },
+    {
+     "w": "it.",
+     "s": 8.23,
+     "e": 8.56
+    }
+   ],
+   "frames": 331
+  },
+  {
+   "type": "step",
+   "id": 3,
+   "headline": "Remove the old tool, clean the collet",
+   "caution": "Don't hold the cutting edges bare-handed",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Unscrew the nut by hand and pull the old tool down; hold the cutting part with a cloth",
+     "source": "kural"
+    },
+    {
+     "text": "Clean the chips from the collet and the taper seat",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Old tool removed",
+    "Collet clean"
+   ],
+   "if_wrong": "If the tool won't come out, loosen the nut one more turn; don't force it.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio_en/step_03.wav",
+   "words": [
+    {
+     "w": "Unscrew",
+     "s": 0.48,
+     "e": 0.8
+    },
+    {
+     "w": "the",
+     "s": 0.8,
+     "e": 1.11
+    },
+    {
+     "w": "nut",
+     "s": 1.11,
+     "e": 1.43
+    },
+    {
+     "w": "by",
+     "s": 1.43,
+     "e": 1.75
+    },
+    {
+     "w": "hand",
+     "s": 1.75,
+     "e": 2.07
+    },
+    {
+     "w": "and",
+     "s": 2.07,
+     "e": 2.38
+    },
+    {
+     "w": "pull",
+     "s": 2.38,
+     "e": 2.7
+    },
+    {
+     "w": "the",
+     "s": 2.7,
+     "e": 3.02
+    },
+    {
+     "w": "old",
+     "s": 3.02,
+     "e": 3.34
+    },
+    {
+     "w": "tool",
+     "s": 3.34,
+     "e": 3.65
+    },
+    {
+     "w": "down.",
+     "s": 3.65,
+     "e": 3.97
+    },
+    {
+     "w": "The",
+     "s": 3.97,
+     "e": 4.29
+    },
+    {
+     "w": "cutting",
+     "s": 4.29,
+     "e": 4.61
+    },
+    {
+     "w": "edges",
+     "s": 4.61,
+     "e": 4.93
+    },
+    {
+     "w": "are",
+     "s": 4.93,
+     "e": 5.24
+    },
+    {
+     "w": "sharp,",
+     "s": 5.24,
+     "e": 5.56
+    },
+    {
+     "w": "so",
+     "s": 5.56,
+     "e": 5.88
+    },
+    {
+     "w": "hold",
+     "s": 5.88,
+     "e": 6.2
+    },
+    {
+     "w": "the",
+     "s": 6.2,
+     "e": 6.51
+    },
+    {
+     "w": "tool",
+     "s": 6.51,
+     "e": 6.83
+    },
+    {
+     "w": "with",
+     "s": 6.83,
+     "e": 7.15
+    },
+    {
+     "w": "a",
+     "s": 7.15,
+     "e": 7.46
+    },
+    {
+     "w": "cloth.",
+     "s": 7.46,
+     "e": 7.78
+    },
+    {
+     "w": "Clean",
+     "s": 7.78,
+     "e": 8.1
+    },
+    {
+     "w": "the",
+     "s": 8.1,
+     "e": 8.42
+    },
+    {
+     "w": "chips",
+     "s": 8.42,
+     "e": 8.74
+    },
+    {
+     "w": "from",
+     "s": 8.74,
+     "e": 9.05
+    },
+    {
+     "w": "the",
+     "s": 9.05,
+     "e": 9.37
+    },
+    {
+     "w": "collet",
+     "s": 9.37,
+     "e": 9.69
+    },
+    {
+     "w": "and",
+     "s": 9.69,
+     "e": 10.01
+    },
+    {
+     "w": "its",
+     "s": 10.01,
+     "e": 10.32
+    },
+    {
+     "w": "seat.",
+     "s": 10.32,
+     "e": 10.64
+    }
+   ],
+   "frames": 396
+  },
+  {
+   "type": "step",
+   "id": 4,
+   "headline": "Insert the new tool into the collet",
+   "caution": "Keep the cutting flutes out of the collet",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "The shank diameter must match the collet size",
+     "source": "kural"
+    },
+    {
+     "text": "The shank goes in far enough; the cutting flutes stay outside the collet",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Tool diameter matches the collet",
+    "Flutes outside the collet"
+   ],
+   "if_wrong": "If the tool won't go in, the diameter is different; use the correct collet.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio_en/step_04.wav",
+   "words": [
+    {
+     "w": "The",
+     "s": 0.16,
+     "e": 0.47
+    },
+    {
+     "w": "shank",
+     "s": 0.47,
+     "e": 0.78
+    },
+    {
+     "w": "diameter",
+     "s": 0.78,
+     "e": 1.08
+    },
+    {
+     "w": "of",
+     "s": 1.08,
+     "e": 1.39
+    },
+    {
+     "w": "the",
+     "s": 1.39,
+     "e": 1.7
+    },
+    {
+     "w": "new",
+     "s": 1.7,
+     "e": 2.01
+    },
+    {
+     "w": "tool",
+     "s": 2.01,
+     "e": 2.32
+    },
+    {
+     "w": "must",
+     "s": 2.32,
+     "e": 2.63
+    },
+    {
+     "w": "match",
+     "s": 2.63,
+     "e": 2.93
+    },
+    {
+     "w": "the",
+     "s": 2.93,
+     "e": 3.24
+    },
+    {
+     "w": "collet.",
+     "s": 3.24,
+     "e": 3.55
+    },
+    {
+     "w": "Push",
+     "s": 3.55,
+     "e": 3.86
+    },
+    {
+     "w": "the",
+     "s": 3.86,
+     "e": 4.17
+    },
+    {
+     "w": "shank",
+     "s": 4.17,
+     "e": 4.47
+    },
+    {
+     "w": "far",
+     "s": 4.47,
+     "e": 4.78
+    },
+    {
+     "w": "enough",
+     "s": 4.78,
+     "e": 5.09
+    },
+    {
+     "w": "into",
+     "s": 5.09,
+     "e": 5.4
+    },
+    {
+     "w": "the",
+     "s": 5.4,
+     "e": 5.71
+    },
+    {
+     "w": "collet,",
+     "s": 5.71,
+     "e": 6.01
+    },
+    {
+     "w": "but",
+     "s": 6.01,
+     "e": 6.32
+    },
+    {
+     "w": "don't",
+     "s": 6.32,
+     "e": 6.63
+    },
+    {
+     "w": "let",
+     "s": 6.63,
+     "e": 6.94
+    },
+    {
+     "w": "the",
+     "s": 6.94,
+     "e": 7.25
+    },
+    {
+     "w": "cutting",
+     "s": 7.25,
+     "e": 7.56
+    },
+    {
+     "w": "flutes",
+     "s": 7.56,
+     "e": 7.86
+    },
+    {
+     "w": "go",
+     "s": 7.86,
+     "e": 8.17
+    },
+    {
+     "w": "inside.",
+     "s": 8.17,
+     "e": 8.48
+    }
+   ],
+   "frames": 333
+  },
+  {
+   "type": "step",
+   "id": 5,
+   "headline": "Fit the nut, tighten it clockwise",
+   "caution": "Don't overtighten; never leave wrenches inside",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Tighten the nut by hand, then clockwise with the wrench; overtightening damages the collet",
+     "source": "kural"
+    },
+    {
+     "text": "Wrenches are never left inside the machine",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Tool doesn't move when pulled",
+    "Wrenches removed from the machine"
+   ],
+   "if_wrong": "If the tool wobbles, the collet is seated wrong; remove it and refit.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio_en/step_05.wav",
+   "words": [
+    {
+     "w": "Thread",
+     "s": 0.24,
+     "e": 0.68
+    },
+    {
+     "w": "the",
+     "s": 0.68,
+     "e": 1.12
+    },
+    {
+     "w": "nut",
+     "s": 1.12,
+     "e": 1.55
+    },
+    {
+     "w": "on",
+     "s": 1.55,
+     "e": 1.99
+    },
+    {
+     "w": "by",
+     "s": 1.99,
+     "e": 2.43
+    },
+    {
+     "w": "hand",
+     "s": 2.43,
+     "e": 2.87
+    },
+    {
+     "w": "first.",
+     "s": 2.87,
+     "e": 3.3
+    },
+    {
+     "w": "Then",
+     "s": 3.3,
+     "e": 3.74
+    },
+    {
+     "w": "hold",
+     "s": 3.74,
+     "e": 4.18
+    },
+    {
+     "w": "the",
+     "s": 4.18,
+     "e": 4.62
+    },
+    {
+     "w": "spindle",
+     "s": 4.62,
+     "e": 5.05
+    },
+    {
+     "w": "and",
+     "s": 5.05,
+     "e": 5.49
+    },
+    {
+     "w": "tighten",
+     "s": 5.49,
+     "e": 5.93
+    },
+    {
+     "w": "the",
+     "s": 5.93,
+     "e": 6.37
+    },
+    {
+     "w": "nut",
+     "s": 6.37,
+     "e": 6.8
+    },
+    {
+     "w": "clockwise.",
+     "s": 6.8,
+     "e": 7.24
+    },
+    {
+     "w": "Don't",
+     "s": 7.24,
+     "e": 7.68
+    },
+    {
+     "w": "overtighten,",
+     "s": 7.68,
+     "e": 8.32
+    },
+    {
+     "w": "or",
+     "s": 8.32,
+     "e": 8.67
+    },
+    {
+     "w": "the",
+     "s": 8.67,
+     "e": 9.02
+    },
+    {
+     "w": "collet",
+     "s": 9.02,
+     "e": 9.37
+    },
+    {
+     "w": "gets",
+     "s": 9.37,
+     "e": 9.72
+    },
+    {
+     "w": "damaged.",
+     "s": 9.72,
+     "e": 10.07
+    },
+    {
+     "w": "Never",
+     "s": 10.07,
+     "e": 10.41
+    },
+    {
+     "w": "leave",
+     "s": 10.41,
+     "e": 10.76
+    },
+    {
+     "w": "wrenches",
+     "s": 10.76,
+     "e": 11.11
+    },
+    {
+     "w": "inside",
+     "s": 11.11,
+     "e": 11.46
+    },
+    {
+     "w": "the",
+     "s": 11.46,
+     "e": 11.81
+    },
+    {
+     "w": "machine.",
+     "s": 11.81,
+     "e": 12.16
+    }
+   ],
+   "frames": 443
+  },
+  {
+   "type": "step",
+   "id": 6,
+   "headline": "Measure the tool length",
+   "caution": "An unmeasured tool can crash into the table",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Changing the tool changes the tool length; no work starts before measuring",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Tool length measured and recorded",
+    "Door closed"
+   ],
+   "if_wrong": "If the probe stops before the tool touches it, repeat the measurement and tell your supervisor.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio_en/step_06.wav",
+   "words": [
+    {
+     "w": "When",
+     "s": 0.24,
+     "e": 0.57
+    },
+    {
+     "w": "you",
+     "s": 0.57,
+     "e": 0.9
+    },
+    {
+     "w": "change",
+     "s": 0.9,
+     "e": 1.22
+    },
+    {
+     "w": "the",
+     "s": 1.22,
+     "e": 1.55
+    },
+    {
+     "w": "tool,",
+     "s": 1.55,
+     "e": 1.88
+    },
+    {
+     "w": "the",
+     "s": 1.88,
+     "e": 2.21
+    },
+    {
+     "w": "tool",
+     "s": 2.21,
+     "e": 2.53
+    },
+    {
+     "w": "length",
+     "s": 2.53,
+     "e": 2.86
+    },
+    {
+     "w": "changes",
+     "s": 2.86,
+     "e": 3.19
+    },
+    {
+     "w": "too.",
+     "s": 3.19,
+     "e": 3.52
+    },
+    {
+     "w": "Close",
+     "s": 3.52,
+     "e": 3.84
+    },
+    {
+     "w": "the",
+     "s": 3.84,
+     "e": 4.17
+    },
+    {
+     "w": "door",
+     "s": 4.17,
+     "e": 4.5
+    },
+    {
+     "w": "and",
+     "s": 4.5,
+     "e": 4.83
+    },
+    {
+     "w": "measure",
+     "s": 4.83,
+     "e": 5.15
+    },
+    {
+     "w": "the",
+     "s": 5.15,
+     "e": 5.48
+    },
+    {
+     "w": "tool",
+     "s": 5.48,
+     "e": 5.81
+    },
+    {
+     "w": "length.",
+     "s": 5.81,
+     "e": 6.14
+    },
+    {
+     "w": "If",
+     "s": 6.14,
+     "e": 6.46
+    },
+    {
+     "w": "you",
+     "s": 6.46,
+     "e": 6.79
+    },
+    {
+     "w": "run",
+     "s": 6.79,
+     "e": 7.12
+    },
+    {
+     "w": "the",
+     "s": 7.12,
+     "e": 7.45
+    },
+    {
+     "w": "machine",
+     "s": 7.45,
+     "e": 7.77
+    },
+    {
+     "w": "without",
+     "s": 7.77,
+     "e": 8.1
+    },
+    {
+     "w": "measuring,",
+     "s": 8.1,
+     "e": 8.43
+    },
+    {
+     "w": "the",
+     "s": 8.43,
+     "e": 8.76
+    },
+    {
+     "w": "tool",
+     "s": 8.76,
+     "e": 9.08
+    },
+    {
+     "w": "can",
+     "s": 9.08,
+     "e": 9.41
+    },
+    {
+     "w": "crash",
+     "s": 9.41,
+     "e": 9.74
+    },
+    {
+     "w": "into",
+     "s": 9.74,
+     "e": 10.07
+    },
+    {
+     "w": "the",
+     "s": 10.07,
+     "e": 10.39
+    },
+    {
+     "w": "table.",
+     "s": 10.39,
+     "e": 10.72
+    }
+   ],
+   "frames": 399
+  },
+  {
+   "type": "summary",
+   "steps": [
+    "Stop the spindle, lower your face shield",
+    "Loosen the nut with two wrenches",
+    "Remove the old tool, clean the collet",
+    "Insert the new tool into the collet",
+    "Fit the nut, tighten it clockwise",
+    "Measure the tool length"
+   ],
+   "audio": "cnc/audio_en/outro.wav",
+   "words": [
+    {
+     "w": "The",
+     "s": 0.08,
+     "e": 0.47
+    },
+    {
+     "w": "tool",
+     "s": 0.47,
+     "e": 0.86
+    },
+    {
+     "w": "is",
+     "s": 0.86,
+     "e": 1.24
+    },
+    {
+     "w": "mounted",
+     "s": 1.24,
+     "e": 1.63
+    },
+    {
+     "w": "and",
+     "s": 1.63,
+     "e": 2.02
+    },
+    {
+     "w": "measured.",
+     "s": 2.02,
+     "e": 2.41
+    },
+    {
+     "w": "If",
+     "s": 2.41,
+     "e": 2.8
+    },
+    {
+     "w": "you're",
+     "s": 2.8,
+     "e": 3.18
+    },
+    {
+     "w": "unsure",
+     "s": 3.18,
+     "e": 3.57
+    },
+    {
+     "w": "about",
+     "s": 3.57,
+     "e": 3.96
+    },
+    {
+     "w": "any",
+     "s": 3.96,
+     "e": 4.35
+    },
+    {
+     "w": "step,",
+     "s": 4.35,
+     "e": 4.74
+    },
+    {
+     "w": "don't",
+     "s": 4.74,
+     "e": 5.12
+    },
+    {
+     "w": "start",
+     "s": 5.12,
+     "e": 5.51
+    },
+    {
+     "w": "the",
+     "s": 5.51,
+     "e": 5.9
+    },
+    {
+     "w": "machine.",
+     "s": 5.9,
+     "e": 6.29
+    },
+    {
+     "w": "Ask",
+     "s": 6.29,
+     "e": 6.68
+    },
+    {
+     "w": "the",
+     "s": 6.68,
+     "e": 7.06
+    },
+    {
+     "w": "responsible",
+     "s": 7.06,
+     "e": 7.45
+    },
+    {
+     "w": "engineer.",
+     "s": 7.45,
+     "e": 7.84
+    }
+   ],
+   "frames": 312
+  }
+ ],
+ "total_frames": 3257
+}

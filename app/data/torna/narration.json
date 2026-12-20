@@ -1,0 +1,1469 @@
+{
+ "status": "taslak",
+ "approved_by": null,
+ "lang": "tr",
+ "voice": {
+  "voice_name": "Charon",
+  "language_code": "tr-TR",
+  "prompt": "Deneyimli, sakin ve sıcak bir usta gibi; yeni başlayan birine yanında durup anlatıyormuş gibi, orta hızda konuş."
+ },
+ "review_flags": [],
+ "segments": [
+  {
+   "key": "intro",
+   "speech": "Tornaya parça bağlamayı adım adım göstereceğiz.",
+   "duration": 3.36,
+   "cost": 0.0018,
+   "heard": [
+    {
+     "w": "Tornaya",
+     "s": 0.16,
+     "e": 0.8
+    },
+    {
+     "w": "parça",
+     "s": 0.8,
+     "e": 1.2
+    },
+    {
+     "w": "bağlamayı",
+     "s": 1.2,
+     "e": 1.92
+    },
+    {
+     "w": "adım",
+     "s": 1.92,
+     "e": 2.32
+    },
+    {
+     "w": "adım",
+     "s": 2.32,
+     "e": 2.64
+    },
+    {
+     "w": "göstereceğiz.",
+     "s": 2.64,
+     "e": 3.2
+    }
+   ],
+   "words": [
+    {
+     "w": "Tornaya",
+     "s": 0.16,
+     "e": 0.67
+    },
+    {
+     "w": "parça",
+     "s": 0.67,
+     "e": 1.17
+    },
+    {
+     "w": "bağlamayı",
+     "s": 1.17,
+     "e": 1.68
+    },
+    {
+     "w": "adım",
+     "s": 1.68,
+     "e": 2.19
+    },
+    {
+     "w": "adım",
+     "s": 2.19,
+     "e": 2.69
+    },
+    {
+     "w": "göstereceğiz.",
+     "s": 2.69,
+     "e": 3.2
+    }
+   ]
+  },
+  {
+   "key": "step_01",
+   "id": 1,
+   "headline": "Koruma kapağını kaldırın",
+   "caution": "Mil dönerken kapağı açmayın",
+   "caution_level": "safety",
+   "speech": "Önce tezgâhın kapalı olduğundan emin olun ve mandrenin koruma kapağını kaldırın.",
+   "duration": 5.92,
+   "cost": 0.0031,
+   "heard": [
+    {
+     "w": "Önce",
+     "s": 0.32,
+     "e": 0.88
+    },
+    {
+     "w": "tezgahın",
+     "s": 0.88,
+     "e": 1.52
+    },
+    {
+     "w": "kapalı",
+     "s": 1.52,
+     "e": 1.92
+    },
+    {
+     "w": "olduğundan",
+     "s": 1.92,
+     "e": 2.4
+    },
+    {
+     "w": "emin",
+     "s": 2.4,
+     "e": 2.8
+    },
+    {
+     "w": "olun",
+     "s": 2.8,
+     "e": 3.2
+    },
+    {
+     "w": "ve",
+     "s": 3.2,
+     "e": 3.52
+    },
+    {
+     "w": "mandrenin",
+     "s": 3.52,
+     "e": 4.24
+    },
+    {
+     "w": "koruma",
+     "s": 4.24,
+     "e": 4.64
+    },
+    {
+     "w": "kapağını",
+     "s": 4.64,
+     "e": 5.12
+    },
+    {
+     "w": "kaldırın.",
+     "s": 5.12,
+     "e": 5.68
+    }
+   ],
+   "words": [
+    {
+     "w": "Önce",
+     "s": 0.32,
+     "e": 0.88
+    },
+    {
+     "w": "tezgâhın",
+     "s": 0.88,
+     "e": 1.52
+    },
+    {
+     "w": "kapalı",
+     "s": 1.52,
+     "e": 1.98
+    },
+    {
+     "w": "olduğundan",
+     "s": 1.98,
+     "e": 2.44
+    },
+    {
+     "w": "emin",
+     "s": 2.44,
+     "e": 2.91
+    },
+    {
+     "w": "olun",
+     "s": 2.91,
+     "e": 3.37
+    },
+    {
+     "w": "ve",
+     "s": 3.37,
+     "e": 3.83
+    },
+    {
+     "w": "mandrenin",
+     "s": 3.83,
+     "e": 4.29
+    },
+    {
+     "w": "koruma",
+     "s": 4.29,
+     "e": 4.76
+    },
+    {
+     "w": "kapağını",
+     "s": 4.76,
+     "e": 5.22
+    },
+    {
+     "w": "kaldırın.",
+     "s": 5.22,
+     "e": 5.68
+    }
+   ]
+  },
+  {
+   "key": "step_02",
+   "id": 2,
+   "headline": "Bıçağı mandrenden uzaklaştırın",
+   "caution": null,
+   "caution_level": null,
+   "speech": "Arabanın el çarkını çevirerek bıçağı mandrenden uzaklaştırın.",
+   "duration": 4.48,
+   "cost": 0.0024,
+   "heard": [
+    {
+     "w": "Arabanın",
+     "s": 0.24,
+     "e": 0.8
+    },
+    {
+     "w": "el",
+     "s": 0.8,
+     "e": 1.04
+    },
+    {
+     "w": "çarkını",
+     "s": 1.04,
+     "e": 1.6
+    },
+    {
+     "w": "çevirerek",
+     "s": 1.6,
+     "e": 2.16
+    },
+    {
+     "w": "bıçağı",
+     "s": 2.16,
+     "e": 2.72
+    },
+    {
+     "w": "mandrenden",
+     "s": 2.72,
+     "e": 3.52
+    },
+    {
+     "w": "uzaklaştırın.",
+     "s": 3.52,
+     "e": 4.32
+    }
+   ],
+   "words": [
+    {
+     "w": "Arabanın",
+     "s": 0.24,
+     "e": 0.82
+    },
+    {
+     "w": "el",
+     "s": 0.82,
+     "e": 1.41
+    },
+    {
+     "w": "çarkını",
+     "s": 1.41,
+     "e": 1.99
+    },
+    {
+     "w": "çevirerek",
+     "s": 1.99,
+     "e": 2.57
+    },
+    {
+     "w": "bıçağı",
+     "s": 2.57,
+     "e": 3.15
+    },
+    {
+     "w": "mandrenden",
+     "s": 3.15,
+     "e": 3.74
+    },
+    {
+     "w": "uzaklaştırın.",
+     "s": 3.74,
+     "e": 4.32
+    }
+   ]
+  },
+  {
+   "key": "step_03",
+   "id": 3,
+   "headline": "Mandreni kontrol edin",
+   "caution": "Ayaklarda talaş kalmasın",
+   "caution_level": "critical",
+   "speech": "Mandreni ve ayakları kontrol edin. Talaş varsa fırçayla temizleyin.",
+   "duration": 4.84,
+   "cost": 0.0026,
+   "heard": [
+    {
+     "w": "Mandreni",
+     "s": 0.24,
+     "e": 0.88
+    },
+    {
+     "w": "ve",
+     "s": 0.88,
+     "e": 1.04
+    },
+    {
+     "w": "ayakları",
+     "s": 1.04,
+     "e": 1.44
+    },
+    {
+     "w": "kontrol",
+     "s": 1.44,
+     "e": 1.92
+    },
+    {
+     "w": "edin.",
+     "s": 1.92,
+     "e": 2.48
+    },
+    {
+     "w": "Talaş",
+     "s": 2.48,
+     "e": 2.96
+    },
+    {
+     "w": "varsa",
+     "s": 2.96,
+     "e": 3.52
+    },
+    {
+     "w": "fırçayla",
+     "s": 3.52,
+     "e": 4.08
+    },
+    {
+     "w": "temizleyin.",
+     "s": 4.08,
+     "e": 4.64
+    }
+   ],
+   "words": [
+    {
+     "w": "Mandreni",
+     "s": 0.24,
+     "e": 0.73
+    },
+    {
+     "w": "ve",
+     "s": 0.73,
+     "e": 1.22
+    },
+    {
+     "w": "ayakları",
+     "s": 1.22,
+     "e": 1.71
+    },
+    {
+     "w": "kontrol",
+     "s": 1.71,
+     "e": 2.2
+    },
+    {
+     "w": "edin.",
+     "s": 2.2,
+     "e": 2.68
+    },
+    {
+     "w": "Talaş",
+     "s": 2.68,
+     "e": 3.17
+    },
+    {
+     "w": "varsa",
+     "s": 3.17,
+     "e": 3.66
+    },
+    {
+     "w": "fırçayla",
+     "s": 3.66,
+     "e": 4.15
+    },
+    {
+     "w": "temizleyin.",
+     "s": 4.15,
+     "e": 4.64
+    }
+   ]
+  },
+  {
+   "key": "step_04",
+   "id": 4,
+   "headline": "Anahtarla ayakları açın",
+   "caution": "Anahtar pinyona tam otursun",
+   "caution_level": "critical",
+   "speech": "Mandren anahtarını pinyona tam oturtun. Anahtarı çevirerek ayakları parçanın çapından biraz geniş açın.",
+   "duration": 7.72,
+   "cost": 0.0041,
+   "heard": [
+    {
+     "w": "Mandren",
+     "s": 0.24,
+     "e": 0.8
+    },
+    {
+     "w": "anahtarını",
+     "s": 0.8,
+     "e": 1.52
+    },
+    {
+     "w": "pinyona",
+     "s": 1.52,
+     "e": 2.16
+    },
+    {
+     "w": "tam",
+     "s": 2.16,
+     "e": 2.4
+    },
+    {
+     "w": "oturtun.",
+     "s": 2.4,
+     "e": 3.2
+    },
+    {
+     "w": "Anahtarı",
+     "s": 3.44,
+     "e": 4
+    },
+    {
+     "w": "çevirerek",
+     "s": 4,
+     "e": 4.8
+    },
+    {
+     "w": "ayakları",
+     "s": 4.8,
+     "e": 5.28
+    },
+    {
+     "w": "parçanın",
+     "s": 5.28,
+     "e": 5.84
+    },
+    {
+     "w": "çapından",
+     "s": 5.84,
+     "e": 6.48
+    },
+    {
+     "w": "biraz",
+     "s": 6.48,
+     "e": 6.88
+    },
+    {
+     "w": "geniş",
+     "s": 6.88,
+     "e": 7.28
+    },
+    {
+     "w": "açın.",
+     "s": 7.28,
+     "e": 7.6
+    }
+   ],
+   "words": [
+    {
+     "w": "Mandren",
+     "s": 0.24,
+     "e": 0.81
+    },
+    {
+     "w": "anahtarını",
+     "s": 0.81,
+     "e": 1.37
+    },
+    {
+     "w": "pinyona",
+     "s": 1.37,
+     "e": 1.94
+    },
+    {
+     "w": "tam",
+     "s": 1.94,
+     "e": 2.5
+    },
+    {
+     "w": "oturtun.",
+     "s": 2.5,
+     "e": 3.07
+    },
+    {
+     "w": "Anahtarı",
+     "s": 3.07,
+     "e": 3.64
+    },
+    {
+     "w": "çevirerek",
+     "s": 3.64,
+     "e": 4.2
+    },
+    {
+     "w": "ayakları",
+     "s": 4.2,
+     "e": 4.77
+    },
+    {
+     "w": "parçanın",
+     "s": 4.77,
+     "e": 5.34
+    },
+    {
+     "w": "çapından",
+     "s": 5.34,
+     "e": 5.9
+    },
+    {
+     "w": "biraz",
+     "s": 5.9,
+     "e": 6.47
+    },
+    {
+     "w": "geniş",
+     "s": 6.47,
+     "e": 7.03
+    },
+    {
+     "w": "açın.",
+     "s": 7.03,
+     "e": 7.6
+    }
+   ]
+  },
+  {
+   "key": "step_05",
+   "id": 5,
+   "headline": "Parçayı ayakların arasına oturtun",
+   "caution": "Taşan boyu kısa tutun",
+   "caution_level": "critical",
+   "speech": "Parçayı ayakların arasına olabildiğince derin oturtun. Mandrenden dışarıda kalan boy ne kadar kısa olursa, parça o kadar sağlam tutulur.",
+   "duration": 9.24,
+   "cost": 0.0049,
+   "heard": [
+    {
+     "w": "Parçayı",
+     "s": 0.16,
+     "e": 0.72
+    },
+    {
+     "w": "ayakların",
+     "s": 0.72,
+     "e": 1.44
+    },
+    {
+     "w": "arasına",
+     "s": 1.44,
+     "e": 1.84
+    },
+    {
+     "w": "olabildiğince",
+     "s": 1.84,
+     "e": 2.56
+    },
+    {
+     "w": "derin",
+     "s": 2.56,
+     "e": 3.04
+    },
+    {
+     "w": "oturtun.",
+     "s": 3.04,
+     "e": 3.84
+    },
+    {
+     "w": "Mandrenden",
+     "s": 3.92,
+     "e": 4.64
+    },
+    {
+     "w": "dışarıda",
+     "s": 4.64,
+     "e": 5.12
+    },
+    {
+     "w": "kalan",
+     "s": 5.12,
+     "e": 5.36
+    },
+    {
+     "w": "boy",
+     "s": 5.36,
+     "e": 5.68
+    },
+    {
+     "w": "ne",
+     "s": 5.68,
+     "e": 6
+    },
+    {
+     "w": "kadar",
+     "s": 6,
+     "e": 6.16
+    },
+    {
+     "w": "kısa",
+     "s": 6.16,
+     "e": 6.56
+    },
+    {
+     "w": "olursa",
+     "s": 6.56,
+     "e": 7.12
+    },
+    {
+     "w": "parça",
+     "s": 7.12,
+     "e": 7.68
+    },
+    {
+     "w": "o",
+     "s": 7.68,
+     "e": 8
+    },
+    {
+     "w": "kadar",
+     "s": 8,
+     "e": 8.16
+    },
+    {
+     "w": "sağlam",
+     "s": 8.16,
+     "e": 8.56
+    },
+    {
+     "w": "tutulur.",
+     "s": 8.56,
+     "e": 8.96
+    }
+   ],
+   "words": [
+    {
+     "w": "Parçayı",
+     "s": 0.16,
+     "e": 0.62
+    },
+    {
+     "w": "ayakların",
+     "s": 0.62,
+     "e": 1.09
+    },
+    {
+     "w": "arasına",
+     "s": 1.09,
+     "e": 1.55
+    },
+    {
+     "w": "olabildiğince",
+     "s": 1.55,
+     "e": 2.01
+    },
+    {
+     "w": "derin",
+     "s": 2.01,
+     "e": 2.48
+    },
+    {
+     "w": "oturtun.",
+     "s": 2.48,
+     "e": 2.94
+    },
+    {
+     "w": "Mandrenden",
+     "s": 2.94,
+     "e": 3.4
+    },
+    {
+     "w": "dışarıda",
+     "s": 3.4,
+     "e": 3.87
+    },
+    {
+     "w": "kalan",
+     "s": 3.87,
+     "e": 4.33
+    },
+    {
+     "w": "boy",
+     "s": 4.33,
+     "e": 4.79
+    },
+    {
+     "w": "ne",
+     "s": 4.79,
+     "e": 5.25
+    },
+    {
+     "w": "kadar",
+     "s": 5.25,
+     "e": 5.72
+    },
+    {
+     "w": "kısa",
+     "s": 5.72,
+     "e": 6.18
+    },
+    {
+     "w": "olursa,",
+     "s": 6.18,
+     "e": 6.64
+    },
+    {
+     "w": "parça",
+     "s": 6.64,
+     "e": 7.11
+    },
+    {
+     "w": "o",
+     "s": 7.11,
+     "e": 7.57
+    },
+    {
+     "w": "kadar",
+     "s": 7.57,
+     "e": 8.03
+    },
+    {
+     "w": "sağlam",
+     "s": 8.03,
+     "e": 8.5
+    },
+    {
+     "w": "tutulur.",
+     "s": 8.5,
+     "e": 8.96
+    }
+   ]
+  },
+  {
+   "key": "step_06",
+   "id": 6,
+   "headline": "Ayakları sıkın",
+   "caution": "Üç pinyondan da sıkın",
+   "caution_level": "critical",
+   "speech": "Anahtarı ters yöne çevirerek ayakları sıkın. Sonra mandreni çevirin ve öbür pinyonlardan da sıkın; böylece parça her yerden eşit tutulur.",
+   "duration": 10.48,
+   "cost": 0.0055,
+   "heard": [
+    {
+     "w": "Anahtarı",
+     "s": 0.16,
+     "e": 0.8
+    },
+    {
+     "w": "ters",
+     "s": 0.8,
+     "e": 1.2
+    },
+    {
+     "w": "yöne",
+     "s": 1.2,
+     "e": 1.52
+    },
+    {
+     "w": "çevirerek",
+     "s": 1.52,
+     "e": 1.92
+    },
+    {
+     "w": "ayakları",
+     "s": 1.92,
+     "e": 2.48
+    },
+    {
+     "w": "sıkın,",
+     "s": 2.48,
+     "e": 3.12
+    },
+    {
+     "w": "sonra",
+     "s": 3.36,
+     "e": 4.16
+    },
+    {
+     "w": "mandreni",
+     "s": 4.16,
+     "e": 4.8
+    },
+    {
+     "w": "çevirin",
+     "s": 4.8,
+     "e": 5.44
+    },
+    {
+     "w": "ve",
+     "s": 5.44,
+     "e": 5.76
+    },
+    {
+     "w": "öbür",
+     "s": 5.76,
+     "e": 6.08
+    },
+    {
+     "w": "pinyonlardan",
+     "s": 6.08,
+     "e": 6.8
+    },
+    {
+     "w": "da",
+     "s": 6.8,
+     "e": 7.04
+    },
+    {
+     "w": "sıkın,",
+     "s": 7.04,
+     "e": 7.68
+    },
+    {
+     "w": "böylece",
+     "s": 7.76,
+     "e": 8.16
+    },
+    {
+     "w": "parça",
+     "s": 8.16,
+     "e": 8.64
+    },
+    {
+     "w": "her",
+     "s": 8.64,
+     "e": 8.96
+    },
+    {
+     "w": "yerden",
+     "s": 8.96,
+     "e": 9.36
+    },
+    {
+     "w": "eşit",
+     "s": 9.36,
+     "e": 9.76
+    },
+    {
+     "w": "tutulur.",
+     "s": 9.76,
+     "e": 10.16
+    }
+   ],
+   "words": [
+    {
+     "w": "Anahtarı",
+     "s": 0.16,
+     "e": 0.66
+    },
+    {
+     "w": "ters",
+     "s": 0.66,
+     "e": 1.16
+    },
+    {
+     "w": "yöne",
+     "s": 1.16,
+     "e": 1.66
+    },
+    {
+     "w": "çevirerek",
+     "s": 1.66,
+     "e": 2.16
+    },
+    {
+     "w": "ayakları",
+     "s": 2.16,
+     "e": 2.66
+    },
+    {
+     "w": "sıkın.",
+     "s": 2.66,
+     "e": 3.16
+    },
+    {
+     "w": "Sonra",
+     "s": 3.16,
+     "e": 3.66
+    },
+    {
+     "w": "mandreni",
+     "s": 3.66,
+     "e": 4.16
+    },
+    {
+     "w": "çevirin",
+     "s": 4.16,
+     "e": 4.66
+    },
+    {
+     "w": "ve",
+     "s": 4.66,
+     "e": 5.16
+    },
+    {
+     "w": "öbür",
+     "s": 5.16,
+     "e": 5.66
+    },
+    {
+     "w": "pinyonlardan",
+     "s": 5.66,
+     "e": 6.16
+    },
+    {
+     "w": "da",
+     "s": 6.16,
+     "e": 6.66
+    },
+    {
+     "w": "sıkın;",
+     "s": 6.66,
+     "e": 7.16
+    },
+    {
+     "w": "böylece",
+     "s": 7.16,
+     "e": 7.66
+    },
+    {
+     "w": "parça",
+     "s": 7.66,
+     "e": 8.16
+    },
+    {
+     "w": "her",
+     "s": 8.16,
+     "e": 8.66
+    },
+    {
+     "w": "yerden",
+     "s": 8.66,
+     "e": 9.16
+    },
+    {
+     "w": "eşit",
+     "s": 9.16,
+     "e": 9.66
+    },
+    {
+     "w": "tutulur.",
+     "s": 9.66,
+     "e": 10.16
+    }
+   ]
+  },
+  {
+   "key": "step_07",
+   "id": 7,
+   "headline": "Mandren anahtarını çıkarın",
+   "caution": "Anahtarı asla mandrende bırakmayın",
+   "caution_level": "safety",
+   "speech": "Şimdi en önemli kural: mandren anahtarını hemen çıkarın. Anahtar mandrende kalırsa, tezgâh çalıştığı anda fırlar.",
+   "duration": 8.48,
+   "cost": 0.0045,
+   "heard": [
+    {
+     "w": "Şimdi",
+     "s": 0.32,
+     "e": 0.8
+    },
+    {
+     "w": "en",
+     "s": 0.8,
+     "e": 1.12
+    },
+    {
+     "w": "önemli",
+     "s": 1.12,
+     "e": 1.52
+    },
+    {
+     "w": "kural.",
+     "s": 1.52,
+     "e": 2.16
+    },
+    {
+     "w": "Mandren",
+     "s": 2.4,
+     "e": 2.96
+    },
+    {
+     "w": "anahtarını",
+     "s": 2.96,
+     "e": 3.6
+    },
+    {
+     "w": "hemen",
+     "s": 3.6,
+     "e": 3.92
+    },
+    {
+     "w": "çıkarın.",
+     "s": 3.92,
+     "e": 4.72
+    },
+    {
+     "w": "Anahtar",
+     "s": 4.8,
+     "e": 5.2
+    },
+    {
+     "w": "mandrende",
+     "s": 5.2,
+     "e": 5.84
+    },
+    {
+     "w": "kalırsa",
+     "s": 5.84,
+     "e": 6.56
+    },
+    {
+     "w": "tezgah",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "çalıştığı",
+     "s": 6.96,
+     "e": 7.44
+    },
+    {
+     "w": "anda",
+     "s": 7.44,
+     "e": 7.84
+    },
+    {
+     "w": "fırlar.",
+     "s": 7.84,
+     "e": 8.32
+    }
+   ],
+   "words": [
+    {
+     "w": "Şimdi",
+     "s": 0.32,
+     "e": 0.89
+    },
+    {
+     "w": "en",
+     "s": 0.89,
+     "e": 1.45
+    },
+    {
+     "w": "önemli",
+     "s": 1.45,
+     "e": 2.02
+    },
+    {
+     "w": "kural:",
+     "s": 2.02,
+     "e": 2.59
+    },
+    {
+     "w": "mandren",
+     "s": 2.59,
+     "e": 3.16
+    },
+    {
+     "w": "anahtarını",
+     "s": 3.16,
+     "e": 3.72
+    },
+    {
+     "w": "hemen",
+     "s": 3.72,
+     "e": 4.29
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.29,
+     "e": 4.86
+    },
+    {
+     "w": "Anahtar",
+     "s": 4.86,
+     "e": 5.43
+    },
+    {
+     "w": "mandrende",
+     "s": 5.43,
+     "e": 5.99
+    },
+    {
+     "w": "kalırsa,",
+     "s": 5.99,
+     "e": 6.56
+    },
+    {
+     "w": "tezgâh",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "çalıştığı",
+     "s": 6.96,
+     "e": 7.41
+    },
+    {
+     "w": "anda",
+     "s": 7.41,
+     "e": 7.87
+    },
+    {
+     "w": "fırlar.",
+     "s": 7.87,
+     "e": 8.32
+    }
+   ]
+  },
+  {
+   "key": "step_08",
+   "id": 8,
+   "headline": "Mandreni elle bir tur çevirin",
+   "caution": "Parça yalpalamamalı, bıçağa değmemeli",
+   "caution_level": "critical",
+   "speech": "Mandreni elle bir tur çevirin. Parça yalpalamadan dönmeli ve bıçağa değmemeli.",
+   "duration": 5.88,
+   "cost": 0.0031,
+   "heard": [
+    {
+     "w": "Mandreni",
+     "s": 0.24,
+     "e": 0.96
+    },
+    {
+     "w": "elle",
+     "s": 0.96,
+     "e": 1.36
+    },
+    {
+     "w": "bir",
+     "s": 1.36,
+     "e": 1.52
+    },
+    {
+     "w": "tur",
+     "s": 1.52,
+     "e": 1.76
+    },
+    {
+     "w": "çevirin",
+     "s": 1.76,
+     "e": 2.32
+    },
+    {
+     "w": "parça",
+     "s": 2.32,
+     "e": 2.96
+    },
+    {
+     "w": "yalpalamadan",
+     "s": 2.96,
+     "e": 3.76
+    },
+    {
+     "w": "dönmeli",
+     "s": 3.76,
+     "e": 4.32
+    },
+    {
+     "w": "ve",
+     "s": 4.32,
+     "e": 4.64
+    },
+    {
+     "w": "bıçağa",
+     "s": 4.64,
+     "e": 5.12
+    },
+    {
+     "w": "değmemeli.",
+     "s": 5.12,
+     "e": 5.76
+    }
+   ],
+   "words": [
+    {
+     "w": "Mandreni",
+     "s": 0.24,
+     "e": 0.74
+    },
+    {
+     "w": "elle",
+     "s": 0.74,
+     "e": 1.24
+    },
+    {
+     "w": "bir",
+     "s": 1.24,
+     "e": 1.75
+    },
+    {
+     "w": "tur",
+     "s": 1.75,
+     "e": 2.25
+    },
+    {
+     "w": "çevirin.",
+     "s": 2.25,
+     "e": 2.75
+    },
+    {
+     "w": "Parça",
+     "s": 2.75,
+     "e": 3.25
+    },
+    {
+     "w": "yalpalamadan",
+     "s": 3.25,
+     "e": 3.75
+    },
+    {
+     "w": "dönmeli",
+     "s": 3.75,
+     "e": 4.25
+    },
+    {
+     "w": "ve",
+     "s": 4.25,
+     "e": 4.76
+    },
+    {
+     "w": "bıçağa",
+     "s": 4.76,
+     "e": 5.26
+    },
+    {
+     "w": "değmemeli.",
+     "s": 5.26,
+     "e": 5.76
+    }
+   ]
+  },
+  {
+   "key": "step_09",
+   "id": 9,
+   "headline": "Koruma kapağını indirin",
+   "caution": "Kapak kapanmadan çalıştırmayın",
+   "caution_level": "safety",
+   "speech": "Son olarak koruma kapağını indirin. Kapak kapanmadan tezgâhı çalıştırmayın.",
+   "duration": 5.24,
+   "cost": 0.0028,
+   "heard": [
+    {
+     "w": "Son",
+     "s": 0.16,
+     "e": 0.48
+    },
+    {
+     "w": "olarak",
+     "s": 0.48,
+     "e": 0.88
+    },
+    {
+     "w": "koruma",
+     "s": 0.88,
+     "e": 1.44
+    },
+    {
+     "w": "kapağını",
+     "s": 1.44,
+     "e": 1.92
+    },
+    {
+     "w": "indirin.",
+     "s": 1.92,
+     "e": 2.64
+    },
+    {
+     "w": "Kapak",
+     "s": 2.72,
+     "e": 3.04
+    },
+    {
+     "w": "kapanmadan",
+     "s": 3.04,
+     "e": 3.76
+    },
+    {
+     "w": "tezgahı",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "çalıştırmayın.",
+     "s": 4.4,
+     "e": 5.12
+    }
+   ],
+   "words": [
+    {
+     "w": "Son",
+     "s": 0.16,
+     "e": 0.67
+    },
+    {
+     "w": "olarak",
+     "s": 0.67,
+     "e": 1.19
+    },
+    {
+     "w": "koruma",
+     "s": 1.19,
+     "e": 1.7
+    },
+    {
+     "w": "kapağını",
+     "s": 1.7,
+     "e": 2.22
+    },
+    {
+     "w": "indirin.",
+     "s": 2.22,
+     "e": 2.73
+    },
+    {
+     "w": "Kapak",
+     "s": 2.73,
+     "e": 3.25
+    },
+    {
+     "w": "kapanmadan",
+     "s": 3.25,
+     "e": 3.76
+    },
+    {
+     "w": "tezgâhı",
+     "s": 3.76,
+     "e": 4.4
+    },
+    {
+     "w": "çalıştırmayın.",
+     "s": 4.4,
+     "e": 5.12
+    }
+   ]
+  },
+  {
+   "key": "outro",
+   "speech": "Parça bağlandı. Bir adımda emin olamazsanız tezgâhı çalıştırmayın, sorumlu mühendise sorun.",
+   "duration": 6.44,
+   "cost": 0.0034,
+   "heard": [
+    {
+     "w": "Parça",
+     "s": 0.32,
+     "e": 0.72
+    },
+    {
+     "w": "bağlandı.",
+     "s": 0.72,
+     "e": 1.68
+    },
+    {
+     "w": "Bir",
+     "s": 1.84,
+     "e": 2.16
+    },
+    {
+     "w": "adımda",
+     "s": 2.16,
+     "e": 2.56
+    },
+    {
+     "w": "emin",
+     "s": 2.56,
+     "e": 2.8
+    },
+    {
+     "w": "olamazsanız",
+     "s": 2.8,
+     "e": 3.44
+    },
+    {
+     "w": "tezgahı",
+     "s": 3.44,
+     "e": 4.08
+    },
+    {
+     "w": "çalıştırmayın,",
+     "s": 4.08,
+     "e": 4.96
+    },
+    {
+     "w": "sorumlu",
+     "s": 4.96,
+     "e": 5.44
+    },
+    {
+     "w": "mühendise",
+     "s": 5.44,
+     "e": 5.92
+    },
+    {
+     "w": "sorun.",
+     "s": 5.92,
+     "e": 6.24
+    }
+   ],
+   "words": [
+    {
+     "w": "Parça",
+     "s": 0.32,
+     "e": 0.84
+    },
+    {
+     "w": "bağlandı.",
+     "s": 0.84,
+     "e": 1.36
+    },
+    {
+     "w": "Bir",
+     "s": 1.36,
+     "e": 1.88
+    },
+    {
+     "w": "adımda",
+     "s": 1.88,
+     "e": 2.4
+    },
+    {
+     "w": "emin",
+     "s": 2.4,
+     "e": 2.92
+    },
+    {
+     "w": "olamazsanız",
+     "s": 2.92,
+     "e": 3.44
+    },
+    {
+     "w": "tezgâhı",
+     "s": 3.44,
+     "e": 4.08
+    },
+    {
+     "w": "çalıştırmayın,",
+     "s": 4.08,
+     "e": 4.62
+    },
+    {
+     "w": "sorumlu",
+     "s": 4.62,
+     "e": 5.16
+    },
+    {
+     "w": "mühendise",
+     "s": 5.16,
+     "e": 5.7
+    },
+    {
+     "w": "sorun.",
+     "s": 5.7,
+     "e": 6.24
+    }
+   ]
+  }
+ ]
+}

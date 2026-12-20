@@ -1,0 +1,953 @@
+{
+ "model": "cnc",
+ "lang": "tr",
+ "fps": 30,
+ "lead": 0.5,
+ "task": "CNC tezgâhına uç bağlama",
+ "machine": "CNC freze tezgâhı",
+ "approved_by": null,
+ "scenes": [
+  {
+   "type": "clip",
+   "clip": "cnc/video_720p.mp4",
+   "clip_end": 12.115188,
+   "dark_from": 9.4,
+   "words": [
+    {
+     "w": "Merhaba",
+     "s": 0.08,
+     "e": 0.48
+    },
+    {
+     "w": "arkadaşlar.",
+     "s": 0.48,
+     "e": 1.28
+    },
+    {
+     "w": "Bugün",
+     "s": 1.36,
+     "e": 1.84
+    },
+    {
+     "w": "fabrikamıza",
+     "s": 1.84,
+     "e": 2.56
+    },
+    {
+     "w": "yeni",
+     "s": 2.56,
+     "e": 2.72
+    },
+    {
+     "w": "katılan",
+     "s": 2.72,
+     "e": 2.96
+    },
+    {
+     "w": "eğitimlerinde",
+     "s": 2.96,
+     "e": 4.0
+    },
+    {
+     "w": "CNC",
+     "s": 4.08,
+     "e": 4.56
+    },
+    {
+     "w": "tezgahımıza",
+     "s": 4.56,
+     "e": 5.12
+    },
+    {
+     "w": "uç",
+     "s": 5.12,
+     "e": 5.28
+    },
+    {
+     "w": "bağlamayı",
+     "s": 5.28,
+     "e": 5.68
+    },
+    {
+     "w": "göstereceğiz.",
+     "s": 5.68,
+     "e": 6.16
+    }
+   ],
+   "audio": null,
+   "frames": 363
+  },
+  {
+   "type": "title",
+   "task": "CNC tezgâhına uç bağlama",
+   "machine": "CNC freze tezgâhı",
+   "count": 6,
+   "audio": "cnc/audio/intro.wav",
+   "words": [
+    {
+     "w": "Ustamızın",
+     "s": 0.08,
+     "e": 0.63
+    },
+    {
+     "w": "videosunda",
+     "s": 0.63,
+     "e": 1.18
+    },
+    {
+     "w": "başlığın",
+     "s": 1.18,
+     "e": 1.73
+    },
+    {
+     "w": "altı",
+     "s": 1.73,
+     "e": 2.27
+    },
+    {
+     "w": "karanlık",
+     "s": 2.27,
+     "e": 2.82
+    },
+    {
+     "w": "kalıyor.",
+     "s": 2.82,
+     "e": 3.37
+    },
+    {
+     "w": "Uç",
+     "s": 3.37,
+     "e": 3.92
+    },
+    {
+     "w": "bağlamayı",
+     "s": 3.92,
+     "e": 4.47
+    },
+    {
+     "w": "bu",
+     "s": 4.47,
+     "e": 5.02
+    },
+    {
+     "w": "yüzden",
+     "s": 5.02,
+     "e": 5.57
+    },
+    {
+     "w": "animasyonla,",
+     "s": 5.57,
+     "e": 6.11
+    },
+    {
+     "w": "adım",
+     "s": 6.11,
+     "e": 6.66
+    },
+    {
+     "w": "adım",
+     "s": 6.66,
+     "e": 7.21
+    },
+    {
+     "w": "göstereceğiz.",
+     "s": 7.21,
+     "e": 7.76
+    }
+   ],
+   "frames": 310
+  },
+  {
+   "type": "step",
+   "id": 1,
+   "headline": "Mili durdurun, siperliği indirin",
+   "caution": "Mil dönerken başlığa el uzatmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Usta yüz siperliğini indiriyor",
+     "source": "goruntu",
+     "t": "00:07"
+    },
+    {
+     "text": "Mil tamamen durmadan ve tezgâh bekleme konumuna alınmadan başlığa el uzatılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Mil tamamen durdu",
+    "Siperlik yüzde"
+   ],
+   "if_wrong": "Mil hâlâ dönüyorsa başlığa yaklaşmayın, acil durdurma butonuna basın.",
+   "clip": "cnc/video_720p.mp4",
+   "clip_start": 6,
+   "clip_end": 9,
+   "audio": "cnc/audio/step_01.wav",
+   "words": [
+    {
+     "w": "Uca",
+     "s": 0.16,
+     "e": 0.65
+    },
+    {
+     "w": "dokunmadan",
+     "s": 0.65,
+     "e": 1.15
+    },
+    {
+     "w": "önce",
+     "s": 1.15,
+     "e": 1.63
+    },
+    {
+     "w": "iş",
+     "s": 1.63,
+     "e": 2.13
+    },
+    {
+     "w": "milinin",
+     "s": 2.13,
+     "e": 2.62
+    },
+    {
+     "w": "tamamen",
+     "s": 2.62,
+     "e": 3.12
+    },
+    {
+     "w": "durduğundan",
+     "s": 3.12,
+     "e": 3.6
+    },
+    {
+     "w": "emin",
+     "s": 3.6,
+     "e": 4.1
+    },
+    {
+     "w": "olun.",
+     "s": 4.1,
+     "e": 4.59
+    },
+    {
+     "w": "Tezgâhı",
+     "s": 4.75,
+     "e": 5.38
+    },
+    {
+     "w": "bekleme",
+     "s": 5.38,
+     "e": 5.8
+    },
+    {
+     "w": "konumuna",
+     "s": 5.8,
+     "e": 6.22
+    },
+    {
+     "w": "alın",
+     "s": 6.22,
+     "e": 6.64
+    },
+    {
+     "w": "ve",
+     "s": 6.64,
+     "e": 7.05
+    },
+    {
+     "w": "yüz",
+     "s": 7.05,
+     "e": 7.47
+    },
+    {
+     "w": "siperliğinizi",
+     "s": 7.47,
+     "e": 7.89
+    },
+    {
+     "w": "indirin.",
+     "s": 7.89,
+     "e": 8.31
+    }
+   ],
+   "frames": 323
+  },
+  {
+   "type": "step",
+   "id": 2,
+   "headline": "Somunu iki anahtarla gevşetin",
+   "caution": "Mili tutmadan somunu çevirmeyin",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Usta anahtarla başlığın altına uzanıyor (görüntü karanlık)",
+     "source": "goruntu",
+     "t": "00:10"
+    },
+    {
+     "text": "Bir anahtar mili sabit tutar, diğeri pens somununu saat yönünün tersine çevirir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Somun elle dönüyor"
+   ],
+   "if_wrong": "Somun dönmüyorsa anahtara uzatma takmayın, sorumluya sorun.",
+   "clip": "cnc/video_720p.mp4",
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio/step_02.wav",
+   "words": [
+    {
+     "w": "Başlığın",
+     "s": 0.24,
+     "e": 0.76
+    },
+    {
+     "w": "altında",
+     "s": 0.76,
+     "e": 1.29
+    },
+    {
+     "w": "iki",
+     "s": 1.29,
+     "e": 1.83
+    },
+    {
+     "w": "anahtar",
+     "s": 1.83,
+     "e": 2.35
+    },
+    {
+     "w": "kullanılır.",
+     "s": 2.35,
+     "e": 2.88
+    },
+    {
+     "w": "Biriyle",
+     "s": 2.88,
+     "e": 3.4
+    },
+    {
+     "w": "mili",
+     "s": 3.4,
+     "e": 3.93
+    },
+    {
+     "w": "sabit",
+     "s": 3.93,
+     "e": 4.46
+    },
+    {
+     "w": "tutun.",
+     "s": 4.46,
+     "e": 4.99
+    },
+    {
+     "w": "Diğeriyle",
+     "s": 4.99,
+     "e": 5.52
+    },
+    {
+     "w": "pens",
+     "s": 5.52,
+     "e": 6.05
+    },
+    {
+     "w": "somununu",
+     "s": 6.05,
+     "e": 6.57
+    },
+    {
+     "w": "saat",
+     "s": 6.57,
+     "e": 7.1
+    },
+    {
+     "w": "yönünün",
+     "s": 7.1,
+     "e": 7.62
+    },
+    {
+     "w": "tersine",
+     "s": 7.62,
+     "e": 8.16
+    },
+    {
+     "w": "çevirerek",
+     "s": 8.16,
+     "e": 8.69
+    },
+    {
+     "w": "gevşetin.",
+     "s": 8.69,
+     "e": 9.21
+    }
+   ],
+   "frames": 351
+  },
+  {
+   "type": "step",
+   "id": 3,
+   "headline": "Eski ucu çıkarın, pensi temizleyin",
+   "caution": "Ucu kesici kısmından çıplak elle tutmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Somun elle sökülür, eski uç aşağı çekilir; kesici kısım bezle tutulur",
+     "source": "kural"
+    },
+    {
+     "text": "Pens ve konik yuva talaştan temizlenir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Eski uç çıktı",
+    "Pens temiz"
+   ],
+   "if_wrong": "Uç pensten çıkmıyorsa somunu bir tur daha gevşetin; zorlamayın.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio/step_03.wav",
+   "words": [
+    {
+     "w": "Somunu",
+     "s": 0.16,
+     "e": 0.68
+    },
+    {
+     "w": "elle",
+     "s": 0.68,
+     "e": 1.18
+    },
+    {
+     "w": "sökün",
+     "s": 1.18,
+     "e": 1.7
+    },
+    {
+     "w": "ve",
+     "s": 1.7,
+     "e": 2.21
+    },
+    {
+     "w": "eski",
+     "s": 2.21,
+     "e": 2.73
+    },
+    {
+     "w": "ucu",
+     "s": 2.73,
+     "e": 3.24
+    },
+    {
+     "w": "aşağı",
+     "s": 3.24,
+     "e": 3.75
+    },
+    {
+     "w": "doğru",
+     "s": 3.75,
+     "e": 4.27
+    },
+    {
+     "w": "çekin.",
+     "s": 4.27,
+     "e": 4.78
+    },
+    {
+     "w": "Kesici",
+     "s": 4.78,
+     "e": 5.29
+    },
+    {
+     "w": "ağızlar",
+     "s": 5.29,
+     "e": 5.81
+    },
+    {
+     "w": "keskindir,",
+     "s": 5.81,
+     "e": 6.32
+    },
+    {
+     "w": "ucu",
+     "s": 6.32,
+     "e": 6.84
+    },
+    {
+     "w": "bezle",
+     "s": 6.84,
+     "e": 7.34
+    },
+    {
+     "w": "tutun.",
+     "s": 7.34,
+     "e": 7.86
+    },
+    {
+     "w": "Pensi",
+     "s": 7.86,
+     "e": 8.38
+    },
+    {
+     "w": "ve",
+     "s": 8.38,
+     "e": 8.89
+    },
+    {
+     "w": "yuvayı",
+     "s": 8.89,
+     "e": 9.4
+    },
+    {
+     "w": "talaştan",
+     "s": 9.4,
+     "e": 9.91
+    },
+    {
+     "w": "temizleyin.",
+     "s": 9.91,
+     "e": 10.43
+    }
+   ],
+   "frames": 388
+  },
+  {
+   "type": "step",
+   "id": 4,
+   "headline": "Yeni ucu penseye yerleştirin",
+   "caution": "Kesici ağız pensin içine girmesin",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Ucun sap çapı pens ölçüsüyle aynı olmalı",
+     "source": "kural"
+    },
+    {
+     "text": "Sap pense yeterince girer, kesici ağız pensin içinde kalmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Uç çapı pensle aynı",
+    "Kesici ağız pensin dışında"
+   ],
+   "if_wrong": "Uç pense girmiyorsa çap farklıdır; doğru pensi kullanın.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio/step_04.wav",
+   "words": [
+    {
+     "w": "Yeni",
+     "s": 0.32,
+     "e": 0.76
+    },
+    {
+     "w": "ucun",
+     "s": 0.76,
+     "e": 1.2
+    },
+    {
+     "w": "sap",
+     "s": 1.2,
+     "e": 1.64
+    },
+    {
+     "w": "çapı",
+     "s": 1.64,
+     "e": 2.08
+    },
+    {
+     "w": "pensle",
+     "s": 2.08,
+     "e": 2.52
+    },
+    {
+     "w": "aynı",
+     "s": 2.52,
+     "e": 2.96
+    },
+    {
+     "w": "olmalı.",
+     "s": 2.96,
+     "e": 3.4
+    },
+    {
+     "w": "Sapı",
+     "s": 3.4,
+     "e": 3.84
+    },
+    {
+     "w": "pensin",
+     "s": 3.84,
+     "e": 4.28
+    },
+    {
+     "w": "içine",
+     "s": 4.28,
+     "e": 4.72
+    },
+    {
+     "w": "yeterince",
+     "s": 4.72,
+     "e": 5.16
+    },
+    {
+     "w": "sokun,",
+     "s": 5.16,
+     "e": 5.6
+    },
+    {
+     "w": "ama",
+     "s": 5.6,
+     "e": 6.04
+    },
+    {
+     "w": "kesici",
+     "s": 6.04,
+     "e": 6.48
+    },
+    {
+     "w": "ağız",
+     "s": 6.48,
+     "e": 6.92
+    },
+    {
+     "w": "pensin",
+     "s": 6.92,
+     "e": 7.36
+    },
+    {
+     "w": "içine",
+     "s": 7.36,
+     "e": 7.8
+    },
+    {
+     "w": "girmesin.",
+     "s": 7.8,
+     "e": 8.24
+    }
+   ],
+   "frames": 322
+  },
+  {
+   "type": "step",
+   "id": 5,
+   "headline": "Somunu takıp saat yönünde sıkın",
+   "caution": "Aşırı sıkmayın, anahtarları içeride bırakmayın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Somun önce elle, sonra anahtarla saat yönünde sıkılır; aşırı sıkmak pensi bozar",
+     "source": "kural"
+    },
+    {
+     "text": "Anahtarlar tezgâhın içinde bırakılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Uç elle çekince oynamıyor",
+    "Anahtarlar tezgâhtan alındı"
+   ],
+   "if_wrong": "Uç yalpalıyorsa pens yanlış oturmuştur; söküp yeniden takın.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio/step_05.wav",
+   "words": [
+    {
+     "w": "Somunu",
+     "s": 0.16,
+     "e": 0.67
+    },
+    {
+     "w": "önce",
+     "s": 0.67,
+     "e": 1.17
+    },
+    {
+     "w": "elle",
+     "s": 1.17,
+     "e": 1.67
+    },
+    {
+     "w": "takın.",
+     "s": 1.67,
+     "e": 2.18
+    },
+    {
+     "w": "Sonra",
+     "s": 2.18,
+     "e": 2.7
+    },
+    {
+     "w": "mili",
+     "s": 2.7,
+     "e": 3.2
+    },
+    {
+     "w": "tutup",
+     "s": 3.2,
+     "e": 3.71
+    },
+    {
+     "w": "somunu",
+     "s": 3.71,
+     "e": 4.21
+    },
+    {
+     "w": "saat",
+     "s": 4.21,
+     "e": 4.71
+    },
+    {
+     "w": "yönünde",
+     "s": 4.71,
+     "e": 5.23
+    },
+    {
+     "w": "sıkın.",
+     "s": 5.23,
+     "e": 5.74
+    },
+    {
+     "w": "Aşırı",
+     "s": 5.74,
+     "e": 6.24
+    },
+    {
+     "w": "sıkmayın,",
+     "s": 6.24,
+     "e": 6.75
+    },
+    {
+     "w": "pens",
+     "s": 6.75,
+     "e": 7.25
+    },
+    {
+     "w": "bozulur.",
+     "s": 7.25,
+     "e": 7.76
+    },
+    {
+     "w": "Anahtarları",
+     "s": 7.76,
+     "e": 8.27
+    },
+    {
+     "w": "tezgâhın",
+     "s": 8.27,
+     "e": 8.82
+    },
+    {
+     "w": "içinde",
+     "s": 8.82,
+     "e": 9.21
+    },
+    {
+     "w": "bırakmayın.",
+     "s": 9.21,
+     "e": 9.6
+    }
+   ],
+   "frames": 363
+  },
+  {
+   "type": "step",
+   "id": 6,
+   "headline": "Takım boyunu ölçtürün",
+   "caution": "Ölçülmeyen uç tablaya çarpabilir",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Uç değişince takım boyu değişir; ölçülmeden işe başlanmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Takım boyu ölçüldü",
+    "Kapı kapalı"
+   ],
+   "if_wrong": "Ölçüm uç değmeden durursa ölçümü tekrarlayın, sorumluya bildirin.",
+   "clip": null,
+   "clip_start": 9,
+   "clip_end": 12,
+   "audio": "cnc/audio/step_06.wav",
+   "words": [
+    {
+     "w": "Uç",
+     "s": 0.08,
+     "e": 0.61
+    },
+    {
+     "w": "değişince",
+     "s": 0.61,
+     "e": 1.13
+    },
+    {
+     "w": "takım",
+     "s": 1.13,
+     "e": 1.66
+    },
+    {
+     "w": "boyu",
+     "s": 1.66,
+     "e": 2.19
+    },
+    {
+     "w": "da",
+     "s": 2.19,
+     "e": 2.72
+    },
+    {
+     "w": "değişir.",
+     "s": 2.72,
+     "e": 3.24
+    },
+    {
+     "w": "Kapıyı",
+     "s": 3.24,
+     "e": 3.77
+    },
+    {
+     "w": "kapatın",
+     "s": 3.77,
+     "e": 4.3
+    },
+    {
+     "w": "ve",
+     "s": 4.3,
+     "e": 4.82
+    },
+    {
+     "w": "takım",
+     "s": 4.82,
+     "e": 5.35
+    },
+    {
+     "w": "boyunu",
+     "s": 5.35,
+     "e": 5.88
+    },
+    {
+     "w": "ölçtürün.",
+     "s": 5.88,
+     "e": 6.4
+    },
+    {
+     "w": "Ölçmeden",
+     "s": 6.4,
+     "e": 6.93
+    },
+    {
+     "w": "çalıştırırsanız",
+     "s": 6.93,
+     "e": 7.46
+    },
+    {
+     "w": "uç",
+     "s": 7.46,
+     "e": 7.99
+    },
+    {
+     "w": "tablaya",
+     "s": 7.99,
+     "e": 8.51
+    },
+    {
+     "w": "çarpabilir.",
+     "s": 8.51,
+     "e": 9.04
+    }
+   ],
+   "frames": 347
+  },
+  {
+   "type": "summary",
+   "steps": [
+    "Mili durdurun, siperliği indirin",
+    "Somunu iki anahtarla gevşetin",
+    "Eski ucu çıkarın, pensi temizleyin",
+    "Yeni ucu penseye yerleştirin",
+    "Somunu takıp saat yönünde sıkın",
+    "Takım boyunu ölçtürün"
+   ],
+   "audio": "cnc/audio/outro.wav",
+   "words": [
+    {
+     "w": "Uç",
+     "s": 0.16,
+     "e": 0.65
+    },
+    {
+     "w": "bağlandı",
+     "s": 0.65,
+     "e": 1.15
+    },
+    {
+     "w": "ve",
+     "s": 1.15,
+     "e": 1.65
+    },
+    {
+     "w": "ölçüldü.",
+     "s": 1.65,
+     "e": 2.14
+    },
+    {
+     "w": "Bir",
+     "s": 2.14,
+     "e": 2.64
+    },
+    {
+     "w": "adımda",
+     "s": 2.64,
+     "e": 3.13
+    },
+    {
+     "w": "emin",
+     "s": 3.13,
+     "e": 3.63
+    },
+    {
+     "w": "olamazsanız",
+     "s": 3.63,
+     "e": 4.12
+    },
+    {
+     "w": "tezgâhı",
+     "s": 4.12,
+     "e": 4.68
+    },
+    {
+     "w": "çalıştırmayın,",
+     "s": 4.68,
+     "e": 5.23
+    },
+    {
+     "w": "sorumlu",
+     "s": 5.23,
+     "e": 5.79
+    },
+    {
+     "w": "mühendise",
+     "s": 5.79,
+     "e": 6.34
+    },
+    {
+     "w": "sorun.",
+     "s": 6.34,
+     "e": 6.9
+    }
+   ],
+   "frames": 280
+  }
+ ],
+ "total_frames": 3047
+}

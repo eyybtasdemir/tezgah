@@ -1,0 +1,140 @@
+{
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "words": [
+       {
+        "end": 0.48,
+        "word": "merhaba",
+        "start": 0.08,
+        "confidence": 0.9790039,
+        "punctuated_word": "Merhaba"
+       },
+       {
+        "end": 1.28,
+        "word": "arkadaşlar",
+        "start": 0.48,
+        "confidence": 0.99194336,
+        "punctuated_word": "arkadaşlar."
+       },
+       {
+        "end": 1.8399999,
+        "word": "bugün",
+        "start": 1.36,
+        "confidence": 1,
+        "punctuated_word": "Bugün"
+       },
+       {
+        "end": 2.56,
+        "word": "fabrikamıza",
+        "start": 1.8399999,
+        "confidence": 1,
+        "punctuated_word": "fabrikamıza"
+       },
+       {
+        "end": 2.72,
+        "word": "yeni",
+        "start": 2.56,
+        "confidence": 1,
+        "punctuated_word": "yeni"
+       },
+       {
+        "end": 2.96,
+        "word": "katılan",
+        "start": 2.72,
+        "confidence": 1,
+        "punctuated_word": "katılan"
+       },
+       {
+        "end": 3.9999998,
+        "word": "eğitimlerinde",
+        "start": 2.96,
+        "confidence": 1,
+        "punctuated_word": "eğitimlerinde"
+       },
+       {
+        "end": 4.56,
+        "word": "cnc",
+        "start": 4.08,
+        "confidence": 0.9947917,
+        "punctuated_word": "CNC"
+       },
+       {
+        "end": 5.12,
+        "word": "tezgahımıza",
+        "start": 4.56,
+        "confidence": 0.99902344,
+        "punctuated_word": "tezgahımıza"
+       },
+       {
+        "end": 5.2799997,
+        "word": "uç",
+        "start": 5.12,
+        "confidence": 0.99902344,
+        "punctuated_word": "uç"
+       },
+       {
+        "end": 5.68,
+        "word": "bağlamayı",
+        "start": 5.2799997,
+        "confidence": 0.984375,
+        "punctuated_word": "bağlamayı"
+       },
+       {
+        "end": 6.16,
+        "word": "göstereceğiz",
+        "start": 5.68,
+        "confidence": 1,
+        "punctuated_word": "göstereceğiz."
+       }
+      ],
+      "confidence": 1,
+      "paragraphs": {
+       "paragraphs": [
+        {
+         "end": 6.16,
+         "start": 0.08,
+         "num_words": 12,
+         "sentences": [
+          {
+           "end": 1.28,
+           "text": "Merhaba arkadaşlar.",
+           "start": 0.08
+          },
+          {
+           "end": 6.16,
+           "text": "Bugün fabrikamıza yeni katılan eğitimlerinde CNC tezgahımıza uç bağlamayı göstereceğiz.",
+           "start": 1.36
+          }
+         ]
+        }
+       ],
+       "transcript": "\nMerhaba arkadaşlar. Bugün fabrikamıza yeni katılan eğitimlerinde CNC tezgahımıza uç bağlamayı göstereceğiz."
+      },
+      "transcript": "Merhaba arkadaşlar. Bugün fabrikamıza yeni katılan eğitimlerinde CNC tezgahımıza uç bağlamayı göstereceğiz."
+     }
+    ]
+   }
+  ]
+ },
+ "metadata": {
+  "models": [
+   "d9e51496-466e-4378-9c88-83ea6c4463cc"
+  ],
+  "sha256": "a858f31e07586d584f3594ead3b857d309a981477261dcc44767ab6cf2f8e7bb",
+  "created": "2026-12-20T09:42:40.584Z",
+  "channels": 1,
+  "duration": 12.115188,
+  "model_info": {
+   "d9e51496-466e-4378-9c88-83ea6c4463cc": {
+    "arch": "nova-3",
+    "name": "general-nova-3",
+    "version": "2026-12-02.28922"
+   }
+  },
+  "request_id": "01a292d4-f630-7637-bf15-6aa2b7ca6590",
+  "transaction_key": "deprecated"
+ }
+}

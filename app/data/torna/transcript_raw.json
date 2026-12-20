@@ -1,0 +1,230 @@
+{
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "words": [
+       {
+        "end": 1.76,
+        "word": "hazır",
+        "start": 1.4399999,
+        "confidence": 0.5209961,
+        "punctuated_word": "Hazır"
+       },
+       {
+        "end": 2.24,
+        "word": "olduğunda",
+        "start": 1.76,
+        "confidence": 0.99609375,
+        "punctuated_word": "olduğunda"
+       },
+       {
+        "end": 3.04,
+        "word": "konuşabilirsin",
+        "start": 2.24,
+        "confidence": 0.9954427,
+        "punctuated_word": "konuşabilirsin."
+       },
+       {
+        "end": 3.6,
+        "word": "merhaba",
+        "start": 3.04,
+        "confidence": 0.90478516,
+        "punctuated_word": "Merhaba"
+       },
+       {
+        "end": 4.4,
+        "word": "arkadaşlar",
+        "start": 3.6799998,
+        "confidence": 0.741333,
+        "punctuated_word": "arkadaşlar."
+       },
+       {
+        "end": 4.7999997,
+        "word": "bugün",
+        "start": 4.4,
+        "confidence": 0.99902344,
+        "punctuated_word": "Bugün"
+       },
+       {
+        "end": 5.44,
+        "word": "universal",
+        "start": 4.7999997,
+        "confidence": 0.98551434,
+        "punctuated_word": "Universal"
+       },
+       {
+        "end": 6.3199997,
+        "word": "torna'ya",
+        "start": 5.44,
+        "confidence": 0.8359375,
+        "punctuated_word": "Torna'ya"
+       },
+       {
+        "end": 6.72,
+        "word": "parça",
+        "start": 6.3199997,
+        "confidence": 1,
+        "punctuated_word": "parça"
+       },
+       {
+        "end": 7.2,
+        "word": "bağlamayı",
+        "start": 6.72,
+        "confidence": 1,
+        "punctuated_word": "bağlamayı"
+       },
+       {
+        "end": 7.6,
+        "word": "göstereceğim",
+        "start": 7.2,
+        "confidence": 0.99853516,
+        "punctuated_word": "göstereceğim."
+       },
+       {
+        "end": 8.88225,
+        "word": "i̇lk",
+        "start": 8.56225,
+        "confidence": 0.9951172,
+        "punctuated_word": "İlk"
+       },
+       {
+        "end": 9.20225,
+        "word": "olarak",
+        "start": 8.88225,
+        "confidence": 1,
+        "punctuated_word": "olarak"
+       },
+       {
+        "end": 9.76225,
+        "word": "kapağımızı",
+        "start": 9.20225,
+        "confidence": 0.99902344,
+        "punctuated_word": "kapağımızı"
+       },
+       {
+        "end": 10.562249,
+        "word": "kaldırıyoruz",
+        "start": 9.76225,
+        "confidence": 0.9980469,
+        "punctuated_word": "kaldırıyoruz."
+       },
+       {
+        "end": 12.00225,
+        "word": "bıçağımızı",
+        "start": 11.362249,
+        "confidence": 0.9791667,
+        "punctuated_word": "Bıçağımızı"
+       },
+       {
+        "end": 13.12225,
+        "word": "uzaklaştırıyoruz",
+        "start": 12.00225,
+        "confidence": 1,
+        "punctuated_word": "uzaklaştırıyoruz."
+       },
+       {
+        "end": 15.762249,
+        "word": "sonrasında",
+        "start": 15.12225,
+        "confidence": 0.99902344,
+        "punctuated_word": "Sonrasında"
+       },
+       {
+        "end": 16.48225,
+        "word": "mandreni",
+        "start": 15.92225,
+        "confidence": 0.8203125,
+        "punctuated_word": "mandreni"
+       },
+       {
+        "end": 16.88225,
+        "word": "kontrol",
+        "start": 16.48225,
+        "confidence": 1,
+        "punctuated_word": "kontrol"
+       },
+       {
+        "end": 17.20225,
+        "word": "ediyoruz",
+        "start": 16.88225,
+        "confidence": 0.9980469,
+        "punctuated_word": "ediyoruz."
+       }
+      ],
+      "confidence": 0.9980469,
+      "paragraphs": {
+       "paragraphs": [
+        {
+         "end": 13.12225,
+         "start": 1.4399999,
+         "num_words": 17,
+         "sentences": [
+          {
+           "end": 3.04,
+           "text": "Hazır olduğunda konuşabilirsin.",
+           "start": 1.4399999
+          },
+          {
+           "end": 4.4,
+           "text": "Merhaba arkadaşlar.",
+           "start": 3.04
+          },
+          {
+           "end": 7.6,
+           "text": "Bugün Universal Torna'ya parça bağlamayı göstereceğim.",
+           "start": 4.4
+          },
+          {
+           "end": 10.562249,
+           "text": "İlk olarak kapağımızı kaldırıyoruz.",
+           "start": 8.56225
+          },
+          {
+           "end": 13.12225,
+           "text": "Bıçağımızı uzaklaştırıyoruz.",
+           "start": 11.362249
+          }
+         ]
+        },
+        {
+         "end": 17.20225,
+         "start": 15.12225,
+         "num_words": 4,
+         "sentences": [
+          {
+           "end": 17.20225,
+           "text": "Sonrasında mandreni kontrol ediyoruz.",
+           "start": 15.12225
+          }
+         ]
+        }
+       ],
+       "transcript": "\nHazır olduğunda konuşabilirsin. Merhaba arkadaşlar. Bugün Universal Torna'ya parça bağlamayı göstereceğim. İlk olarak kapağımızı kaldırıyoruz. Bıçağımızı uzaklaştırıyoruz.\n\nSonrasında mandreni kontrol ediyoruz."
+      },
+      "transcript": "Hazır olduğunda konuşabilirsin. Merhaba arkadaşlar. Bugün Universal Torna'ya parça bağlamayı göstereceğim. İlk olarak kapağımızı kaldırıyoruz. Bıçağımızı uzaklaştırıyoruz. Sonrasında mandreni kontrol ediyoruz."
+     }
+    ]
+   }
+  ]
+ },
+ "metadata": {
+  "models": [
+   "d9e51496-466e-4378-9c88-83ea6c4463cc"
+  ],
+  "sha256": "233b027d0db964edc4ba2239af0376ff076e412dc53e2c19b917516c2df79f39",
+  "created": "2026-12-20T11:29:27.147Z",
+  "channels": 1,
+  "duration": 19.707312,
+  "model_info": {
+   "d9e51496-466e-4378-9c88-83ea6c4463cc": {
+    "arch": "nova-3",
+    "name": "general-nova-3",
+    "version": "2026-12-02.28922"
+   }
+  },
+  "request_id": "01a29336-b7a3-73d6-9a80-f142cb6ef990",
+  "transaction_key": "deprecated"
+ }
+}

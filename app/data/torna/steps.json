@@ -1,0 +1,314 @@
+{
+ "machine": "Üniversal masa tornası",
+ "task": "Tornaya parça bağlama",
+ "language": "tr",
+ "source_video": "work_video/universal_torna.mp4",
+ "extraction": "Claude (Opus 5.5): kareler + Deepgram dökümü. Usta ilk üç adımı anlatıyor (usta/görüntü); video mandren kontrolünde bitiyor. Kalan adımlar genel üç ayaklı mandren prosedüründen yazıldı ve 'kural' etiketli; mühendis onayı gerekir.",
+ "status": "taslak",
+ "approved_by": null,
+ "clip_start": 2.8,
+ "clip_steps": [
+  1,
+  2,
+  3
+ ],
+ "steps": [
+  {
+   "id": 1,
+   "start": "00:08",
+   "end": "00:11",
+   "keyframe": "00:10",
+   "action": "Mandrenin koruma kapağını kaldır",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [
+    "Yüz siperliği"
+   ],
+   "critical_points": [],
+   "safety": [
+    "Tezgâh kapalıyken çalışılır"
+   ],
+   "claims": [
+    {
+     "text": "İlk olarak kapağımızı kaldırıyoruz",
+     "source": "usta",
+     "t": "00:09"
+    },
+    {
+     "text": "Usta mandrenin üstündeki koruma kapağını yukarı kaldırıyor",
+     "source": "goruntu",
+     "t": "00:10"
+    },
+    {
+     "text": "Tezgâh kapalı ve mil durmuş olmadan mandrene el sürülmez",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Kapak açık",
+    "Mil durmuş"
+   ],
+   "if_wrong": "Mil dönüyorsa kapağı açmayın; acil durdurmaya basın.",
+   "usta_notu": "İlk olarak kapağımızı kaldırıyoruz.",
+   "confidence": "high",
+   "reason": null,
+   "view": "match",
+   "clip_from": 8.4
+  },
+  {
+   "id": 2,
+   "start": "00:11",
+   "end": "00:15",
+   "keyframe": "00:12",
+   "action": "Arabayı el çarkıyla çevirip bıçağı mandrenden uzaklaştır",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Bıçak mandrenden uzakta"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Bıçağımızı uzaklaştırıyoruz",
+     "source": "usta",
+     "t": "00:11"
+    },
+    {
+     "text": "Usta arabanın el çarkını çevirip kalem tutucuyu puntaya doğru alıyor",
+     "source": "goruntu",
+     "t": "00:12"
+    }
+   ],
+   "done": [
+    "Bıçak mandrenden uzakta"
+   ],
+   "if_wrong": "Araba gitmiyorsa kilidini kontrol edin; zorlamayın.",
+   "usta_notu": "Bıçağımızı uzaklaştırıyoruz.",
+   "confidence": "high",
+   "reason": null,
+   "view": "match",
+   "clip_from": 11.2
+  },
+  {
+   "id": 3,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:17",
+   "action": "Mandreni kontrol et",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Ayaklarda ve yuvalarda talaş olmamalı"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Sonrasında mandreni kontrol ediyoruz",
+     "source": "usta",
+     "t": "00:15"
+    },
+    {
+     "text": "Usta mandreni eliyle tutup kontrol ediyor",
+     "source": "goruntu",
+     "t": "00:17"
+    },
+    {
+     "text": "Ayaklar ve yuvaları talaştan temizlenir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Mandren temiz"
+   ],
+   "if_wrong": "Ayaklarda talaş varsa fırçayla temizleyin; elle silmeyin.",
+   "usta_notu": "Sonrasında mandreni kontrol ediyoruz.",
+   "confidence": "high",
+   "reason": null,
+   "view": "match",
+   "clip_from": 15.0
+  },
+  {
+   "id": 4,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Mandren anahtarını pinyona tak, ayakları parça çapından biraz geniş aç",
+   "tools": [
+    "Mandren anahtarı"
+   ],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Anahtar pinyona tam oturmalı"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Mandren anahtarı pinyona tam oturtulur, ayaklar parça çapından biraz geniş açılır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Ayaklar parçadan geniş"
+   ],
+   "if_wrong": "Anahtar dönmüyorsa ayaklar sonuna gelmiştir; zorlamayın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "chuck"
+  },
+  {
+   "id": 5,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Parçayı ayakların arasına derin oturt, dışarıda kalan boyu kısa tut",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Dışarıda kalan boy kısa tutulur"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Parça ayaklara olabildiğince derin oturtulur; mandrenden taşan boy kısa tutulur",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça ayakların arasında",
+    "Taşan boy kısa"
+   ],
+   "if_wrong": "Uzun parçada ucu puntayla destekleyin; sorumluya sorun.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "chuck_side"
+  },
+  {
+   "id": 6,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Ayakları anahtarla sık, mandreni çevirip öbür pinyonlardan da sık",
+   "tools": [
+    "Mandren anahtarı"
+   ],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Üç pinyondan da sıkılır"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Anahtar ters yöne çevrilerek ayaklar sıkılır",
+     "source": "kural"
+    },
+    {
+     "text": "Mandren çevrilip öbür pinyonlardan da sıkılır; sıkma eşitlenir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça elle oynamıyor"
+   ],
+   "if_wrong": "Parça kayıyorsa ayakları açıp parçayı yeniden oturtun.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "chuck"
+  },
+  {
+   "id": 7,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Mandren anahtarını çıkar",
+   "tools": [
+    "Mandren anahtarı"
+   ],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [],
+   "safety": [
+    "Anahtar mandrende kalırsa çalışınca fırlar"
+   ],
+   "claims": [
+    {
+     "text": "Mandren anahtarı mandrende bırakılmaz; tezgâh çalışınca fırlar",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Anahtar mandrende değil"
+   ],
+   "if_wrong": "Anahtarı bıraktığınızı fark ederseniz tezgâhı çalıştırmayın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "chuck"
+  },
+  {
+   "id": 8,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Mandreni elle bir tur çevir, parçanın yalpalamadığını ve bıçağa değmediğini kontrol et",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Parça yalpalamamalı",
+    "Parça bıçağa değmemeli"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Mandren elle bir tur çevrilir; parça yalpalamamalı, bıçağa değmemeli",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça yalpalamıyor",
+    "Parça bıçağa değmiyor"
+   ],
+   "if_wrong": "Yalpa varsa parçayı söküp yeniden bağlayın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "chuck_wide"
+  },
+  {
+   "id": 9,
+   "start": "00:15",
+   "end": "00:19",
+   "keyframe": "00:18",
+   "action": "Koruma kapağını indir",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [],
+   "safety": [
+    "Kapak kapanmadan tezgâh çalıştırılmaz"
+   ],
+   "claims": [
+    {
+     "text": "Koruma kapağı kapatılmadan tezgâh çalıştırılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Kapak kapalı"
+   ],
+   "if_wrong": "Kapak kapanmıyorsa parça ya da anahtar engel oluyordur; kontrol edin.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosu mandren kontrolünde bitiyor; bu adım genel üç ayaklı mandren prosedüründen yazıldı, mühendis tezgâhın kılavuzuyla doğrulamalı.",
+   "view": "wide"
+  }
+ ]
+}

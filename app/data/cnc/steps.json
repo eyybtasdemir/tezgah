@@ -1,0 +1,231 @@
+{
+ "machine": "CNC freze tezgâhı",
+ "task": "CNC tezgâhına uç bağlama",
+ "language": "tr",
+ "source_video": "work_video/cnc tezgah video.mp4",
+ "extraction": "Claude (Opus 5.5): kareler + Deepgram dökümü. Usta yalnız girişte konuşuyor; başlık altı karanlık ve video kesik. Adımlar genel ER pens prosedüründen yazıldı ve 'kural' etiketli; mühendis onayı gerekir.",
+ "status": "taslak",
+ "approved_by": null,
+ "steps": [
+  {
+   "id": 1,
+   "start": "00:06",
+   "end": "00:09",
+   "keyframe": "00:07",
+   "action": "İş milini durdur, tezgâhı bekleme konumuna al, yüz siperliğini indir",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [
+    "Yüz siperliği"
+   ],
+   "critical_points": [],
+   "safety": [
+    "Mil dönerken başlığa el uzatılmaz"
+   ],
+   "claims": [
+    {
+     "text": "Usta yüz siperliğini indiriyor",
+     "source": "goruntu",
+     "t": "00:07"
+    },
+    {
+     "text": "Mil tamamen durmadan ve tezgâh bekleme konumuna alınmadan başlığa el uzatılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Mil tamamen durdu",
+    "Siperlik yüzde"
+   ],
+   "if_wrong": "Mil hâlâ dönüyorsa başlığa yaklaşmayın, acil durdurma butonuna basın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Tezgâhın bekleme/kilit konumu videoda görünmüyor; firmanın prosedürüyle doğrulanmalı.",
+   "view": "wide"
+  },
+  {
+   "id": 2,
+   "start": "00:09",
+   "end": "00:12",
+   "keyframe": "00:10",
+   "action": "Mil anahtarıyla mili tut, pens anahtarıyla somunu saat yönünün tersine çevirerek gevşet",
+   "tools": [
+    "Mil anahtarı",
+    "Pens somunu anahtarı"
+   ],
+   "unknown_tool": null,
+   "ppe": [
+    "Yüz siperliği"
+   ],
+   "critical_points": [
+    "Mili tutmadan somun çevrilmez"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Usta anahtarla başlığın altına uzanıyor (görüntü karanlık)",
+     "source": "goruntu",
+     "t": "00:10"
+    },
+    {
+     "text": "Bir anahtar mili sabit tutar, diğeri pens somununu saat yönünün tersine çevirir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Somun elle dönüyor"
+   ],
+   "if_wrong": "Somun dönmüyorsa anahtara uzatma takmayın, sorumluya sorun.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosunda bu kısım karanlık ve video kesiliyor; adım genel prosedürden yazıldı, mühendis makinenin kılavuzuyla doğrulamalı.",
+   "view": "under"
+  },
+  {
+   "id": 3,
+   "start": "00:09",
+   "end": "00:12",
+   "keyframe": "00:11",
+   "action": "Somunu elle sök, eski ucu çıkar, pensi ve yuvayı talaştan temizle",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [
+    "Yüz siperliği",
+    "Bez"
+   ],
+   "critical_points": [
+    "Pens ve yuva talaşsız olmalı"
+   ],
+   "safety": [
+    "Kesici ağızlar keskin; uç bezle tutulur"
+   ],
+   "claims": [
+    {
+     "text": "Somun elle sökülür, eski uç aşağı çekilir; kesici kısım bezle tutulur",
+     "source": "kural"
+    },
+    {
+     "text": "Pens ve konik yuva talaştan temizlenir",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Eski uç çıktı",
+    "Pens temiz"
+   ],
+   "if_wrong": "Uç pensten çıkmıyorsa somunu bir tur daha gevşetin; zorlamayın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosunda bu kısım karanlık ve video kesiliyor; adım genel prosedürden yazıldı, mühendis makinenin kılavuzuyla doğrulamalı.",
+   "view": "under"
+  },
+  {
+   "id": 4,
+   "start": "00:09",
+   "end": "00:12",
+   "keyframe": "00:11",
+   "action": "Yeni ucu, sap çapı pensle aynı olacak şekilde penseye yerleştir",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [
+    "Bez"
+   ],
+   "critical_points": [
+    "Sap çapı pens ölçüsüyle aynı olmalı",
+    "Kesici ağız pensin içine girmemeli"
+   ],
+   "safety": [],
+   "claims": [
+    {
+     "text": "Ucun sap çapı pens ölçüsüyle aynı olmalı",
+     "source": "kural"
+    },
+    {
+     "text": "Sap pense yeterince girer, kesici ağız pensin içinde kalmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Uç çapı pensle aynı",
+    "Kesici ağız pensin dışında"
+   ],
+   "if_wrong": "Uç pense girmiyorsa çap farklıdır; doğru pensi kullanın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosunda bu kısım karanlık ve video kesiliyor; adım genel prosedürden yazıldı, mühendis makinenin kılavuzuyla doğrulamalı.",
+   "view": "collet"
+  },
+  {
+   "id": 5,
+   "start": "00:09",
+   "end": "00:12",
+   "keyframe": "00:11",
+   "action": "Somunu elle tak, mili tutarak somunu saat yönünde sık",
+   "tools": [
+    "Mil anahtarı",
+    "Pens somunu anahtarı"
+   ],
+   "unknown_tool": null,
+   "ppe": [
+    "Yüz siperliği"
+   ],
+   "critical_points": [
+    "Somun aşırı sıkılmaz"
+   ],
+   "safety": [
+    "Anahtarlar tezgâhın içinde bırakılmaz"
+   ],
+   "claims": [
+    {
+     "text": "Somun önce elle, sonra anahtarla saat yönünde sıkılır; aşırı sıkmak pensi bozar",
+     "source": "kural"
+    },
+    {
+     "text": "Anahtarlar tezgâhın içinde bırakılmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Uç elle çekince oynamıyor",
+    "Anahtarlar tezgâhtan alındı"
+   ],
+   "if_wrong": "Uç yalpalıyorsa pens yanlış oturmuştur; söküp yeniden takın.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Ustanın videosunda bu kısım karanlık ve video kesiliyor; adım genel prosedürden yazıldı, mühendis makinenin kılavuzuyla doğrulamalı.",
+   "view": "under"
+  },
+  {
+   "id": 6,
+   "start": "00:09",
+   "end": "00:12",
+   "keyframe": "00:12",
+   "action": "Kapıyı kapat, takım boyunu ölçtür",
+   "tools": [],
+   "unknown_tool": null,
+   "ppe": [],
+   "critical_points": [
+    "Takım boyu ölçülmeden işe başlanmaz"
+   ],
+   "safety": [
+    "Ölçülmeyen uç tablaya çarpabilir"
+   ],
+   "claims": [
+    {
+     "text": "Uç değişince takım boyu değişir; ölçülmeden işe başlanmaz",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Takım boyu ölçüldü",
+    "Kapı kapalı"
+   ],
+   "if_wrong": "Ölçüm uç değmeden durursa ölçümü tekrarlayın, sorumluya bildirin.",
+   "usta_notu": "",
+   "confidence": "medium",
+   "reason": "Videoda yok. Ölçüm yöntemi (sensör ya da elle) tezgâha göre değişir; mühendis belirlemeli.",
+   "view": "wide_low"
+  }
+ ],
+ "dark_from": 9.4
+}
