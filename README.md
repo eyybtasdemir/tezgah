@@ -51,9 +51,3 @@ python app/web/server.py 8765
 ```
 
 Ardından tarayıcıda http://localhost:8765 adresini açın. Pipeline ve video kurulumu için bkz. [KURULUM.md](KURULUM.md).
-
-## Belgeler
-
-- [JURI_TEKNIK_AKIS.md](JURI_TEKNIK_AKIS.md): teknik akış ve beklenen sorular
-- [DEVIR_NOTU_fabrika_egitim.md](DEVIR_NOTU_fabrika_egitim.md): ürün, pazar, rakipler ve yol haritası
-- [KURULUM.md](KURULUM.md): kurulum adımları

@@ -23,10 +23,10 @@ app/video/out/torna_??.mp4
 app/data/ram/frames/
 app/data/ram/geo/
 
-# İSO ham üye listesi ve kazıyıcı; pazar özeti (iso_meslek_ozet.csv) repoda
-İstanbul sanayi odası veriler/iso_uyeler.csv
-İstanbul sanayi odası veriler/iso_scrape.py
-İstanbul sanayi odası veriler/buyukluk/
+# Ekip içi notlar ve İSO verisi (yalnız yerelde)
+İstanbul sanayi odası veriler/
+DEVIR_NOTU_fabrika_egitim.md
+JURI_TEKNIK_AKIS.md
 
 # Başka bir fikrin notu (bu projeyle ilgisiz)
 ihale-fikri-ozet.md

@@ -1,6 +1,6 @@
 # Kurulum (ajanlar için)
 
-Bu dosya projeyi yeni bir Windows makinesinde ayağa kaldıran ajan için yazıldı. Önce `CLAUDE.md` ve `DEVIR_NOTU_fabrika_egitim.md` dosyalarını oku. Kullanıcıyla Türkçe konuş.
+Bu dosya projeyi yeni bir Windows makinesinde ayağa kaldıran ajan için yazıldı. Önce `CLAUDE.md` dosyasını oku. Kullanıcıyla Türkçe konuş.
 
 ## Gereken araçlar
 
@@ -83,11 +83,10 @@ T480'in parametrik 3B modeli `src/three/Laptop.tsx`, adım animasyonları `src/t
 - **`node_modules/` ve `.venv/`:** Yukarıdaki kurulum komutlarıyla gelir.
 - **`work_video/` içindeki 1080p ham video:** 99 MB, GitHub sınırına çok yakın olduğu için repoda yok. Pipeline'ın kullandığı 720p kopyası `app/data/ram/video_720p.mp4` olarak repoda.
 - **CNC ve torna videolarının tam boy render'ları:** Repoda yalnız `_kucuk` kopyaları var. Tam boyu `npx remotion render src/index.ts Egitim3D out/torna_tr.mp4 --props=public/torna/scene_3d.json --gl=angle` ile yeniden üretilir.
-- **İSO ham üye listesi:** Repoda yalnız pazar özeti (`iso_meslek_ozet.csv`) var.
+- **Ekip içi notlar ve İSO verisi:** Devir notu, jüri notu ve `İstanbul sanayi odası veriler/` repoda yok.
 
 ## Kurallar
 
 - Hiçbir eğitim mühendis onayı olmadan "yayında" durumuna geçmez. Ajan mühendis yerine onay vermez, yayınlamaz, sahte sınav sonucu göndermez. Test kaydı açtıysan sonra sil.
-- `İstanbul sanayi odası veriler/` klasöründeki dosyalar kaynak veridir. Değiştirme, kopyası üzerinde çalış.
 - Dosyalara Türkçe karakter yazarken UTF-8 kullan.
 - Git Bash'ten curl ile Türkçe JSON gönderme; Python `urllib` kullan.
