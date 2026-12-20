@@ -9,3 +9,6 @@ __pycache__/
 
 # Ustanın ham videosu (99 MB, GitHub sınırına yakın; 720p kopyası app/data/ram altında)
 work_video/
+
+# Render kontrol kareleri
+app/video/out/k3/

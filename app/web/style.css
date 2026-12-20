@@ -134,3 +134,10 @@ ul.clean { margin: .3rem 0 0; padding-left: 1.1rem; line-height: 1.55; }
 /* eğitim videosu 16:9 kutuda; boş siyah şerit kalmaz */
 .media.v169 { flex: none; aspect-ratio: 16 / 9; max-height: calc(100% - 3.5rem); }
 @media (max-height: 560px) { .media.v169 { aspect-ratio: auto; max-height: none; } }
+
+/* kaynak etiketleri */
+.srcchip { font-size: .72rem; font-weight: 700; padding: .1rem .4rem; border-radius: 3px; white-space: nowrap; margin-right: .3rem; }
+.srcchip.usta { background: var(--sunken); color: var(--ink); }
+.srcchip.goruntu { background: var(--infoBg); color: var(--info); }
+.srcchip.kural { background: var(--warnBg); color: var(--warn); }
+.claims li { margin-bottom: .45rem; }

@@ -14,9 +14,15 @@ from build_scene import TOOL_NAMES  # noqa: E402
 from revise import Clarify, revise_question, revise_step  # noqa: E402
 
 WEB = APP / "web"
-# shortcut: tek eğitim (ram) sabit; çok eğitimde data/ altındaki klasörler listelenir.
-CASES = {"ram": APP / "data" / "ram"}
-MEDIA = {"egitim.mp4": APP / "video" / "out" / "ram_tr.mp4", "kaynak.mp4": APP / "data" / "ram" / "video_720p.mp4"}
+# shortcut: eğitimler elle kayıtlı; çok eğitimde data/ altındaki klasörler bir manifest'ten listelenir.
+OUT, PUB, DATA = APP / "video" / "out", APP / "video" / "public", APP / "data"
+CASE_CFG = {
+    "ram": {"surum": "Şema animasyonu · Eachlabs modelleri", "video": OUT / "ram_tr.mp4", "plan": PUB / "ram" / "scene_tr.json",
+            "kaynak": DATA / "ram" / "video_720p.mp4", "thumb": 6, "adim_yeniden": True},
+    "ram_claude": {"surum": "3B model · Claude", "video": OUT / "ram_3d.mp4", "plan": PUB / "ram_claude" / "scene_3d.json",
+                   "kaynak": DATA / "ram" / "video_720p.mp4", "thumb": 8, "adim_yeniden": False},
+}
+CASES = {c: DATA / c for c in CASE_CFG}
 PASS = 0.8  # quiz geçme oranı
 LABEL = {"onay": "onaylandı", "duzeltme": "düzeltme istendi", "bekliyor": "geri alındı"}
 LOCK = threading.RLock()  # data/ altındaki dosyaları okuma-yazma
@@ -77,7 +83,8 @@ def training(case):
 def _training(case):
     root = CASES[case]
     steps, narr, quiz = load(root / "steps.json"), load(root / "narration.json"), load(root / "quiz.json")
-    plan = load(APP / "video" / "public" / "ram" / "scene_tr.json")
+    cfg = CASE_CFG[case]
+    plan = load(cfg["plan"])
     seg = {s["key"]: s for s in narr["segments"]}
     t, chapters = 0.0, {}
     for sc in plan["scenes"]:  # eğitim videosunda her adımın başladığı saniye
@@ -93,15 +100,18 @@ def _training(case):
             flags.append(f"Sistem emin değil: {s['reason']}")
         if s.get("unknown_tool"):
             flags.append(f"Alet önerisi: {s['unknown_tool']}")
+        flags += [f"Firma kuralı eklendi (ustadan değil): {c['text']}" for c in s.get("claims", []) if c["source"] == "kural"]
         out.append(dict(id=s["id"], headline=n["headline"], speech=n["speech"], caution=n["caution"], caution_level=n["caution_level"],
                         tools=[TOOL_NAMES["tr"].get(x, x) for x in s["tools"]], usta_notu=s["usta_notu"], action=s["action"],
                         critical_points=s["critical_points"], safety=s["safety"], src_start=s["start"], src_end=s["end"],
                         keyframe=f"/data/{case}/keyframes/step_{s['id']:02d}.jpg", t=chapters[s["id"]], flags=flags,
+                        claims=s.get("claims", []), done=s.get("done", []), if_wrong=s.get("if_wrong"),
                         review=rv["steps"].get(str(s["id"]), {"state": "bekliyor"}), job=(case, "steps", s["id"]) in JOBS))
     qs = [dict(q, i=i, review=rv["quiz"].get(str(i), {"state": "bekliyor"}), job=(case, "quiz", i) in JOBS) for i, q in enumerate(quiz["questions"])]
-    return dict(case=case, task=steps["task"], machine=steps["machine"], duration=round(t, 1), steps=out, quiz=qs,
+    return dict(case=case, surum=cfg["surum"], thumb=f"/data/{case}/keyframes/step_{cfg['thumb']:02d}.jpg",
+                task=steps["task"], machine=steps["machine"], duration=round(t, 1), steps=out, quiz=qs,
                 status=rv["status"], approved_by=rv["approved_by"], approved_at=rv["approved_at"], log=rv["log"][-20:],
-                results=load(root / "results.json", []), pass_ratio=PASS, video_v=MEDIA["egitim.mp4"].stat().st_mtime_ns // 10**6)
+                results=load(root / "results.json", []), pass_ratio=PASS, video_v=cfg["video"].stat().st_mtime_ns // 10**6)
 
 
 def publish_blockers(d):
@@ -149,13 +159,14 @@ class H(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         path = self.path.split("?")[0]
-        if path.startswith("/media/") and path[7:] in MEDIA:
-            return self.send_file(MEDIA[path[7:]], "video/mp4")
+        m = re.fullmatch(r"/media/(\w+)/(video|kaynak)\.mp4", path)
+        if m and m[1] in CASE_CFG:
+            return self.send_file(CASE_CFG[m[1]][m[2]], "video/mp4")
         m = re.fullmatch(r"/data/(\w+)/keyframes/(step_\d\d\.jpg)", path)
         if m and m[1] in CASES:
             return self.send_file(CASES[m[1]] / "keyframes" / m[2], "image/jpeg")
         if path == "/api/egitimler":
-            return self.send_json([{k: v for k, v in training(c).items() if k in ("case", "task", "machine", "status", "duration", "approved_by")} for c in CASES])
+            return self.send_json([{k: v for k, v in training(c).items() if k in ("case", "surum", "thumb", "task", "machine", "status", "duration", "approved_by")} for c in CASES])
         m = re.fullmatch(r"/api/egitim/(\w+)", path)
         if m and m[1] in CASES:
             return self.send_json(training(m[1]))
@@ -206,9 +217,11 @@ class H(SimpleHTTPRequestHandler):
                 return self.send_json({"error": "Böyle bir adım ya da soru yok"}, 400)
             if (case, key, item) in JOBS:
                 return self.send_json({"error": "Bu madde şu an yeniden üretiliyor, bitmesini bekleyin"}, 409)
-            if state == "duzeltme":
+            if state == "duzeltme" and (key == "quiz" or CASE_CFG[case]["adim_yeniden"]):
                 job = (case, key, item)
             rv[key][str(item)] = {"state": state, "not": str(body.get("not", ""))[:500], "kim": who, "tarih": now}
+            if state == "duzeltme" and not job:  # 3B sürümde adımı yeniden üretme (revise_step) henüz yok
+                rv[key][str(item)]["mesaj"] = "Bu sürümde adım otomatik yeniden üretilmiyor; not kaydedildi, elle düzeltilecek."
             rv["log"].append(f"{now} {who}: {'Adım' if kind == 'adim' else 'Soru'} {body['id'] if kind == 'adim' else int(body['id']) + 1}: {LABEL[state]}")
         elif kind == "yayinla":
             if not who:

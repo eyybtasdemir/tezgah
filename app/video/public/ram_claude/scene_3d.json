@@ -1,0 +1,1868 @@
+{
+ "fps": 30,
+ "lead": 0.5,
+ "task": "Dizüstü bilgisayarda RAM değişimi",
+ "machine": "Lenovo ThinkPad T480",
+ "approved_by": null,
+ "scenes": [
+  {
+   "type": "title",
+   "task": "Dizüstü bilgisayarda RAM değişimi",
+   "machine": "Lenovo ThinkPad T480",
+   "count": 13,
+   "audio": "ram_claude/audio/intro.wav",
+   "words": [
+    {
+     "w": "Bu",
+     "s": 0.16,
+     "e": 0.7
+    },
+    {
+     "w": "eğitimde",
+     "s": 0.7,
+     "e": 1.24
+    },
+    {
+     "w": "ThinkPad",
+     "s": 1.24,
+     "e": 1.78
+    },
+    {
+     "w": "T480'in",
+     "s": 1.78,
+     "e": 2.32
+    },
+    {
+     "w": "belleğini",
+     "s": 2.32,
+     "e": 2.87
+    },
+    {
+     "w": "değiştireceğiz.",
+     "s": 2.87,
+     "e": 3.41
+    },
+    {
+     "w": "Her",
+     "s": 3.41,
+     "e": 3.95
+    },
+    {
+     "w": "adımın",
+     "s": 3.95,
+     "e": 4.49
+    },
+    {
+     "w": "sonunda",
+     "s": 4.49,
+     "e": 5.03
+    },
+    {
+     "w": "neye",
+     "s": 5.03,
+     "e": 5.57
+    },
+    {
+     "w": "bakarak",
+     "s": 5.57,
+     "e": 6.11
+    },
+    {
+     "w": "işin",
+     "s": 6.11,
+     "e": 6.65
+    },
+    {
+     "w": "doğru",
+     "s": 6.65,
+     "e": 7.2
+    },
+    {
+     "w": "bittiğini",
+     "s": 7.2,
+     "e": 7.74
+    },
+    {
+     "w": "anlayacağınızı",
+     "s": 7.74,
+     "e": 8.28
+    },
+    {
+     "w": "da",
+     "s": 8.28,
+     "e": 8.82
+    },
+    {
+     "w": "göstereceğim.",
+     "s": 8.82,
+     "e": 9.36
+    }
+   ],
+   "frames": 355
+  },
+  {
+   "type": "step",
+   "id": 1,
+   "headline": "Kapatın, adaptörü çıkarın, bilekliği takın",
+   "caution": "Bileklik takılmadan iç parçalara dokunmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "Cihaz kapalı ve masada, yanında küçük yıldız tornavida var",
+     "source": "goruntu",
+     "t": "00:08"
+    },
+    {
+     "text": "Antistatik bileklik takılır, ucu topraklı noktaya bağlanır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Ekran kapalı, ışık yok",
+    "Adaptör çıkarıldı",
+    "Bileklik takılı ve topraklı"
+   ],
+   "if_wrong": "Usta videoda bileklik kullanmıyor. Bu, RAM statik elektriğe hassas olduğu için eklenen firma kuralı.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 0,
+   "clip_end": 9,
+   "audio": "ram_claude/audio/step_01.wav",
+   "words": [
+    {
+     "w": "Bilgisayarı",
+     "s": 0.32,
+     "e": 0.92
+    },
+    {
+     "w": "tamamen",
+     "s": 0.92,
+     "e": 1.52
+    },
+    {
+     "w": "kapatın,",
+     "s": 1.52,
+     "e": 2.11
+    },
+    {
+     "w": "uyku",
+     "s": 2.11,
+     "e": 2.71
+    },
+    {
+     "w": "modunda",
+     "s": 2.71,
+     "e": 3.31
+    },
+    {
+     "w": "kalmasın.",
+     "s": 3.31,
+     "e": 3.91
+    },
+    {
+     "w": "Adaptörü",
+     "s": 3.91,
+     "e": 4.51
+    },
+    {
+     "w": "çıkarın.",
+     "s": 4.51,
+     "e": 5.1
+    },
+    {
+     "w": "Bellek",
+     "s": 5.1,
+     "e": 5.7
+    },
+    {
+     "w": "statik",
+     "s": 5.7,
+     "e": 6.3
+    },
+    {
+     "w": "elektriğe",
+     "s": 6.3,
+     "e": 6.9
+    },
+    {
+     "w": "hassastır;",
+     "s": 6.9,
+     "e": 7.49
+    },
+    {
+     "w": "antistatik",
+     "s": 7.49,
+     "e": 8.09
+    },
+    {
+     "w": "bilekliği",
+     "s": 8.09,
+     "e": 8.69
+    },
+    {
+     "w": "takıp",
+     "s": 8.69,
+     "e": 9.29
+    },
+    {
+     "w": "ucunu",
+     "s": 9.29,
+     "e": 9.89
+    },
+    {
+     "w": "topraklı",
+     "s": 9.89,
+     "e": 10.48
+    },
+    {
+     "w": "noktaya",
+     "s": 10.48,
+     "e": 11.08
+    },
+    {
+     "w": "bağlayın.",
+     "s": 11.08,
+     "e": 11.68
+    }
+   ],
+   "frames": 421
+  },
+  {
+   "type": "step",
+   "id": 2,
+   "headline": "Harici bataryayı çıkarın",
+   "caution": "İki mandal da açık konumda olmalı",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Her zaman önce harici bataryayı çıkararak başlıyoruz",
+     "source": "usta",
+     "t": "00:09"
+    },
+    {
+     "text": "İki mandal içe kaydırılıyor, batarya yuvadan dışa çekiliyor",
+     "source": "goruntu",
+     "t": "00:12"
+    }
+   ],
+   "done": [
+    "Batarya yuvası boş"
+   ],
+   "if_wrong": "Batarya çıkmıyorsa iki mandalın da açık konumda kaldığından emin olun.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 9,
+   "clip_end": 16,
+   "audio": "ram_claude/audio/step_02.wav",
+   "words": [
+    {
+     "w": "Cihazı",
+     "s": 0.16,
+     "e": 0.72
+    },
+    {
+     "w": "ters",
+     "s": 0.72,
+     "e": 0.72
+    },
+    {
+     "w": "çevirin.",
+     "s": 0.72,
+     "e": 1.22
+    },
+    {
+     "w": "Her",
+     "s": 1.22,
+     "e": 1.72
+    },
+    {
+     "w": "zaman",
+     "s": 1.72,
+     "e": 2.22
+    },
+    {
+     "w": "önce",
+     "s": 2.22,
+     "e": 2.72
+    },
+    {
+     "w": "harici",
+     "s": 2.72,
+     "e": 3.22
+    },
+    {
+     "w": "bataryayla",
+     "s": 3.22,
+     "e": 3.72
+    },
+    {
+     "w": "başlarız.",
+     "s": 3.72,
+     "e": 4.22
+    },
+    {
+     "w": "İki",
+     "s": 4.22,
+     "e": 4.72
+    },
+    {
+     "w": "mandalı",
+     "s": 4.72,
+     "e": 5.22
+    },
+    {
+     "w": "da",
+     "s": 5.22,
+     "e": 5.72
+    },
+    {
+     "w": "açın",
+     "s": 5.72,
+     "e": 6.22
+    },
+    {
+     "w": "ve",
+     "s": 6.22,
+     "e": 6.72
+    },
+    {
+     "w": "bataryayı",
+     "s": 6.72,
+     "e": 7.22
+    },
+    {
+     "w": "yuvasından",
+     "s": 7.22,
+     "e": 7.72
+    },
+    {
+     "w": "dışarı",
+     "s": 7.72,
+     "e": 8.22
+    },
+    {
+     "w": "çekin.",
+     "s": 8.22,
+     "e": 8.72
+    }
+   ],
+   "frames": 336
+  },
+  {
+   "type": "step",
+   "id": 3,
+   "headline": "Dahili bataryayı BIOS'ta kapatın",
+   "caution": "Dahili batarya kapatılmadan kapağı açmayın",
+   "caution_level": "safety",
+   "claims": [
+    {
+     "text": "BIOS'a girip dahili bataryayı devre dışı bırakıyoruz",
+     "source": "usta",
+     "t": "00:18"
+    },
+    {
+     "text": "Açılışta Startup Interrupt Menu görünüyor, Config > Power > Disable built-in battery seçiliyor",
+     "source": "goruntu",
+     "t": "00:24"
+    },
+    {
+     "text": "Güç düğmesine birkaç kez basıp gücün kesildiğini deniyoruz",
+     "source": "usta",
+     "t": "00:31"
+    }
+   ],
+   "done": [
+    "Cihaz kendiliğinden kapandı",
+    "Güç düğmesine basınca açılmıyor"
+   ],
+   "if_wrong": "Cihaz hâlâ açılıyorsa adaptör ya da harici batarya takılı kalmıştır. Çıkarın ve tekrar deneyin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 16,
+   "clip_end": 36,
+   "audio": "ram_claude/audio/step_03.wav",
+   "words": [
+    {
+     "w": "Cihazı",
+     "s": 0.24,
+     "e": 0.78
+    },
+    {
+     "w": "açın,",
+     "s": 0.78,
+     "e": 1.33
+    },
+    {
+     "w": "Enter'a",
+     "s": 1.33,
+     "e": 1.87
+    },
+    {
+     "w": "ve",
+     "s": 1.87,
+     "e": 2.42
+    },
+    {
+     "w": "ardından",
+     "s": 2.42,
+     "e": 2.96
+    },
+    {
+     "w": "F1'e",
+     "s": 2.96,
+     "e": 3.5
+    },
+    {
+     "w": "basarak",
+     "s": 3.5,
+     "e": 4.05
+    },
+    {
+     "w": "BIOS'a",
+     "s": 4.05,
+     "e": 4.59
+    },
+    {
+     "w": "girin.",
+     "s": 4.59,
+     "e": 5.14
+    },
+    {
+     "w": "Config,",
+     "s": 5.14,
+     "e": 5.68
+    },
+    {
+     "w": "Power",
+     "s": 5.68,
+     "e": 6.22
+    },
+    {
+     "w": "altında",
+     "s": 6.22,
+     "e": 6.77
+    },
+    {
+     "w": "dahili",
+     "s": 6.77,
+     "e": 7.31
+    },
+    {
+     "w": "bataryayı",
+     "s": 7.31,
+     "e": 7.86
+    },
+    {
+     "w": "devre",
+     "s": 7.86,
+     "e": 8.4
+    },
+    {
+     "w": "dışı",
+     "s": 8.4,
+     "e": 8.94
+    },
+    {
+     "w": "bırakın.",
+     "s": 8.94,
+     "e": 9.49
+    },
+    {
+     "w": "Cihaz",
+     "s": 9.49,
+     "e": 10.03
+    },
+    {
+     "w": "kapanınca",
+     "s": 10.03,
+     "e": 10.58
+    },
+    {
+     "w": "güç",
+     "s": 10.58,
+     "e": 11.12
+    },
+    {
+     "w": "düğmesine",
+     "s": 11.12,
+     "e": 11.66
+    },
+    {
+     "w": "birkaç",
+     "s": 11.66,
+     "e": 12.21
+    },
+    {
+     "w": "kez",
+     "s": 12.21,
+     "e": 12.75
+    },
+    {
+     "w": "basın;",
+     "s": 12.75,
+     "e": 13.3
+    },
+    {
+     "w": "açılmamalı.",
+     "s": 13.3,
+     "e": 13.84
+    }
+   ],
+   "frames": 491
+  },
+  {
+   "type": "step",
+   "id": 4,
+   "headline": "Altı vidayı gevşetin",
+   "caution": "Tutucusu aşınmış vida düşebilir",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Alt kapağı altı vida tutuyor",
+     "source": "usta",
+     "t": "00:36"
+    },
+    {
+     "text": "Vidaların plastik tutucularla kapakta kalması gerekir, buradakinin tutucusu aşınmıştı; dikkat edin",
+     "source": "usta",
+     "t": "00:51"
+    }
+   ],
+   "done": [
+    "Altı vida da boşta dönüyor"
+   ],
+   "if_wrong": "Düşen vidayı kaybetmeyin; kapağı kapatırken yerine takıp sıkın, aşınmış tutucuyu iş emrine not edin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 36,
+   "clip_end": 58,
+   "audio": "ram_claude/audio/step_04.wav",
+   "words": [
+    {
+     "w": "Alt",
+     "s": 0.16,
+     "e": 0.68
+    },
+    {
+     "w": "kapağı",
+     "s": 0.68,
+     "e": 1.21
+    },
+    {
+     "w": "altı",
+     "s": 1.21,
+     "e": 1.73
+    },
+    {
+     "w": "vida",
+     "s": 1.73,
+     "e": 2.26
+    },
+    {
+     "w": "tutuyor.",
+     "s": 2.26,
+     "e": 2.78
+    },
+    {
+     "w": "Vidalar",
+     "s": 2.78,
+     "e": 3.31
+    },
+    {
+     "w": "kapakta",
+     "s": 3.31,
+     "e": 3.83
+    },
+    {
+     "w": "kalacak",
+     "s": 3.83,
+     "e": 4.36
+    },
+    {
+     "w": "şekilde",
+     "s": 4.36,
+     "e": 4.88
+    },
+    {
+     "w": "tasarlanmış,",
+     "s": 4.88,
+     "e": 5.4
+    },
+    {
+     "w": "tamamen",
+     "s": 5.4,
+     "e": 5.93
+    },
+    {
+     "w": "çıkmazlar.",
+     "s": 5.93,
+     "e": 6.45
+    },
+    {
+     "w": "Ama",
+     "s": 6.45,
+     "e": 6.98
+    },
+    {
+     "w": "tutucusu",
+     "s": 6.98,
+     "e": 7.5
+    },
+    {
+     "w": "aşınmış",
+     "s": 7.5,
+     "e": 8.03
+    },
+    {
+     "w": "olan",
+     "s": 8.03,
+     "e": 8.55
+    },
+    {
+     "w": "düşebilir,",
+     "s": 8.55,
+     "e": 9.08
+    },
+    {
+     "w": "kaybetmeyin.",
+     "s": 9.08,
+     "e": 9.6
+    }
+   ],
+   "frames": 364
+  },
+  {
+   "type": "step",
+   "id": 5,
+   "headline": "Klipsleri çözüp kapağı alın",
+   "caution": "Kenarı açarken metal alet kullanmayın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Klipsleri arka köşelerden birinden başlayıp öne doğru çözüyoruz, sonra diğer tarafta",
+     "source": "usta",
+     "t": "00:59"
+    },
+    {
+     "text": "Ön taraf çıkınca arka kenara geçiyoruz",
+     "source": "usta",
+     "t": "01:15"
+    },
+    {
+     "text": "Kapağı biraz aşağı kaydırıp çıkarıyoruz",
+     "source": "usta",
+     "t": "01:22"
+    },
+    {
+     "text": "Usta kenarları tırnakla açıyor",
+     "source": "goruntu",
+     "t": "01:02"
+    },
+    {
+     "text": "Kenarı açmak için metal alet kullanılmaz, gerekiyorsa plastik kazıyıcı",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Kapak tamamen ayrıldı, klips kırılmadı"
+   ],
+   "if_wrong": "Bir klips direnirse zorlamayın; yanındaki noktadan açmaya devam edin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 58,
+   "clip_end": 84,
+   "audio": "ram_claude/audio/step_05.wav",
+   "words": [
+    {
+     "w": "Arka",
+     "s": 0.24,
+     "e": 0.75
+    },
+    {
+     "w": "köşelerden",
+     "s": 0.75,
+     "e": 1.26
+    },
+    {
+     "w": "birinden",
+     "s": 1.26,
+     "e": 1.77
+    },
+    {
+     "w": "başlayın,",
+     "s": 1.77,
+     "e": 2.28
+    },
+    {
+     "w": "klipsleri",
+     "s": 2.28,
+     "e": 2.79
+    },
+    {
+     "w": "öne",
+     "s": 2.79,
+     "e": 3.29
+    },
+    {
+     "w": "doğru",
+     "s": 3.29,
+     "e": 3.8
+    },
+    {
+     "w": "çözün,",
+     "s": 3.8,
+     "e": 4.31
+    },
+    {
+     "w": "sonra",
+     "s": 4.31,
+     "e": 4.82
+    },
+    {
+     "w": "diğer",
+     "s": 4.82,
+     "e": 5.33
+    },
+    {
+     "w": "yan.",
+     "s": 5.33,
+     "e": 5.84
+    },
+    {
+     "w": "Ön",
+     "s": 5.84,
+     "e": 6.35
+    },
+    {
+     "w": "kenar",
+     "s": 6.35,
+     "e": 6.86
+    },
+    {
+     "w": "çıkınca",
+     "s": 6.86,
+     "e": 7.37
+    },
+    {
+     "w": "arka",
+     "s": 7.37,
+     "e": 7.88
+    },
+    {
+     "w": "kenara",
+     "s": 7.88,
+     "e": 8.39
+    },
+    {
+     "w": "geçin.",
+     "s": 8.39,
+     "e": 8.89
+    },
+    {
+     "w": "Kapağı",
+     "s": 8.89,
+     "e": 9.4
+    },
+    {
+     "w": "hafifçe",
+     "s": 9.4,
+     "e": 9.91
+    },
+    {
+     "w": "aşağı",
+     "s": 9.91,
+     "e": 10.42
+    },
+    {
+     "w": "kaydırıp",
+     "s": 10.42,
+     "e": 10.93
+    },
+    {
+     "w": "kaldırın.",
+     "s": 10.93,
+     "e": 11.44
+    }
+   ],
+   "frames": 413
+  },
+  {
+   "type": "step",
+   "id": 6,
+   "headline": "Eski modülleri çıkarın",
+   "caution": "Modülü yalnız kenarlarından tutun",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Yandaki iki kulakçığı çekip modülü kaydırarak çıkarıyoruz",
+     "source": "usta",
+     "t": "01:26"
+    },
+    {
+     "text": "Modül altın temas yüzeyinden değil kenarlarından tutulur",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "İki yuva da boş",
+    "Eski modüller antistatik poşette"
+   ],
+   "if_wrong": "Modül kalkmıyorsa kulakçıkları biraz daha dışa itin; modülü yukarı zorlamayın.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 84,
+   "clip_end": 96,
+   "audio": "ram_claude/audio/step_06.wav",
+   "words": [
+    {
+     "w": "Modülün",
+     "s": 0.24,
+     "e": 0.75
+    },
+    {
+     "w": "iki",
+     "s": 0.75,
+     "e": 1.25
+    },
+    {
+     "w": "yanındaki",
+     "s": 1.25,
+     "e": 1.76
+    },
+    {
+     "w": "kulakçıkları",
+     "s": 1.76,
+     "e": 2.27
+    },
+    {
+     "w": "aynı",
+     "s": 2.27,
+     "e": 2.77
+    },
+    {
+     "w": "anda",
+     "s": 2.77,
+     "e": 3.28
+    },
+    {
+     "w": "dışa",
+     "s": 3.28,
+     "e": 3.76
+    },
+    {
+     "w": "itin.",
+     "s": 3.76,
+     "e": 4.24
+    },
+    {
+     "w": "Modül",
+     "s": 4.24,
+     "e": 4.81
+    },
+    {
+     "w": "açıyla",
+     "s": 4.81,
+     "e": 5.37
+    },
+    {
+     "w": "kalkar;",
+     "s": 5.37,
+     "e": 5.94
+    },
+    {
+     "w": "kenarlarından",
+     "s": 5.94,
+     "e": 6.51
+    },
+    {
+     "w": "tutup",
+     "s": 6.51,
+     "e": 7.08
+    },
+    {
+     "w": "kaydırarak",
+     "s": 7.08,
+     "e": 7.64
+    },
+    {
+     "w": "çıkarın.",
+     "s": 7.64,
+     "e": 8.21
+    },
+    {
+     "w": "Altın",
+     "s": 8.21,
+     "e": 8.78
+    },
+    {
+     "w": "temas",
+     "s": 8.78,
+     "e": 9.35
+    },
+    {
+     "w": "yüzeyine",
+     "s": 9.35,
+     "e": 9.91
+    },
+    {
+     "w": "dokunmayın.",
+     "s": 9.91,
+     "e": 10.48
+    }
+   ],
+   "frames": 387
+  },
+  {
+   "type": "step",
+   "id": 7,
+   "headline": "Parça numarasını kontrol edin",
+   "caution": "Listede olmayan parçayı takmayın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Toplam 64 GB RAM takacağız",
+     "source": "usta",
+     "t": "01:38"
+    },
+    {
+     "text": "Etiket: TEAMGROUP TTCCD432G3200HC22, 32 GB DDR4 3200",
+     "source": "goruntu",
+     "t": "01:44"
+    },
+    {
+     "text": "Parça numarası firmanın onaylı parça listesiyle karşılaştırılır, iş emrine yazılır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Parça numarası onaylı listede",
+    "İş emrine yazıldı"
+   ],
+   "if_wrong": "Parça listede yoksa takmayın, sorumluya sorun.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 96,
+   "clip_end": 108,
+   "audio": "ram_claude/audio/step_07.wav",
+   "words": [
+    {
+     "w": "Toplam",
+     "s": 0.16,
+     "e": 0.56
+    },
+    {
+     "w": "altmış",
+     "s": 0.56,
+     "e": 0.96
+    },
+    {
+     "w": "dört",
+     "s": 0.96,
+     "e": 1.36
+    },
+    {
+     "w": "gigabayt",
+     "s": 1.36,
+     "e": 1.92
+    },
+    {
+     "w": "takacağız.",
+     "s": 1.92,
+     "e": 2.48
+    },
+    {
+     "w": "Yeni",
+     "s": 2.48,
+     "e": 3.04
+    },
+    {
+     "w": "modülün",
+     "s": 3.04,
+     "e": 3.6
+    },
+    {
+     "w": "etiketindeki",
+     "s": 3.6,
+     "e": 4.16
+    },
+    {
+     "w": "parça",
+     "s": 4.16,
+     "e": 4.72
+    },
+    {
+     "w": "numarasını",
+     "s": 4.72,
+     "e": 5.28
+    },
+    {
+     "w": "onaylı",
+     "s": 5.28,
+     "e": 5.84
+    },
+    {
+     "w": "parça",
+     "s": 5.84,
+     "e": 6.4
+    },
+    {
+     "w": "listesiyle",
+     "s": 6.4,
+     "e": 7.12
+    },
+    {
+     "w": "karşılaştırın",
+     "s": 7.12,
+     "e": 7.56
+    },
+    {
+     "w": "ve",
+     "s": 7.56,
+     "e": 8.0
+    },
+    {
+     "w": "iş",
+     "s": 8.0,
+     "e": 8.44
+    },
+    {
+     "w": "emrine",
+     "s": 8.44,
+     "e": 8.88
+    },
+    {
+     "w": "yazın.",
+     "s": 8.88,
+     "e": 9.32
+    },
+    {
+     "w": "Listede",
+     "s": 9.32,
+     "e": 9.76
+    },
+    {
+     "w": "yoksa",
+     "s": 9.76,
+     "e": 10.2
+    },
+    {
+     "w": "takmayın.",
+     "s": 10.2,
+     "e": 10.64
+    }
+   ],
+   "frames": 393
+  },
+  {
+   "type": "step",
+   "id": 8,
+   "headline": "Yeni modülü yerine oturtun",
+   "caution": "Tık sesi yoksa zorlamayın, çentiğe bakın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Modülü yuvaya böyle kaydırıp tık sesini duyana kadar aşağı bastırıyoruz",
+     "source": "usta",
+     "t": "01:52"
+    },
+    {
+     "text": "İki yuvaya da birer modül takılıyor",
+     "source": "goruntu",
+     "t": "01:58"
+    }
+   ],
+   "done": [
+    "İki klips de modülü kilitledi",
+    "Altın temas yüzeyi görünmüyor"
+   ],
+   "if_wrong": "Tık sesi gelmediyse modülü çıkarıp çentiği kontrol edin; zorla bastırmayın.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 108,
+   "clip_end": 122,
+   "audio": "ram_claude/audio/step_08.wav",
+   "words": [
+    {
+     "w": "Çentiği",
+     "s": 0.24,
+     "e": 0.88
+    },
+    {
+     "w": "yuvadaki",
+     "s": 0.88,
+     "e": 1.36
+    },
+    {
+     "w": "çıkıntıyla",
+     "s": 1.36,
+     "e": 1.84
+    },
+    {
+     "w": "hizalayın.",
+     "s": 1.84,
+     "e": 2.32
+    },
+    {
+     "w": "Modülü",
+     "s": 2.32,
+     "e": 2.8
+    },
+    {
+     "w": "açıyla",
+     "s": 2.8,
+     "e": 3.28
+    },
+    {
+     "w": "yuvaya",
+     "s": 3.28,
+     "e": 3.76
+    },
+    {
+     "w": "kaydırın,",
+     "s": 3.76,
+     "e": 4.24
+    },
+    {
+     "w": "sonra",
+     "s": 4.24,
+     "e": 4.72
+    },
+    {
+     "w": "tık",
+     "s": 4.72,
+     "e": 5.2
+    },
+    {
+     "w": "sesini",
+     "s": 5.2,
+     "e": 5.68
+    },
+    {
+     "w": "duyana",
+     "s": 5.68,
+     "e": 6.16
+    },
+    {
+     "w": "kadar",
+     "s": 6.16,
+     "e": 6.64
+    },
+    {
+     "w": "aşağı",
+     "s": 6.64,
+     "e": 7.12
+    },
+    {
+     "w": "bastırın.",
+     "s": 7.12,
+     "e": 7.6
+    },
+    {
+     "w": "İki",
+     "s": 7.6,
+     "e": 8.08
+    },
+    {
+     "w": "klips",
+     "s": 8.08,
+     "e": 8.56
+    },
+    {
+     "w": "de",
+     "s": 8.56,
+     "e": 9.04
+    },
+    {
+     "w": "modülü",
+     "s": 9.04,
+     "e": 9.52
+    },
+    {
+     "w": "kilitlemeli.",
+     "s": 9.52,
+     "e": 10.0
+    }
+   ],
+   "frames": 376
+  },
+  {
+   "type": "step",
+   "id": 9,
+   "headline": "Kapağı takıp kenarlara bastırın",
+   "caution": "Arka kenarda boşluk kalmasın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Klipslerin kilitlenmesi için kenarlar boyunca bastırıyoruz",
+     "source": "usta",
+     "t": "02:07"
+    },
+    {
+     "text": "Arka kenar her zaman biraz daha özen ister",
+     "source": "usta",
+     "t": "02:12"
+    }
+   ],
+   "done": [
+    "Kenarlarda boşluk yok"
+   ],
+   "if_wrong": "Arka kenarda boşluk kalıyorsa kapağı hafifçe yukarı itip yeniden bastırın.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 122,
+   "clip_end": 142,
+   "audio": "ram_claude/audio/step_09.wav",
+   "words": [
+    {
+     "w": "Kapağı",
+     "s": 0.16,
+     "e": 0.63
+    },
+    {
+     "w": "yerine",
+     "s": 0.63,
+     "e": 1.09
+    },
+    {
+     "w": "koyun",
+     "s": 1.09,
+     "e": 1.56
+    },
+    {
+     "w": "ve",
+     "s": 1.56,
+     "e": 2.03
+    },
+    {
+     "w": "klipslerin",
+     "s": 2.03,
+     "e": 2.49
+    },
+    {
+     "w": "kilitlenmesi",
+     "s": 2.49,
+     "e": 2.96
+    },
+    {
+     "w": "için",
+     "s": 2.96,
+     "e": 3.43
+    },
+    {
+     "w": "kenarlar",
+     "s": 3.43,
+     "e": 3.89
+    },
+    {
+     "w": "boyunca",
+     "s": 3.89,
+     "e": 4.36
+    },
+    {
+     "w": "bastırın.",
+     "s": 4.36,
+     "e": 4.83
+    },
+    {
+     "w": "Arka",
+     "s": 4.83,
+     "e": 5.29
+    },
+    {
+     "w": "kenar",
+     "s": 5.29,
+     "e": 5.76
+    },
+    {
+     "w": "her",
+     "s": 5.76,
+     "e": 6.23
+    },
+    {
+     "w": "zaman",
+     "s": 6.23,
+     "e": 6.69
+    },
+    {
+     "w": "biraz",
+     "s": 6.69,
+     "e": 7.16
+    },
+    {
+     "w": "daha",
+     "s": 7.16,
+     "e": 7.63
+    },
+    {
+     "w": "özen",
+     "s": 7.63,
+     "e": 8.09
+    },
+    {
+     "w": "ister.",
+     "s": 8.09,
+     "e": 8.56
+    }
+   ],
+   "frames": 334
+  },
+  {
+   "type": "step",
+   "id": 10,
+   "headline": "Vidaları sıkın",
+   "caution": "Vidaları fazla sıkmayın",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Her şeyin doğru oturduğunu görmek için kenarları kontrol edip vidaları sıkıyoruz",
+     "source": "usta",
+     "t": "02:18"
+    },
+    {
+     "text": "Vidalar plastik dişe oturur, el sıkılığında bırakılır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "Altı vida sıkıldı, hiçbiri boşta dönmüyor"
+   ],
+   "if_wrong": "Vida boşta dönüyorsa dişi bozulmuş olabilir; zorlamayın, iş emrine not edin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 142,
+   "clip_end": 152,
+   "audio": "ram_claude/audio/step_10.wav",
+   "words": [
+    {
+     "w": "Kenarları",
+     "s": 0.16,
+     "e": 0.61
+    },
+    {
+     "w": "baştan",
+     "s": 0.61,
+     "e": 1.07
+    },
+    {
+     "w": "sona",
+     "s": 1.07,
+     "e": 1.52
+    },
+    {
+     "w": "son",
+     "s": 1.52,
+     "e": 1.98
+    },
+    {
+     "w": "kez",
+     "s": 1.98,
+     "e": 2.43
+    },
+    {
+     "w": "kontrol",
+     "s": 2.43,
+     "e": 2.89
+    },
+    {
+     "w": "edin,",
+     "s": 2.89,
+     "e": 3.34
+    },
+    {
+     "w": "sonra",
+     "s": 3.34,
+     "e": 3.8
+    },
+    {
+     "w": "altı",
+     "s": 3.8,
+     "e": 4.25
+    },
+    {
+     "w": "vidayı",
+     "s": 4.25,
+     "e": 4.71
+    },
+    {
+     "w": "sıkın.",
+     "s": 4.71,
+     "e": 5.16
+    },
+    {
+     "w": "Vidalar",
+     "s": 5.16,
+     "e": 5.62
+    },
+    {
+     "w": "plastiğe",
+     "s": 5.62,
+     "e": 6.07
+    },
+    {
+     "w": "oturur;",
+     "s": 6.07,
+     "e": 6.53
+    },
+    {
+     "w": "el",
+     "s": 6.53,
+     "e": 6.98
+    },
+    {
+     "w": "sıkılığı",
+     "s": 6.98,
+     "e": 7.44
+    },
+    {
+     "w": "yeterli,",
+     "s": 7.44,
+     "e": 7.89
+    },
+    {
+     "w": "fazla",
+     "s": 7.89,
+     "e": 8.35
+    },
+    {
+     "w": "sıkmayın.",
+     "s": 8.35,
+     "e": 8.8
+    }
+   ],
+   "frames": 335
+  },
+  {
+   "type": "step",
+   "id": 11,
+   "headline": "Bataryayı takın, adaptörü bağlayın",
+   "caution": null,
+   "caution_level": null,
+   "claims": [
+    {
+     "text": "Harici bataryayı takmayı unutmayın",
+     "source": "usta",
+     "t": "02:32"
+    },
+    {
+     "text": "Dahili bataryayı güç adaptörü bağlayarak yeniden etkinleştiriyoruz",
+     "source": "usta",
+     "t": "02:38"
+    },
+    {
+     "text": "Işık yanıp sönüyor, demek ki sorun yok",
+     "source": "usta",
+     "t": "02:43"
+    }
+   ],
+   "done": [
+    "Harici batarya kilitlendi",
+    "Adaptör bağlanınca ışık yanıp söndü"
+   ],
+   "if_wrong": "Işık yanmıyorsa adaptörün prize ve cihaza takılı olduğunu kontrol edin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 152,
+   "clip_end": 167,
+   "audio": "ram_claude/audio/step_11.wav",
+   "words": [
+    {
+     "w": "Harici",
+     "s": 0.16,
+     "e": 0.69
+    },
+    {
+     "w": "bataryayı",
+     "s": 0.69,
+     "e": 1.21
+    },
+    {
+     "w": "takmayı",
+     "s": 1.21,
+     "e": 1.74
+    },
+    {
+     "w": "unutmayın.",
+     "s": 1.74,
+     "e": 2.27
+    },
+    {
+     "w": "Sonra",
+     "s": 2.27,
+     "e": 2.79
+    },
+    {
+     "w": "adaptörü",
+     "s": 2.79,
+     "e": 3.32
+    },
+    {
+     "w": "bağlayın;",
+     "s": 3.32,
+     "e": 3.84
+    },
+    {
+     "w": "dahili",
+     "s": 3.84,
+     "e": 4.37
+    },
+    {
+     "w": "batarya",
+     "s": 4.37,
+     "e": 4.9
+    },
+    {
+     "w": "ancak",
+     "s": 4.9,
+     "e": 5.42
+    },
+    {
+     "w": "böyle",
+     "s": 5.42,
+     "e": 5.95
+    },
+    {
+     "w": "yeniden",
+     "s": 5.95,
+     "e": 6.48
+    },
+    {
+     "w": "etkinleşir.",
+     "s": 6.48,
+     "e": 7.0
+    },
+    {
+     "w": "Işık",
+     "s": 7.0,
+     "e": 7.53
+    },
+    {
+     "w": "yanıp",
+     "s": 7.53,
+     "e": 8.05
+    },
+    {
+     "w": "sönüyorsa",
+     "s": 8.05,
+     "e": 8.58
+    },
+    {
+     "w": "her",
+     "s": 8.58,
+     "e": 9.11
+    },
+    {
+     "w": "şey",
+     "s": 9.11,
+     "e": 9.63
+    },
+    {
+     "w": "yolunda.",
+     "s": 9.63,
+     "e": 10.16
+    }
+   ],
+   "frames": 381
+  },
+  {
+   "type": "step",
+   "id": 12,
+   "headline": "Belleği Görev Yöneticisinde doğrulayın",
+   "caution": "Eksik görünüyorsa modül tam oturmamıştır",
+   "caution_level": "critical",
+   "claims": [
+    {
+     "text": "Cihazı açıp Görev Yöneticisi'nde Performans sekmesine gidiyoruz",
+     "source": "usta",
+     "t": "02:47"
+    },
+    {
+     "text": "Yeni RAM doğru görünüyorsa işlem tamam",
+     "source": "usta",
+     "t": "02:52"
+    }
+   ],
+   "done": [
+    "Bellek: 64 GB görünüyor"
+   ],
+   "if_wrong": "Daha az görünüyorsa bir modül tam oturmamıştır. Kapatıp 2. adımdan itibaren tekrar edin.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 167,
+   "clip_end": 177,
+   "audio": "ram_claude/audio/step_12.wav",
+   "words": [
+    {
+     "w": "Cihazı",
+     "s": 0.24,
+     "e": 0.96
+    },
+    {
+     "w": "açın.",
+     "s": 0.96,
+     "e": 1.68
+    },
+    {
+     "w": "Görev",
+     "s": 1.68,
+     "e": 2.4
+    },
+    {
+     "w": "Yöneticisi'nde",
+     "s": 2.4,
+     "e": 3.12
+    },
+    {
+     "w": "Performans",
+     "s": 3.12,
+     "e": 3.84
+    },
+    {
+     "w": "sekmesine,",
+     "s": 3.84,
+     "e": 4.56
+    },
+    {
+     "w": "oradan",
+     "s": 4.56,
+     "e": 5.28
+    },
+    {
+     "w": "Bellek'e",
+     "s": 5.28,
+     "e": 6.0
+    },
+    {
+     "w": "gidin.",
+     "s": 6.0,
+     "e": 6.48
+    },
+    {
+     "w": "Altmış",
+     "s": 6.48,
+     "e": 6.96
+    },
+    {
+     "w": "dört",
+     "s": 6.96,
+     "e": 7.44
+    },
+    {
+     "w": "gigabayt",
+     "s": 7.44,
+     "e": 8.0
+    },
+    {
+     "w": "görüyorsanız",
+     "s": 8.0,
+     "e": 8.5
+    },
+    {
+     "w": "modüller",
+     "s": 8.5,
+     "e": 8.99
+    },
+    {
+     "w": "doğru",
+     "s": 8.99,
+     "e": 9.49
+    },
+    {
+     "w": "oturmuş",
+     "s": 9.49,
+     "e": 9.98
+    },
+    {
+     "w": "demektir.",
+     "s": 9.98,
+     "e": 10.48
+    }
+   ],
+   "frames": 391
+  },
+  {
+   "type": "step",
+   "id": 13,
+   "headline": "İş emrini kapatın",
+   "caution": null,
+   "caution_level": null,
+   "claims": [
+    {
+     "text": "Cihaz seri numarası, takılan parça numarası ve sökülen modüller iş emrine yazılır",
+     "source": "kural"
+    }
+   ],
+   "done": [
+    "İş emri kapandı"
+   ],
+   "if_wrong": "Seri numarası cihazın altındaki etikette yazar.",
+   "clip": "ram/video_720p.mp4",
+   "clip_start": 177,
+   "clip_end": 179,
+   "audio": "ram_claude/audio/step_13.wav",
+   "words": [
+    {
+     "w": "Son",
+     "s": 0.24,
+     "e": 0.75
+    },
+    {
+     "w": "olarak",
+     "s": 0.75,
+     "e": 1.26
+    },
+    {
+     "w": "cihazın",
+     "s": 1.26,
+     "e": 1.77
+    },
+    {
+     "w": "seri",
+     "s": 1.77,
+     "e": 2.28
+    },
+    {
+     "w": "numarasını,",
+     "s": 2.28,
+     "e": 2.79
+    },
+    {
+     "w": "takılan",
+     "s": 2.79,
+     "e": 3.3
+    },
+    {
+     "w": "ve",
+     "s": 3.3,
+     "e": 3.81
+    },
+    {
+     "w": "sökülen",
+     "s": 3.81,
+     "e": 4.32
+    },
+    {
+     "w": "parçaları",
+     "s": 4.32,
+     "e": 4.83
+    },
+    {
+     "w": "iş",
+     "s": 4.83,
+     "e": 5.33
+    },
+    {
+     "w": "emrine",
+     "s": 5.33,
+     "e": 5.84
+    },
+    {
+     "w": "yazın.",
+     "s": 5.84,
+     "e": 6.35
+    },
+    {
+     "w": "Eski",
+     "s": 6.35,
+     "e": 6.86
+    },
+    {
+     "w": "modülleri",
+     "s": 6.86,
+     "e": 7.37
+    },
+    {
+     "w": "antistatik",
+     "s": 7.37,
+     "e": 7.88
+    },
+    {
+     "w": "poşette",
+     "s": 7.88,
+     "e": 8.39
+    },
+    {
+     "w": "depoya",
+     "s": 8.39,
+     "e": 8.9
+    },
+    {
+     "w": "teslim",
+     "s": 8.9,
+     "e": 9.41
+    },
+    {
+     "w": "edin.",
+     "s": 9.41,
+     "e": 9.92
+    }
+   ],
+   "frames": 370
+  },
+  {
+   "type": "summary",
+   "steps": [
+    "Kapatın, adaptörü çıkarın, bilekliği takın",
+    "Harici bataryayı çıkarın",
+    "Dahili bataryayı BIOS'ta kapatın",
+    "Altı vidayı gevşetin",
+    "Klipsleri çözüp kapağı alın",
+    "Eski modülleri çıkarın",
+    "Parça numarasını kontrol edin",
+    "Yeni modülü yerine oturtun",
+    "Kapağı takıp kenarlara bastırın",
+    "Vidaları sıkın",
+    "Bataryayı takın, adaptörü bağlayın",
+    "Belleği Görev Yöneticisinde doğrulayın",
+    "İş emrini kapatın"
+   ],
+   "audio": "ram_claude/audio/outro.wav",
+   "words": [
+    {
+     "w": "İşlem",
+     "s": 0.24,
+     "e": 0.77
+    },
+    {
+     "w": "tamam.",
+     "s": 0.77,
+     "e": 1.3
+    },
+    {
+     "w": "Bir",
+     "s": 1.3,
+     "e": 1.83
+    },
+    {
+     "w": "adımda",
+     "s": 1.83,
+     "e": 2.36
+    },
+    {
+     "w": "emin",
+     "s": 2.36,
+     "e": 2.89
+    },
+    {
+     "w": "olamazsanız",
+     "s": 2.89,
+     "e": 3.43
+    },
+    {
+     "w": "devam",
+     "s": 3.43,
+     "e": 3.96
+    },
+    {
+     "w": "etmeyin,",
+     "s": 3.96,
+     "e": 4.49
+    },
+    {
+     "w": "sorumlu",
+     "s": 4.49,
+     "e": 5.02
+    },
+    {
+     "w": "mühendise",
+     "s": 5.02,
+     "e": 5.55
+    },
+    {
+     "w": "sorun.",
+     "s": 5.55,
+     "e": 6.08
+    }
+   ],
+   "frames": 255
+  }
+ ],
+ "total_frames": 5602
+}

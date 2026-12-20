@@ -85,6 +85,12 @@ function login(role) {
   };
 }
 
+// Kaynak etiketi: ustanın sözü, videoda görülen ya da ustadan gelmeyen firma kuralı.
+const SRC = { usta: ["usta", "Usta"], goruntu: ["goruntu", "Görüntü"], kural: ["kural", "Firma kuralı"] };
+const claim = (c) => `<li><span class="srcchip ${SRC[c.source][0]}">${SRC[c.source][1]}${c.t ? ` · ${esc(c.t)}` : ""}</span> ${esc(c.text)}</li>`;
+const doneList = (s) => (s.done.length ? `<div><div class="label">Bitti sayılır</div><ul class="clean">${s.done.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "")
+  + (s.if_wrong ? `<div class="flag">${WARN}<div><b>Ters giderse</b><p>${esc(s.if_wrong)}</p></div></div>` : "");
+
 /* ---------------- tekniker ---------------- */
 async function tList() {
   if (!need("t")) return;
@@ -95,8 +101,8 @@ async function tList() {
     main: `<div class="label">Atanan eğitimler</div>
       ${list.map((e) => {
         const r = store.get(`sonuc_${e.case}`);
-        return `<a class="item" href="#/t/izle/${e.case}"><img class="thumb" src="/data/${e.case}/keyframes/step_06.jpg" alt="">
-          <div><h2>${esc(e.task)}</h2><p class="muted">${esc(e.machine)} · ${fmt(e.duration)} dk · Onaylayan: ${esc(e.approved_by)}</p></div>
+        return `<a class="item" href="#/t/izle/${e.case}"><img class="thumb" src="${e.thumb}" alt="">
+          <div><h2>${esc(e.task)}</h2><p class="muted">${esc(e.surum)} · ${esc(e.machine)} · ${fmt(e.duration)} dk · Onaylayan: ${esc(e.approved_by)}</p></div>
           <span class="go">${r ? (r.gecti ? "Tamamlandı" : "Tekrar dene") : "İzle"}</span></a>`;
       }).join("") || `<div class="card muted">Size atanmış yayında eğitim yok.</div>`}`,
     side: `<div class="card"><div class="label">Hesap</div><h2>${esc(u.ad)}</h2><p class="muted">Sicil ${esc(u.sicil)} · ${esc(u.firma)}</p></div>
@@ -111,7 +117,7 @@ async function tWatch(cs, q) {
   const seen = new Set(store.get(`izlenen_${cs}`) || []);
   page({
     crumb: `${esc(d.machine)} · <b>${esc(d.task)}</b>`, role: "t",
-    main: `<div class="media v169"><video id="v" src="/media/egitim.mp4?v=${d.video_v}" controls playsinline preload="auto"></video></div>
+    main: `<div class="media v169"><video id="v" src="/media/${cs}/video.mp4?v=${d.video_v}" controls playsinline preload="auto"></video></div>
       <div class="strip" id="strip">${d.steps.map((s) => `<button data-i="${s.id}" aria-label="Adım ${s.id}">${s.id}</button>`).join("")}</div>`,
     side: `<div class="card stack" id="cur"></div>
       <div class="row"><button class="btn" id="prev">◀ Önceki</button><button class="btn" id="again">↺ Tekrar</button><button class="btn" id="next">Sonraki ▶</button></div>
@@ -127,7 +133,7 @@ async function tWatch(cs, q) {
     if (id) seen.add(id), store.set(`izlenen_${cs}`, [...seen]);
     strip.querySelectorAll("button").forEach((b) => (b.className = +b.dataset.i === id ? "cur" : seen.has(+b.dataset.i) ? "done" : ""));
     cur.innerHTML = s ? `<div class="label">Adım ${s.id} / ${d.steps.length}</div><h1>${esc(s.headline)}</h1>${caution(s)}${tools(s)}
-        <div class="src"><div class="label">Ustanın notu</div><p>${esc(s.usta_notu)}</p></div>`
+        ${s.usta_notu ? `<div class="src"><div class="label">Ustanın notu</div><p>${esc(s.usta_notu)}</p></div>` : ""}${doneList(s)}`
       : `<div class="label">Başlangıç</div><h1>${esc(d.task)}</h1><p class="muted">${d.steps.length} adım · ${fmt(d.duration)} dk. Videoyu başlatın; istediğiniz adıma alttaki numaralardan geçebilirsiniz.</p>`;
     const all = seen.size >= d.steps.length;
     qb.disabled = !all;
@@ -217,14 +223,14 @@ async function mList() {
     main: `<div class="label">Onay bekleyenler</div>
       ${pending.map((d) => { const c = counts(d);
         return `<a class="item" href="#/m/incele/${d.case}/${(d.steps.find((s) => s.review.state !== "onay") || d.steps[0]).id}">
-          <img class="thumb" src="/data/${d.case}/keyframes/step_06.jpg" alt=""><div><h2>${esc(d.task)}</h2>
-          <p class="muted">${esc(d.machine)} · ${fmt(d.duration)} dk · ${c.s}/${d.steps.length} adım, ${c.q}/${d.quiz.length} soru onaylı${c.fix ? ` · <span class="bad-t">${c.fix} düzeltme</span>` : ""}</p></div>
+          <img class="thumb" src="${d.thumb}" alt=""><div><h2>${esc(d.task)}</h2>
+          <p class="muted">${esc(d.surum)} · ${esc(d.machine)} · ${fmt(d.duration)} dk · ${c.s}/${d.steps.length} adım, ${c.q}/${d.quiz.length} soru onaylı${c.fix ? ` · <span class="bad-t">${c.fix} düzeltme</span>` : ""}</p></div>
           <span class="badge taslak">Taslak</span><span class="go">İncele</span></a>`; }).join("") || `<div class="card muted">Onay bekleyen eğitim yok.</div>`}
       <div class="label" style="margin-top:.6rem">Yayında</div>
       ${list.filter((d) => d.status === "yayında").map((d) => {
         const done = d.results.filter((r) => r.gecti).length;
-        return `<a class="item" href="#/m/yayin/${d.case}"><img class="thumb" src="/data/${d.case}/keyframes/step_06.jpg" alt=""><div><h2>${esc(d.task)}</h2>
-          <p class="muted">Onaylayan ${esc(d.approved_by)} · ${esc(d.approved_at)} · ${done} tekniker tamamladı</p></div>
+        return `<a class="item" href="#/m/yayin/${d.case}"><img class="thumb" src="${d.thumb}" alt=""><div><h2>${esc(d.task)}</h2>
+          <p class="muted">${esc(d.surum)} · Onaylayan ${esc(d.approved_by)} · ${esc(d.approved_at)} · ${done} tekniker tamamladı</p></div>
           <span class="badge yayında">Yayında</span><span class="go">Sonuçlar</span></a>`; }).join("") || `<div class="card muted">Henüz yayında eğitim yok.</div>`}`,
     side: `<div class="card"><div class="label">Hesap</div><h2>${esc(u.ad)}</h2><p class="muted">${esc(u.unvan)}</p></div>
       <div class="card"><div class="label">Sizden beklenen</div><p>Her adımda ustanın videosuna ve sözüne bakın, sistemin yazdığı başlık, uyarı ve seslendirme aynı şeyi mi söylüyor, karar verin.</p>
@@ -298,12 +304,13 @@ async function mStep(cs, id, q) {
     main: `${mStrip(d, `s${s.id}`)}
       <div class="row" style="flex:0"><a class="btn ${src ? "primary" : ""}" href="#/m/incele/${cs}/${s.id}">Ustanın videosu (${s.src_start}–${s.src_end})</a>
         <a class="btn ${src ? "" : "primary"}" href="#/m/incele/${cs}/${s.id}?v=egitim">Eğitim videosunda bu adım</a></div>
-      <div class="media"><video id="v" src="/media/${src ? "kaynak.mp4" : `egitim.mp4?v=${d.video_v}`}" controls playsinline muted autoplay></video></div>
-      <div class="card src"><div class="label">Kaynak · usta ne dedi</div><p>${esc(s.usta_notu) || `<span class="muted">Usta bu adımda konuşmuyor; adım görüntüden çıkarıldı.</span>`}</p>
-        ${s.critical_points.length || s.safety.length ? `<ul class="clean">${[...s.safety.map((x) => `<li><b>Güvenlik:</b> ${esc(x)}</li>`), ...s.critical_points.map((x) => `<li>${esc(x)}</li>`)].join("")}</ul>` : ""}</div>`,
+      <div class="media"><video id="v" src="/media/${cs}/${src ? "kaynak.mp4" : `video.mp4?v=${d.video_v}`}" controls playsinline muted autoplay></video></div>
+      ${s.claims.length ? `<div class="card src"><div class="label">Kaynak · her bilgi nereden geliyor</div><ul class="clean claims">${s.claims.map(claim).join("")}</ul>` :
+      `<div class="card src"><div class="label">Kaynak · usta ne dedi</div><p>${esc(s.usta_notu) || `<span class="muted">Usta bu adımda konuşmuyor; adım görüntüden çıkarıldı.</span>`}</p>`}
+        ${!s.claims.length && (s.critical_points.length || s.safety.length) ? `<ul class="clean">${[...s.safety.map((x) => `<li><b>Güvenlik:</b> ${esc(x)}</li>`), ...s.critical_points.map((x) => `<li>${esc(x)}</li>`)].join("")}</ul>` : ""}</div>`,
     side: `${s.flags.map((f) => `<div class="flag">${WARN}<div><b>Buna özellikle bakın</b><p>${esc(f)}</p></div></div>`).join("")}
       <div class="card stack"><div class="label">Eğitimde böyle görünecek</div><h1>${esc(s.headline)}</h1>${caution(s)}${tools(s)}
-        <div><div class="label">Seslendirme</div><p>${esc(s.speech)}</p></div></div>${decHtml}`,
+        <div><div class="label">Seslendirme</div><p>${esc(s.speech)}</p></div>${doneList(s)}</div>${decHtml}`,
   });
   bindStrip(); bindDec();
   if (s.job) waitJob(cs, (x) => x.steps.find((y) => y.id === s.id).job);

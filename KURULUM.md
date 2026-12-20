@@ -63,6 +63,20 @@ npx remotion render src/index.ts Egitim out/ram_tr.mp4 --props=public/ram/scene_
 - Web sunucusu bu dosyayı `/media/egitim.mp4` adresinden sunar.
 - Kurala dikkat: animasyonu üretken video modeline çizdirme. LLM sahne planını (JSON) yazar, Remotion şablonları (`src/Egitim.tsx`, `src/Device.tsx`) render eder.
 
+### 3B sürüm (Claude)
+
+`app/data/ram_claude`: adımlar, seslendirme metni (`script.json`) ve sorular elle (Claude ile) yazıldı; her bilgi `usta` / `goruntu` / `kural` kaynağıyla etiketli. `kural` etiketliler ustadan gelmez, mühendis onayı ister.
+
+```powershell
+cd app/pipeline
+.venv/Scripts/python narration.py ../data/ram_claude     # script.json varsa LLM atlanır, yalnız TTS
+python build_scene3d.py ../data/ram_claude ram
+cd ../video
+npx remotion render src/index.ts Egitim3D out/ram_3d.mp4 --gl=angle --concurrency=6
+```
+
+T480'in parametrik 3B modeli `src/three/Laptop.tsx`, adım animasyonları `src/three/state.ts` içinde. Render yaklaşık 8 dakika sürer.
+
 ## Repoda olmayanlar
 
 - **`app/.env`:** Herkes kendi anahtarını yazar.

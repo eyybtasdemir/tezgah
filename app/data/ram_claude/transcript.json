@@ -1,0 +1,177 @@
+[
+ {
+  "start": 0,
+  "end": 0.8,
+  "text": "Hey, YouTube."
+ },
+ {
+  "start": 0.8,
+  "end": 2,
+  "text": "Welcome back to the channel."
+ },
+ {
+  "start": 2,
+  "end": 6.6,
+  "text": "For today's video, I'm gonna show you how to upgrade the RAM inside your ThinkPad t four eighty."
+ },
+ {
+  "start": 6.6,
+  "end": 8.6,
+  "text": "Without further ado, let's get to it."
+ },
+ {
+  "start": 9.2,
+  "end": 12.2,
+  "text": "As always, we start by removing the external battery."
+ },
+ {
+  "start": 18.0,
+  "end": 24.4,
+  "text": "Next up, we get into our BIOS settings and disable the internal battery."
+ },
+ {
+  "start": 30.7,
+  "end": 35.1,
+  "text": "Test it a few times to make sure power is disconnected, and we're good to go."
+ },
+ {
+  "start": 36.1,
+  "end": 39.2,
+  "text": "There are six screws holding the lower cover on."
+ },
+ {
+  "start": 41.1,
+  "end": 42.3,
+  "text": "Let's unscrew them."
+ },
+ {
+  "start": 50.7,
+  "end": 56.6,
+  "text": "The screws on the lower cover are supposed to be held on by plastic clips, but one of them was already worn out here."
+ },
+ {
+  "start": 56.8,
+  "end": 57.8,
+  "text": "Watch out for that."
+ },
+ {
+  "start": 58.8,
+  "end": 64.6,
+  "text": "Next up, we undo the clips from one of the rear corners and work our way to the front, then do it on the other side."
+ },
+ {
+  "start": 74.6,
+  "end": 78.3,
+  "text": "Front is unseated, then we turn our attention to the rear edge."
+ },
+ {
+  "start": 82.2,
+  "end": 85.1,
+  "text": "After that, we slide this a little downwards and take it off."
+ },
+ {
+  "start": 86.1,
+  "end": 93.7,
+  "text": "To remove the memory sticks, you just pull on these two ears here and slide them out."
+ },
+ {
+  "start": 98.5,
+  "end": 102.2,
+  "text": "So we're gonna be installing 64 gigs of RAM in total."
+ },
+ {
+  "start": 102.6,
+  "end": 107.3,
+  "text": "I particularly like this brand because they use SK Hynix modules in every one of them."
+ },
+ {
+  "start": 110.3,
+  "end": 111.8,
+  "text": "Install the ram."
+ },
+ {
+  "start": 112.1,
+  "end": 116.4,
+  "text": "Just slide it in like so and press down until you hear it click."
+ },
+ {
+  "start": 122.5,
+  "end": 126.8,
+  "text": "Now that everything's done, reinstall the lower cover."
+ },
+ {
+  "start": 127.0,
+  "end": 130.2,
+  "text": "Press down on the perimeter to lock the clips in place."
+ },
+ {
+  "start": 131.7,
+  "end": 136.0,
+  "text": "Just like the t five eighty, the rear ridge always needs a little more attention."
+ },
+ {
+  "start": 138.1,
+  "end": 144.2,
+  "text": "Do a perimeter check to make sure everything's correctly seated, and tighten the screw."
+ },
+ {
+  "start": 151.9,
+  "end": 154.8,
+  "text": "Don't forget to reinstall the external battery."
+ },
+ {
+  "start": 157.9,
+  "end": 161.5,
+  "text": "Reactivate the internal battery by connecting a power supply."
+ },
+ {
+  "start": 163.3,
+  "end": 166.3,
+  "text": "This one blinks, which means we're good to go."
+ },
+ {
+  "start": 166.6,
+  "end": 167.4,
+  "text": "Boot it up."
+ },
+ {
+  "start": 167.4,
+  "end": 170.4,
+  "text": "Go to the performance tab in task manager."
+ },
+ {
+  "start": 171.8,
+  "end": 176.0,
+  "text": "And once you see your new RAM correctly red, you're good to go."
+ },
+ {
+  "start": 177.3,
+  "end": 179.3,
+  "text": "I hope you found this video useful."
+ },
+ {
+  "start": 179.8,
+  "end": 186.3,
+  "text": "If you want to see more of these DIY guides, please feel free to hit like on this video and subscribe to my channel."
+ },
+ {
+  "start": 186.5,
+  "end": 190.8,
+  "text": "I promise not to spam your feed with clickbaity thumbnails and the like."
+ },
+ {
+  "start": 191.2,
+  "end": 195.1,
+  "text": "There should be some more DIY videos popping up right about now."
+ },
+ {
+  "start": 195.1,
+  "end": 198.6,
+  "text": "If you're interested in any of them, feel free to click away."
+ },
+ {
+  "start": 198.8,
+  "end": 201.5,
+  "text": "Thank you for watching, and I'll see you next time."
+ }
+]

@@ -71,21 +71,24 @@ def tts_and_time(seg, out_dir):
 def main(root):
     root = Path(root).resolve()
     doc = json.loads((root / "steps.json").read_text(encoding="utf-8"))
-    steps = [{k: s[k] for k in ("id", "action", "critical_points", "safety", "usta_notu")} for s in doc["steps"]]
-    text, _ = eachlabs.chat("google/gemini-3.6-flash", [
-        {"role": "system", "content": PROMPT},
-        {"role": "user", "content": json.dumps({"task": doc["task"], "machine": doc["machine"], "steps": steps}, ensure_ascii=False)}],
-        response_format={"type": "json_object"})
-    n = json.loads(text.strip().removeprefix("```json").removesuffix("```"))
+    script = root / "script.json"  # elle (ya da Claude ile) yazılmış metin varsa LLM ve yazım düzeltme atlanır
+    if script.exists():
+        n, flags = json.loads(script.read_text(encoding="utf-8")), []
+    else:
+        steps = [{k: s[k] for k in ("id", "action", "critical_points", "safety", "usta_notu")} for s in doc["steps"]]
+        text, _ = eachlabs.chat("google/gemini-3.6-flash", [
+            {"role": "system", "content": PROMPT},
+            {"role": "user", "content": json.dumps({"task": doc["task"], "machine": doc["machine"], "steps": steps}, ensure_ascii=False)}],
+            response_format={"type": "json_object"})
+        n = json.loads(text.strip().removeprefix("```json").removesuffix("```"))
+        # yazım düzeltmesi: tüm ekran ve ses metinleri tek çağrıda
+        slots = [(n, "intro"), (n, "outro")] + [(s, k) for s in n["steps"] for k in ("speech", "headline", "caution") if s.get(k)]
+        fixed, flags = proofread([o[k] for o, k in slots])
+        for (o, k), v in zip(slots, fixed):
+            o[k] = v
     assert [s["id"] for s in n["steps"]] == [s["id"] for s in doc["steps"]], "seslendirme adımları adım listesiyle eşleşmiyor"
     for s in n["steps"]:
         assert len(s["headline"].split()) <= 8, f"adım {s['id']}: başlık uzun"
-
-    # yazım düzeltmesi: tüm ekran ve ses metinleri tek çağrıda
-    slots = [(n, "intro"), (n, "outro")] + [(s, k) for s in n["steps"] for k in ("speech", "headline", "caution") if s.get(k)]
-    fixed, flags = proofread([o[k] for o, k in slots])
-    for (o, k), v in zip(slots, fixed):
-        o[k] = v
 
     out_dir = VIDEO_PUBLIC / root.name / "audio"
     out_dir.mkdir(parents=True, exist_ok=True)

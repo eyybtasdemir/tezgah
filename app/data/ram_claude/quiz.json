@@ -1,0 +1,98 @@
+{
+ "status": "taslak",
+ "approved_by": null,
+ "style": "senaryo: adım numarası değil, sahada karşılaşılan durum sorulur",
+ "questions": [
+  {
+   "step_id": 3,
+   "source": "usta 00:31 + done",
+   "question": "BIOS'ta dahili bataryayı kapattınız, cihaz kapandı. Güç düğmesine bastığınızda cihaz yeniden açılıyor. Ne yaparsınız?",
+   "options": [
+    "Normal kabul eder, vidaları gevşetip alt kapağı açmaya geçerim",
+    "Cihazı uyku moduna alır, birkaç dakika bekleyip işe devam ederim",
+    "Adaptörün ve harici bataryanın çıktığını kontrol edip tekrar denerim",
+    "BIOS'a tekrar girmeden alt kapağı dikkatlice açmaya başlarım"
+   ],
+   "answer": 2,
+   "explanation": "Cihaz açılıyorsa hâlâ bir güç kaynağı bağlı demektir. Usta gücün kesildiğini birkaç kez deneyerek doğruluyor."
+  },
+  {
+   "step_id": 4,
+   "source": "usta 00:51",
+   "question": "Vidaları gevşetirken biri kapaktan düşüp masaya yuvarlandı. Ne yaparsınız?",
+   "options": [
+    "Saklarım; kapağı kapatırken takar, aşınmayı iş emrine yazarım",
+    "Atarım; kapağı kalan beş vida da güvenle tutar",
+    "Tutucuyu yapıştırıcıyla onarıp vidayı hemen takarım",
+    "İşi durdurur, cihazı vida eksik diye depoya gönderirim"
+   ],
+   "answer": 0,
+   "explanation": "Usta tutucusu aşınmış vidanın düşebileceğini söylüyor. Vida eksik kalmamalı; aşınma kayda geçmeli."
+  },
+  {
+   "step_id": 5,
+   "source": "usta 00:59 + kural",
+   "question": "Kapağı açarken bir köşedeki klips direniyor. Doğru davranış hangisi?",
+   "options": [
+    "Düz tornavidayla o köşeyi dikkatlice kanırtırım",
+    "Kapağı o köşeden tutup kuvvetle yukarı çekerim",
+    "Vidaları tekrar sıkıp kapağı baştan açmaya başlarım",
+    "Zorlamam; yanındaki noktadan açmaya devam ederim"
+   ],
+   "answer": 3,
+   "explanation": "Klipsler sırayla, arka köşeden öne doğru çözülür. Metal alet kasayı çizer ve klipsi kırar."
+  },
+  {
+   "step_id": 8,
+   "source": "usta 01:52",
+   "question": "Yeni modülü bastırdınız ama tık sesi gelmedi, modülün bir ucu hafif kalkık duruyor. Ne yaparsınız?",
+   "options": [
+    "Klipsler oturana kadar modüle iki elle daha sert bastırırım",
+    "Çıkarır, çentiği yuvadaki çıkıntıyla hizalayıp yeniden takarım",
+    "Kapağı kapatırım; vidalar sıkılınca modül kendiliğinden oturur",
+    "Modülü diğer yuvaya takıp orada tık sesini beklerim"
+   ],
+   "answer": 1,
+   "explanation": "Tık sesi iki klipsin modülü kilitlediğini gösterir. Gelmediyse çoğunlukla çentik hizalı değildir; zorlamak soketi bozar."
+  },
+  {
+   "step_id": 9,
+   "source": "usta 02:12",
+   "question": "Kapağı taktınız; ön kenar düzgün ama arka kenarda gözle görülür bir boşluk var. Ne yaparsınız?",
+   "options": [
+    "Vidaları sıkarım; vidalar kapağı arka kenardan aşağı çeker",
+    "Boşluğu bantla kapatıp vidaları her zamanki gibi sıkarım",
+    "Kapağı hafifçe yukarı itip arka kenar boyunca yeniden bastırırım",
+    "Kapak eğilmiş demektir; değiştirmek için iş emri açarım"
+   ],
+   "answer": 2,
+   "explanation": "Usta arka kenarın her zaman daha fazla özen istediğini söylüyor. Vidalar boşluğu kapatmaz, kapağı eğer."
+  },
+  {
+   "step_id": 12,
+   "source": "usta 02:52 + done",
+   "question": "Cihazı açtınız, Görev Yöneticisi'nde bellek 32 GB görünüyor (64 GB olmalıydı). En olası neden nedir?",
+   "options": [
+    "Windows güncellemesi eksik",
+    "Harici batarya takılı değil",
+    "BIOS'ta dahili batarya hâlâ kapalı",
+    "Modüllerden biri tam oturmamış"
+   ],
+   "answer": 3,
+   "explanation": "İki modülden birinin görünmemesi en çok tam oturmamış modülden olur. Cihazı kapatıp kapağı açarak modülü yeniden oturtmak gerekir."
+  },
+  {
+   "step_id": 7,
+   "source": "kural",
+   "question": "Elinizdeki modülün parça numarası onaylı parça listesinde yok, ama kapasitesi ve tipi aynı görünüyor. Ne yaparsınız?",
+   "options": [
+    "Kapasite ve tip aynı olduğu için takarım",
+    "Takmam; parçayı ayırıp sorumluya sorarım",
+    "Takıp test ederim, çalışırsa öyle bırakırım",
+    "Eski modülü geri takıp iş emrini kapatırım"
+   ],
+   "answer": 1,
+   "explanation": "Firma kuralı önerisi: yalnız onaylı parça takılır. Bu kural ustadan değil, mühendis onayı bekliyor."
+  }
+ ]
+}
