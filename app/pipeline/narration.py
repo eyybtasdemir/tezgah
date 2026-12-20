@@ -56,7 +56,7 @@ def tts_and_time(seg, out_dir):
     """Bir metni seslendirir, sesi indirir, Deepgram ile kelime zamanlarını çıkarır."""
     p = eachlabs.predict("gemini-3-8-flash-text-to-speech", {"text": seg["speech"], **VOICE})
     url = p["output"] if isinstance(p["output"], str) else p["output"]["url"]
-    dst = out_dir / f"{seg['key']}.wav"
+    dst = out_dir / f"{seg.get('file', seg['key'])}.wav"  # düzeltilen adım yeni dosya adı alır (revise.py)
     urllib.request.urlretrieve(url, dst)
     with wave.open(str(dst)) as w:
         duration = w.getnframes() / w.getframerate()

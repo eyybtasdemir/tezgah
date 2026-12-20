@@ -21,6 +21,7 @@ Uygulama http://localhost:8765 adresinde açılır. Desktop uygulamasında `.cla
 
 - `#/m`: Onay mühendisinin ekranları.
 - `#/t`: Teknikerin ekranları. Tekniker eğitimi yalnızca durumu "yayında" ise görür.
+- "Düzeltme gerekli" notu adımı ya da soruyu arka planda yeniden üretir (`revise.py`). Bunun için `app/.env` içinde anahtar, adımlarda ayrıca ffmpeg ve `app/video` içinde `npm install` gerekir. Her not az miktarda kredi harcar; sonuç yine mühendis onayı bekler.
 - Onay ve yayın kayıtları `app/data/ram/review.json` dosyasında, sınav sonuçları `app/data/ram/results.json` dosyasında tutulur.
 
 ## 2. Pipeline (Python)

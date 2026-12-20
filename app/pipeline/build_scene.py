@@ -58,7 +58,7 @@ def frames_for(seg):
 
 def scene_plan(doc, lang, case, anim, device, narr):
     seg = {s["key"]: s for s in narr["segments"]}
-    audio = lambda k: {"audio": f"{case}/audio/{k}.wav", "words": seg[k]["words"], "frames": max(frames_for(seg[k]), 5 * FPS)}
+    audio = lambda k: {"audio": f"{case}/audio/{seg[k].get('file', k)}.wav", "words": seg[k]["words"], "frames": max(frames_for(seg[k]), 5 * FPS)}
     tools = sorted({TOOL_NAMES[lang].get(t, t) for s in doc["steps"] for t in s["tools"]})
     scenes = [{"type": "title", "task": doc["task"], "machine": doc["machine"], "count": len(doc["steps"]),
                "tools": tools, **audio("intro")}]
