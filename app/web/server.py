@@ -4,13 +4,14 @@ Yayın kapısı burada: tekniker yalnızca durumu "yayında" olan eğitimi gör�
 her adım ve her quiz sorusu mühendisçe onaylanmış, onaylayanın adı girilmiş ve bekleyen düzeltme kalmamış olmalı.
 Çalıştır: python app/web/server.py  ->  http://localhost:8765
 """
-import json, re, sys, time
+import json, re, sys, threading, time, traceback
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 
 APP = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(APP / "pipeline"))
 from build_scene import TOOL_NAMES  # noqa: E402
+from revise import Clarify, revise_question, revise_step  # noqa: E402
 
 WEB = APP / "web"
 # shortcut: tek eğitim (ram) sabit; çok eğitimde data/ altındaki klasörler listelenir.
@@ -18,6 +19,10 @@ CASES = {"ram": APP / "data" / "ram"}
 MEDIA = {"egitim.mp4": APP / "video" / "out" / "ram_tr.mp4", "kaynak.mp4": APP / "data" / "ram" / "video_720p.mp4"}
 PASS = 0.8  # quiz geçme oranı
 LABEL = {"onay": "onaylandı", "duzeltme": "düzeltme istendi", "bekliyor": "geri alındı"}
+LOCK = threading.RLock()  # data/ altındaki dosyaları okuma-yazma
+WORK = threading.Lock()  # düzeltmeler sırayla işlenir
+# shortcut: süren işler bellekte; sunucu kapanırsa not "düzeltme istendi" olarak kalır, yeniden kaydedince işlenir.
+JOBS = set()  # (vaka, "steps"|"quiz", id)
 
 
 def load(p, default=None):
@@ -32,7 +37,44 @@ def review_of(root):
     return load(root / "review.json", {"status": "taslak", "steps": {}, "quiz": {}, "approved_by": None, "approved_at": None, "log": []})
 
 
+def revise(case, key, item, note):
+    """Düzeltme notunu arka planda uygular; sonuç yeniden mühendis onayına düşer, kendiliğinden onaylanmaz."""
+    root, name = CASES[case], f"{'Adım' if key == 'steps' else 'Soru'} {item if key == 'steps' else item + 1}"
+    with WORK:
+        res, diff, commit = {}, None, None
+        try:
+            diff, commit = (revise_step if key == "steps" else revise_question)(root, item, note)
+        except Clarify as e:
+            res = {"mesaj": str(e)}
+        except (Exception, SystemExit) as e:
+            traceback.print_exc()
+            res = {"mesaj": f"Düzeltme uygulanamadı, eski hali duruyor: {e}"}
+        with LOCK:
+            try:
+                if commit:
+                    commit()
+                    res = {"state": "bekliyor", "degisti": diff}
+            except Exception as e:
+                traceback.print_exc()
+                res = {"mesaj": f"Düzeltme kaydedilemedi: {e}"}
+            rv, now = review_of(root), time.strftime("%Y-%m-%d %H:%M")
+            rv[key][str(item)].update(res)
+            rv["log"].append(f"{now} Sistem: {name}: {'düzeltme uygulandı, onay bekliyor' if 'degisti' in res else 'düzeltme uygulanamadı'}")
+            if key == "steps" and "degisti" in res:  # adım değişti: ona bağlı soruların eski onayı geçersiz
+                for i, q in enumerate(load(root / "quiz.json")["questions"]):
+                    if q["step_id"] == item and rv["quiz"].get(str(i), {}).get("state") == "onay":
+                        rv["quiz"][str(i)] = {"state": "bekliyor", "mesaj": f"Adım {item} değişti, soruyu yeniden kontrol edin."}
+                        rv["log"].append(f"{now} Sistem: Soru {i + 1}: adım {item} değiştiği için yeniden onay bekliyor")
+            save(root / "review.json", rv)
+            JOBS.discard((case, key, item))
+
+
 def training(case):
+    with LOCK:
+        return _training(case)
+
+
+def _training(case):
     root = CASES[case]
     steps, narr, quiz = load(root / "steps.json"), load(root / "narration.json"), load(root / "quiz.json")
     plan = load(APP / "video" / "public" / "ram" / "scene_tr.json")
@@ -55,11 +97,11 @@ def training(case):
                         tools=[TOOL_NAMES["tr"].get(x, x) for x in s["tools"]], usta_notu=s["usta_notu"], action=s["action"],
                         critical_points=s["critical_points"], safety=s["safety"], src_start=s["start"], src_end=s["end"],
                         keyframe=f"/data/{case}/keyframes/step_{s['id']:02d}.jpg", t=chapters[s["id"]], flags=flags,
-                        review=rv["steps"].get(str(s["id"]), {"state": "bekliyor"})))
-    qs = [dict(q, i=i, review=rv["quiz"].get(str(i), {"state": "bekliyor"})) for i, q in enumerate(quiz["questions"])]
+                        review=rv["steps"].get(str(s["id"]), {"state": "bekliyor"}), job=(case, "steps", s["id"]) in JOBS))
+    qs = [dict(q, i=i, review=rv["quiz"].get(str(i), {"state": "bekliyor"}), job=(case, "quiz", i) in JOBS) for i, q in enumerate(quiz["questions"])]
     return dict(case=case, task=steps["task"], machine=steps["machine"], duration=round(t, 1), steps=out, quiz=qs,
                 status=rv["status"], approved_by=rv["approved_by"], approved_at=rv["approved_at"], log=rv["log"][-20:],
-                results=load(root / "results.json", []), pass_ratio=PASS)
+                results=load(root / "results.json", []), pass_ratio=PASS, video_v=MEDIA["egitim.mp4"].stat().st_mtime_ns // 10**6)
 
 
 def publish_blockers(d):
@@ -88,7 +130,11 @@ class H(SimpleHTTPRequestHandler):
         size = p.stat().st_size
         m = re.match(r"bytes=(\d*)-(\d*)", self.headers.get("Range", ""))
         a, b = (int(m[1] or 0), int(m[2]) if m[2] else size - 1) if m else (0, size - 1)
-        b = min(b, size - 1)
+        # Parça kısa tutulur ve dosya yanıttan önce kapanır: açık kalan dosya Windows'ta düzeltilmiş videonun yazılmasını engeller.
+        b = min(b, size - 1, a + (1 << 22) - 1) if m else size - 1
+        with p.open("rb") as f:
+            f.seek(a)
+            data = f.read(b - a + 1)
         self.send_response(206 if m else 200)
         self.send_header("Content-Type", ctype)
         self.send_header("Accept-Ranges", "bytes")
@@ -96,16 +142,10 @@ class H(SimpleHTTPRequestHandler):
         if m:
             self.send_header("Content-Range", f"bytes {a}-{b}/{size}")
         self.end_headers()
-        with p.open("rb") as f:
-            f.seek(a)
-            left = b - a + 1
-            try:
-                while left > 0:
-                    chunk = f.read(min(1 << 16, left))
-                    self.wfile.write(chunk)
-                    left -= len(chunk)
-            except (ConnectionResetError, BrokenPipeError):
-                pass  # tarayıcı sarınca eski isteği keser
+        try:
+            self.wfile.write(data)
+        except (ConnectionResetError, ConnectionAbortedError, BrokenPipeError):
+            pass  # tarayıcı sarınca eski isteği keser
 
     def do_GET(self):
         path = self.path.split("?")[0]
@@ -136,9 +176,13 @@ class H(SimpleHTTPRequestHandler):
             body = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"{}")
         except ValueError:
             return self.send_json({"error": "Geçersiz istek (UTF-8 JSON bekleniyor)"}, 400)
+        with LOCK:
+            return self.handle_post(m[1], root, kind, body)
+
+    def handle_post(self, case, root, kind, body):
         rv, now = review_of(root), time.strftime("%Y-%m-%d %H:%M")
         if kind == "sonuc":
-            if training(m[1])["status"] != "yayında":
+            if training(case)["status"] != "yayında":
                 return self.send_json({"error": "Bu eğitim henüz yayında değil"}, 403)
             res = load(root / "results.json", [])
             res.append({"ad": str(body.get("ad", ""))[:60], "sicil": str(body.get("sicil", ""))[:20], "dogru": int(body["dogru"]),
@@ -148,6 +192,7 @@ class H(SimpleHTTPRequestHandler):
             return self.send_json(res[-1])
         if rv["status"] == "yayında" and kind != "geri_al":
             return self.send_json({"error": "Yayındaki eğitim değiştirilemez; önce yayından kaldırın"}, 409)
+        job = None
         who = str(body.get("kim", "")).strip()[:60]
         if kind in ("adim", "soru"):
             state = body.get("state")
@@ -156,12 +201,19 @@ class H(SimpleHTTPRequestHandler):
             if state == "duzeltme" and not str(body.get("not", "")).strip():
                 return self.send_json({"error": "Düzeltme için ne yanlış olduğunu yazın"}, 400)
             key = "steps" if kind == "adim" else "quiz"
-            rv[key][str(body["id"])] = {"state": state, "not": str(body.get("not", ""))[:500], "kim": who, "tarih": now}
+            item = body.get("id")
+            if item not in ([s["id"] for s in load(root / "steps.json")["steps"]] if kind == "adim" else range(len(load(root / "quiz.json")["questions"]))):
+                return self.send_json({"error": "Böyle bir adım ya da soru yok"}, 400)
+            if (case, key, item) in JOBS:
+                return self.send_json({"error": "Bu madde şu an yeniden üretiliyor, bitmesini bekleyin"}, 409)
+            if state == "duzeltme":
+                job = (case, key, item)
+            rv[key][str(item)] = {"state": state, "not": str(body.get("not", ""))[:500], "kim": who, "tarih": now}
             rv["log"].append(f"{now} {who}: {'Adım' if kind == 'adim' else 'Soru'} {body['id'] if kind == 'adim' else int(body['id']) + 1}: {LABEL[state]}")
         elif kind == "yayinla":
             if not who:
                 return self.send_json({"error": "Onaylayanın adını yazın"}, 400)
-            blockers = publish_blockers(training(m[1]))
+            blockers = publish_blockers(training(case))
             if blockers:
                 return self.send_json({"error": "Yayınlanamaz", "blockers": blockers}, 409)
             rv.update(status="yayında", approved_by=who, approved_at=now)
@@ -170,7 +222,10 @@ class H(SimpleHTTPRequestHandler):
             rv.update(status="taslak", approved_by=None, approved_at=None)
             rv["log"].append(f"{now} {who}: yayından kaldırdı")
         save(root / "review.json", rv)
-        return self.send_json(training(m[1]))
+        if job:
+            JOBS.add(job)
+            threading.Thread(target=revise, args=(*job, str(body["not"])[:500]), daemon=True).start()
+        return self.send_json(training(case))
 
 
 if __name__ == "__main__":
