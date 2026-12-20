@@ -1,6 +1,7 @@
 # Hackathon projesi: Usta videosundan onaylı fabrika eğitimi
 
-Bu klasörde çalışırken önce `DEVIR_NOTU_fabrika_egitim.md` dosyasını oku. Ürün, rakamlar, video hattı, talimat örnekleri, MVP kapsamı ve sıradaki iş (SSD değiştirme demosu) orada.
+Bu klasörde çalışırken önce `DEVIR_NOTU_fabrika_egitim.md` dosyasını oku.
+Projeyi yeni bir makinede kuruyorsan `KURULUM.md` dosyasındaki adımları izle. Ürün, rakamlar, video hattı, talimat örnekleri, MVP kapsamı ve sıradaki iş (SSD değiştirme demosu) orada.
 
 - Kullanıcıyla Türkçe konuş.
 - Platform Windows.
